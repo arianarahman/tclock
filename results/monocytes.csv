@@ -1,0 +1,13 @@
+dataset,reference,statistic,units,shift,ci_low,ci_high,n_pairs,n_units,same_direction,p_value,p_floor
+"GSE165998 monocytes, DMOG",pooled,position,pairs as units,-2.825,-3.779,-1.871,21,21,21,1e-06,1e-06
+"GSE165998 monocytes, DMOG",pooled,position,donor as unit,-2.825,-3.5738,-2.0762,21,7,21,0.015625,0.015625
+"GSE165998 monocytes, DMOG",pooled,residual,pairs as units,-0.0235,-0.0592,0.0123,21,21,12,0.187357,1e-06
+"GSE165998 monocytes, DMOG",pooled,residual,donor as unit,-0.0235,-0.0579,0.0109,21,7,12,0.171875,0.015625
+"GSE165998 monocytes, DMOG",control,position,pairs as units,-1.5882,-2.5573,-0.6191,21,21,18,8.7e-05,1e-06
+"GSE165998 monocytes, DMOG",control,position,donor as unit,-1.5882,-2.403,-0.7735,21,7,18,0.015625,0.015625
+"GSE165998 monocytes, DMOG",control,residual,pairs as units,0.3213,0.2312,0.4114,21,21,21,1e-06,1e-06
+"GSE165998 monocytes, DMOG",control,residual,donor as unit,0.3213,0.2836,0.3589,21,7,21,0.015625,0.015625
+"GSE165998 monocytes, 200 genes",pooled,position,donor as unit,-2.4511,-3.1831,-1.7191,21,7,21,0.015625,0.015625
+"GSE165998 monocytes, 500 genes",pooled,position,donor as unit,-2.7607,-3.3728,-2.1486,21,7,21,0.015625,0.015625
+"GSE165998 monocytes, 2000 genes",pooled,position,donor as unit,-2.825,-3.5738,-2.0762,21,7,21,0.015625,0.015625
+"GSE165998 monocytes, 5000 genes",pooled,position,donor as unit,-2.9214,-3.7888,-2.0541,21,7,21,0.015625,0.015625
