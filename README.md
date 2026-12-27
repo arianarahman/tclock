@@ -155,9 +155,17 @@ z = cal.z(position_of_knockout, cells_in_knockout)
   2.6-fold with the number of genes.
 - **The reference matters.** A path built from both arms makes the sign-flip
   test exact, but it runs between the arms, and in simulation it overstated a
-  constant delay by 9 to 18%. A path built from the control arm alone was within
-  3%. Where the two disagree on size, the control-only estimate is the better
+  constant delay by 9 to 18% on a ten-day T-cell course and by up to 40% on a
+  one-day monocyte course. A path built from the control arm alone was within
+  4%. Where the two disagree on size, the control-only estimate is the better
   guide.
+- **A position is a time along the sampled path.** Control samples of held-out
+  donors were placed at their sampling times (rank correlation 0.97 to 0.98 in
+  nine series). With a sample's own timepoint removed from the path, about half
+  were placed between the neighbouring timepoints and the rest on one of them,
+  with a mean error of 31% of the gap. RAPToR's spline reference was no closer,
+  and on the comparisons of the paper it gave shifts of the same sign and of
+  different size. Sample the window in which the arms are expected to differ.
 - **Distance from the path is not a test of a departure.** Against a
   control-only path the perturbed arm is further from the path by construction,
   and against either path a pure delay changes the distance. Use the direction
@@ -209,6 +217,10 @@ python scripts/run_estimates.py
 | `reference_span.py` | `reference_span.csv` | Supplementary Section S4 |
 | `compare_cellalign.py`, `cellalign.R` | `cellalign_comparison.csv`; with `null`, `cellalign_nulls.csv` | Fig. 5, Table S12 |
 | `compare_genes2genes.py` | `genes2genes_comparison.csv` | Table S12 |
+| `mixed_models.py`, `mixed_models.R` | `mixed_models.csv` | Table S15 |
+| `second_trajectory.py` | `second_trajectory.csv`, `second_trajectory_recovery.csv` | Table S16 |
+| `compare_raptor.py`, `raptor.R` | `raptor_comparison.csv`, `raptor_positions.csv`; with `held_out`, `raptor_held_out.csv` | Tables S17, S18 |
+| `held_out_timepoint.py` | `held_out_timepoint.csv`, `held_out_timepoint_summary.csv` | Table S18 |
 | `run_screen.py` | `screen_positions.csv`, `screen_scores.csv`, `screen_summary.csv` | Fig. 6, Table S13 |
 | `screen_published.py` | `screen_vs_published.csv`, `screen_published_sets.csv` | Fig. 6c, Table S14 |
 | `unpaired_clones.py` | `unpaired_clones.csv` | Supplementary Section S7 |
@@ -219,13 +231,16 @@ python scripts/run_estimates.py
 simulated experiments, and `figstyle.py` holds the style of the figures. The
 result tables the paper was written from are in `results/`, so the figure and
 table scripts run as the repository stands. When regenerating, run
-`run_estimates.py` before `pooled.py`, and `run_screen.py` before
-`screen_published.py`.
+`run_estimates.py` before `pooled.py`, `run_screen.py` before
+`screen_published.py`, and `held_out_timepoint.py` before
+`compare_raptor.py held_out`.
 
-Every script fixes its seed, so a rerun reproduces the tables. The three
-simulation scripts (`coverage_sweep.py`, `recovery.py` and
-`departure_benchmark.py`) are the slow ones and can take hours on one core; set
-`N_PROC` to the number of cores to run their cells in parallel. The figure
+Every script fixes its seed, so a rerun reproduces the tables. The simulation
+scripts (`coverage_sweep.py`, `recovery.py`, `departure_benchmark.py`,
+`mixed_models.py` and `second_trajectory.py`) are the slow ones and can take
+hours on one core; set `N_PROC` to the number of cores to run their cells in
+parallel, and `OMP_NUM_THREADS=1` so that the processes do not compete for the
+same cores. The figure
 scripts need matplotlib and Pillow, `run_screen.py` needs h5py, and
 `screen_published.py` needs openpyxl.
 
@@ -255,6 +270,34 @@ conda run -n g2g pip install 'genes2genes==0.2.0' 'anndata==0.10.8'
 The alignments in the paper were produced with Python 3.10.22, genes2genes
 0.2.0, anndata 0.10.8, numpy 1.26.4, pandas 2.3.3 and scipy 1.15.3.
 
+### Mixed models and RAPToR
+
+`mixed_models.py` calls `mixed_models.R`, which needs R with lme4, lmerTest
+and pbkrtest:
+
+```bash
+conda create -y -n rstat --override-channels -c conda-forge \
+    r-base r-lme4 r-lmertest r-pbkrtest
+```
+
+The table in the paper was produced with R 4.6.2, lme4 2.1.0, lmerTest 3.2.1
+and pbkrtest 0.5.5.
+
+`compare_raptor.py` calls `raptor.R`, which needs R with RAPToR. RAPToR is not
+on CRAN; install it from its source:
+
+```bash
+conda create -y -n raptor --override-channels -c conda-forge -c bioconda \
+    r-base=4.5 'bioconductor-limma>=3.60' r-ica r-mgcv r-data.table r-rlang \
+    r-beeswarm r-rdpack r-r.rsp
+curl -sL https://codeload.github.com/LBMC/RAPToR/tar.gz/refs/heads/master | tar xz
+conda run -n raptor R CMD INSTALL RAPToR-master
+```
+
+The tables in the paper were produced with R 4.5.3, RAPToR 1.2.1, mgcv 1.9.4
+and limma 3.68.5. For either script, set `TCLOCK_RSCRIPT` to the `Rscript` of
+its environment.
+
 ## Layout
 
 ```
@@ -273,8 +316,9 @@ and are not kept in the repository.
 
 ## Archive
 
-Version 0.1.0, the version used for the paper, is archived on Zenodo:
-https://doi.org/10.5281/zenodo.25673253
+Releases are archived on Zenodo. Version 0.1.0 is at
+https://doi.org/10.5281/zenodo.25673253, and that record links to later
+versions. The paper names the version it was written from.
 
 ## Licence
 

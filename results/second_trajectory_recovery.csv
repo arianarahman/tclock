@@ -1,0 +1,7 @@
+source,reference,true_shift,n_donors,donor_spread_h,estimated,recovered,estimated_at_2h,estimated_at_10h,estimated_at_24h,on_a_timepoint,n_sim
+GSE165998 monocytes,pooled,-1.0,7,0.5,-1.404,1.404,-2.186,-1.339,-0.686,0.149,300
+GSE165998 monocytes,pooled,-2.0,7,0.5,-2.675,1.338,-4.0,-2.634,-1.392,0.127,300
+GSE165998 monocytes,pooled,-4.0,7,0.5,-4.249,1.062,-4.794,-5.251,-2.704,0.134,300
+GSE165998 monocytes,control,-1.0,7,0.5,-1.014,1.014,-1.009,-1.33,-0.704,0.077,300
+GSE165998 monocytes,control,-2.0,7,0.5,-1.93,0.965,-1.759,-2.464,-1.568,0.056,300
+GSE165998 monocytes,control,-4.0,7,0.5,-3.305,0.826,-1.94,-4.569,-3.405,0.082,300

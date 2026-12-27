@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tclock"
-version = "0.1.0"
+version = "0.2.0"
 description = "Donor-level inference for shifts in transcriptional timing in paired time-course perturbation experiments"
 authors = [{name = "Ariana Rahman"}]
 readme = "README.md"

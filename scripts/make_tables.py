@@ -425,12 +425,190 @@ def screen():
           "Statistic & $P$", rows)
 
 
+
+def mixed_models():
+    d = read("mixed_models.csv")
+    rows = []
+    for (shift, n), g in d.groupby(["true_shift", "n_donors"], sort=False):
+        for i, r in enumerate(g.itertuples()):
+            rows.append(" & ".join([
+                f"{num(shift, 0)} h, {n} donors" if i == 0 else "",
+                f"{r.donor_spread_h:g}", num(r.intraclass_correlation),
+                num(r.coverage_donor_means, 3),
+                num(r.coverage_random_intercept, 3),
+                num(r.coverage_random_slope, 3),
+                num(r.coverage_random_slope_kenward_roger, 3),
+                num(r.width_donor_means, 1), num(r.width_random_intercept, 1),
+                num(r.width_random_slope, 1),
+                num(r.width_random_slope_kenward_roger, 1),
+                num(r.excludes_zero_donor_means, 3),
+                num(r.rejects_random_intercept, 3),
+                num(r.rejects_random_slope, 3),
+                num(r.rejects_random_slope_kenward_roger, 3),
+                f"{100 * r.singular_random_slope:.0f}\\%"]))
+        rows.append("\\addlinespace[2pt]")
+    write("s15_mixed_models", "@{}lrrrrrrrrrrrrrrr@{}",
+          "Shift, donors & $\\tau$ (h) & ICC & "
+          "\\multicolumn{4}{c}{Coverage of the 95\\% interval} & "
+          "\\multicolumn{4}{c}{Mean width (h)} & "
+          "\\multicolumn{4}{c}{Interval excludes zero} & Singular\\\\\n"
+          "\\cmidrule(lr){4-7}\\cmidrule(lr){8-11}\\cmidrule(lr){12-15}\n"
+          " & & & Donor & Int. & Slope & Slope, KR & Donor & Int. & Slope & "
+          "Slope, KR & Donor & Int. & Slope & Slope, KR & slope fits",
+          rows[:-1], colsep="3pt")
+
+
+def second_trajectory():
+    d = read("second_trajectory.csv")
+    rows = []
+    for (shift, n), g in d.groupby(["true_shift", "n_donors"], sort=False):
+        for i, r in enumerate(g.itertuples()):
+            rows.append(" & ".join([
+                f"{num(shift, 0)} h, {n} donors" if i == 0 else "",
+                f"{r.donor_spread_h:g}", num(r.intraclass_correlation),
+                num(r.target, 2, True),
+                num(r.coverage_donor_as_unit, 3),
+                num(r.coverage_pairs_as_units, 3),
+                num(r.width_donor_as_unit), num(r.width_pairs_as_units),
+                num(r.excludes_zero_donor_as_unit, 3),
+                num(r.excludes_zero_pairs_as_units, 3),
+                num(r.signflip_rejects_donor_as_unit, 3),
+                num(r.signflip_rejects_pairs_as_units, 3)]))
+        rows.append("\\addlinespace[2pt]")
+    write("s16_second_trajectory", "@{}lrrrrrrrrrrr@{}",
+          "Shift, donors & $\\tau$ (h) & ICC & Target (h) & "
+          "\\multicolumn{2}{c}{Coverage} & "
+          "\\multicolumn{2}{c}{Mean width (h)} & "
+          "\\multicolumn{2}{c}{Interval excludes zero} & "
+          "\\multicolumn{2}{c}{Sign-flip $P\\le0.05$}\\\\\n"
+          "\\cmidrule(lr){5-6}\\cmidrule(lr){7-8}\\cmidrule(lr){9-10}"
+          "\\cmidrule(l){11-12}\n"
+          " & & & & Donor & Pair & Donor & Pair & Donor & Pair & Donor & Pair",
+          rows[:-1])
+    d = read("second_trajectory_recovery.csv")
+    at = [c for c in d.columns if c.startswith("estimated_at_")]
+    rows = []
+    for reference, g in d.groupby("reference", sort=False):
+        for i, r in enumerate(g.itertuples()):
+            rows.append(" & ".join(
+                [{"pooled": "Both arms pooled", "control": "Control arm only"}
+                 [reference] if i == 0 else "", num(r.true_shift, 0),
+                 f"{num(r.estimated, 2, True)} ({100 * r.recovered:.0f}\\%)"]
+                + [num(getattr(r, c), 2, True) for c in at]
+                + [f"{100 * r.on_a_timepoint:.0f}\\%"]))
+        rows.append("\\addlinespace[2pt]")
+    write("s16b_second_trajectory_recovery", "@{}lr" + "r" * (len(at) + 2) + "@{}",
+          "Reference & Simulated shift (h) & Mean after 0 h (recovered) & "
+          + " & ".join(c.replace("estimated_at_", "At ").replace("h", " h")
+                       for c in at) + " & On a timepoint", rows[:-1])
+
+
+def raptor():
+    d = read("raptor_comparison.csv")
+    p, c = (d[d.reference == k].set_index("dataset") for k in ("pooled", "control"))
+    rows = []
+    for name in ORDER:
+        if name not in p.index:
+            continue
+        a, b = p.loc[name], c.loc[name]
+        u = "h" if a.time_unit == "hours" else "d"
+        rows.append(" & ".join([
+            NAMES[name], u,
+            interval(a, 2, "raptor_ci_low", "raptor_ci_high", "raptor_shift"),
+            pval(a.raptor_p_value),
+            interval(a, 2, "tclock_ci_low", "tclock_ci_high", "tclock_shift"),
+            pval(a.tclock_p_value),
+            interval(b, 2, "raptor_ci_low", "raptor_ci_high", "raptor_shift"),
+            interval(b, 2, "tclock_ci_low", "tclock_ci_high", "tclock_shift"),
+            num(a.position_rank_correlation, 2)]))
+    write("s17_raptor", "@{}lllrlrllr@{}",
+          " & & \\multicolumn{4}{c}{Reference from both arms pooled} & "
+          "\\multicolumn{2}{c}{Reference from the control arm} & \\\\\n"
+          "\\cmidrule(lr){3-6}\\cmidrule(lr){7-8}\n"
+          "Comparison & Unit & RAPToR ages & $P$ & tclock positions & $P$ & "
+          "RAPToR ages & tclock positions & Rank corr.", rows, colsep="3pt")
+
+
+def known_time():
+    d = read("held_out_timepoint.csv")
+    r = read("raptor_held_out.csv")
+    d = d.merge(r[["series", "unit", "time", "raptor_age_held_out"]],
+                on=["series", "unit", "time"], how="left")
+    edge = 0.02 * d.gap
+    d["raptor_between"] = ((d.raptor_age_held_out > d.previous + edge)
+                           & (d.raptor_age_held_out < d.following - edge))
+    rows = []
+    for series, g in d.groupby("series", sort=False):
+        u = "h" if g.time_unit.iloc[0] == "hours" else "d"
+        h = g.dropna(subset=["position_timepoint_held_out"])
+        ours = (h.position_timepoint_held_out - h.time).abs()
+        theirs = (h.raptor_age_held_out - h.time).abs()
+        rows.append(" & ".join([
+            f"{series} ({u})", str(g.unit.nunique()), str(len(g)),
+            num((g.position_timepoint_sampled - g.time).abs().mean(), 2),
+            num(g.time.corr(g.position_timepoint_sampled, method="spearman"), 2),
+            str(len(h)), str(int(h.between_neighbours.sum())),
+            num(ours.mean(), 2), f"{100 * (ours / h.gap).mean():.0f}\\%",
+            str(int(h.raptor_between.sum())),
+            num(theirs.mean(), 2), f"{100 * (theirs / h.gap).mean():.0f}\\%",
+            num((h.following - h.time).combine(h.time - h.previous, min).mean(), 2)]))
+    h = d.dropna(subset=["position_timepoint_held_out"])
+    rows.append("\\midrule")
+    rows.append(" & ".join([
+        "All series", "", str(len(d)), "", "", str(len(h)),
+        str(int(h.between_neighbours.sum())), "",
+        f"{100 * ((h.position_timepoint_held_out - h.time).abs() / h.gap).mean():.0f}\\%",
+        str(int(h.raptor_between.sum())), "",
+        f"{100 * ((h.raptor_age_held_out - h.time).abs() / h.gap).mean():.0f}\\%", ""]))
+    write("s18_known_time", "@{}lrrrrrrrrrrrr@{}",
+          " & & & \\multicolumn{2}{c}{Timepoint in the path} & "
+          "\\multicolumn{8}{c}{Timepoint held out of the path}\\\\\n"
+          "\\cmidrule(lr){4-5}\\cmidrule(l){6-13}\n"
+          " & & & \\multicolumn{2}{c}{tclock} & & "
+          "\\multicolumn{3}{c}{tclock} & \\multicolumn{3}{c}{RAPToR} & \\\\\n"
+          "\\cmidrule(lr){4-5}\\cmidrule(lr){7-9}\\cmidrule(lr){10-12}\n"
+          "Control series (unit) & Units & Samples & Error & Rank corr. & "
+          "Samples & Between & Error & Of gap & Between & Error & Of gap & "
+          "Nearest", rows)
+    rows = []
+    for series, g in d.groupby("series", sort=False):
+        u = "h" if g.time_unit.iloc[0] == "hours" else "d"
+        for i, (t, h) in enumerate(g.groupby("time")):
+            def cell(v, spread=True):
+                if v.isna().all():
+                    return ["--", "--"] if spread else ["--"]
+                out = [num(v.mean(), 2)]
+                if spread:
+                    out.append(f"{num(v.min(), 2)} to {num(v.max(), 2)}")
+                return out
+            between = ("--" if h.gap.isna().all() else
+                       f"{h.previous.iloc[0]:g} and {h.following.iloc[0]:g}")
+            rows.append(" & ".join(
+                [f"{series} ({u})" if i == 0 else "", f"{t:g}", str(len(h))]
+                + cell(h.position_timepoint_sampled) + [between]
+                + cell(h.position_timepoint_held_out)
+                + cell(h.raptor_age_held_out)))
+        rows.append("\\addlinespace[1.5pt]")
+    write("s18b_known_time_placements", "@{}lrrrlrrlrl@{}",
+          " & & & \\multicolumn{2}{c}{Timepoint in the path} & "
+          "\\multicolumn{5}{c}{Timepoint held out of the path}\\\\\n"
+          "\\cmidrule(lr){4-5}\\cmidrule(l){6-10}\n"
+          " & & & \\multicolumn{2}{c}{tclock position} & & "
+          "\\multicolumn{2}{c}{tclock position} & "
+          "\\multicolumn{2}{c}{RAPToR age}\\\\\n"
+          "\\cmidrule(lr){4-5}\\cmidrule(lr){7-8}\\cmidrule(l){9-10}\n"
+          "Control series (unit) & Sampled at & Samples & Mean & Range & "
+          "Neighbours & Mean & Range & Mean & Range", rows[:-1],
+          size="\\scriptsize")
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     import sys
     todo = sys.argv[1:] or ["datasets", "estimates", "coverage",
                             "donor_correlation", "recovery", "per_timepoint",
                             "read_depth", "departure", "alignment_methods",
-                            "screen"]
+                            "screen", "mixed_models", "second_trajectory",
+                            "raptor", "known_time"]
     for name in todo:
         globals()[name]()
