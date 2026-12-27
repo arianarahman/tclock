@@ -271,6 +271,11 @@ requirements.txt   the package versions used for the paper
 `figures/` and `tables/` are written when the figure and table scripts are run,
 and are not kept in the repository.
 
+## Archive
+
+Version 0.1.0, the version used for the paper, is archived on Zenodo:
+https://doi.org/10.5281/zenodo.25673253
+
 ## Licence
 
 MIT. See `LICENSE`.
