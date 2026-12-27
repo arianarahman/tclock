@@ -1,8 +1,8 @@
 """Shared style for the figures: sizes, type, and the three colours used.
 
 Figures are drawn at their printed size, 86 mm for one column and 178 mm for
-two, so type sizes are true. Blue marks the perturbed arm and the corrected
-method, orange marks the method being corrected, and grey marks controls and
+two, so type sizes are true. Blue marks the perturbed arm and the method of the
+paper, orange marks the method it is compared with, and grey marks controls and
 nulls; the same meaning holds in every figure.
 
 Author: Ariana Rahman

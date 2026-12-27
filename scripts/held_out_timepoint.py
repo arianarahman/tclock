@@ -50,10 +50,10 @@ def path_without(c, unit, times):
     return make_path(ref, times, n_genes=N_GENES)
 
 
-def control_series():
+def control_series(source=comparisons):
     """Each distinct control arm once, with a name for its series."""
     seen = set()
-    for c in comparisons():
+    for c in source():
         key = frozenset(c.meta.index[c.meta.arm == c.control])
         if key in seen:                 # knockouts that share one control arm
             continue
@@ -61,14 +61,15 @@ def control_series():
         name = c.accession
         if c.accession == "GSE266618":
             name += " " + c.label.split(" ")[1]
-        if c.accession == "GSE209876":
+        if c.accession in ("GSE209876", "GSE327348"):
             name += " " + c.control
         yield name, c
 
 
-if __name__ == "__main__":
+def known_time(source=comparisons):
+    """One row per control sample and timepoint, with its two positions."""
     rows = []
-    for name, c in control_series():
+    for name, c in control_series(source):
         m = c.meta
         controls = m[m.arm == c.control]
         print(f"\n=== {name}: control arm {c.control}, times {c.times}", flush=True)
@@ -100,8 +101,11 @@ if __name__ == "__main__":
         & (d.position_timepoint_held_out < d.following - edge))
     d["error_nearest_timepoint"] = np.minimum(d.time - d.previous,
                                               d.following - d.time)
-    d.round(4).to_csv(os.path.join(OUT, "held_out_timepoint.csv"), index=False)
+    return d
 
+
+def by_series(d):
+    """One row per series from the table of `known_time`."""
     out = []
     for name, g in d.groupby("series", sort=False):
         h = g.dropna(subset=["position_timepoint_held_out"])
@@ -121,7 +125,13 @@ if __name__ == "__main__":
                 (h.error_held_out.abs() / h.gap).mean()), 3),
             rank_correlation_held_out=round(float(spearmanr(
                 h.time, h.position_timepoint_held_out)[0]), 3)))
-    s = pd.DataFrame(out)
+    return pd.DataFrame(out)
+
+
+if __name__ == "__main__":
+    d = known_time()
+    d.round(4).to_csv(os.path.join(OUT, "held_out_timepoint.csv"), index=False)
+    s = by_series(d)
     s.to_csv(os.path.join(OUT, "held_out_timepoint_summary.csv"), index=False)
     print()
     print(s.T.to_string())

@@ -1,13 +1,14 @@
-"""Figure 4: distance from the path against agreement in direction.
+"""Figure 5: distance from the path against agreement in direction.
 
 (a) How often a paired test on distance from the path, and the test on
     agreement in direction, reject at 0.05 in simulated experiments with seven
     donors and a pooled reference.
 (b) The difference in distance between the arms of each real comparison, with
     its 95% interval, against a control-only and against a pooled reference.
-(c) The agreement in direction between the donors of each real comparison
-    against the same two references, with the exact p value under the pooled
-    reference printed beside each row.
+(c) The agreement in direction between the donors of each real comparison on
+    the pooled reference, with its exact p value printed beside each row. The
+    band is the range of the agreement when the arms differ by a shift in time
+    and nothing else (results/known_shift.csv).
 
 Author: Ariana Rahman
 """
@@ -17,7 +18,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 from figstyle import (setup, save, RESULTS, TWO_COLUMN, MM, INK, MUTED, RULE,
-                      BLUE, ORANGE, SURFACE)
+                      FAINT, BLUE, ORANGE, SURFACE)
 
 CASES = [
     ("identical arms", "Identical arms"),
@@ -103,6 +104,14 @@ def panels_bc(fig, axb, axc):
 
     for ax in (axb, axc):
         ax.axvline(0, color=RULE, lw=0.8, zorder=1)
+    known = pd.read_csv(os.path.join(RESULTS, "known_shift.csv"))
+    known = known[known.reference == "pooled"].alignment
+    axc.axvspan(known.min(), known.max(), color=FAINT, lw=0, zorder=0)
+    axc.annotate("a shift in\ntime alone", xy=(known.max(), heads[0][0]),
+                 xytext=(0.17, heads[0][0]), fontsize=6.3, color=MUTED,
+                 va="center", ha="left", linespacing=0.95,
+                 arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.6,
+                                 shrinkA=1, shrinkB=1))
     for y, (_, label, name) in zip(ys, ROWS):
         pooled = d[(d.dataset == name) & (d.reference == "pooled")].iloc[0]
         ctrl = d[(d.dataset == name) & (d.reference == "control")].iloc[0]
@@ -113,10 +122,6 @@ def panels_bc(fig, axb, axc):
             axb.plot(r.residual_difference, y + dy, "o", ms=3.6, color=colour,
                      mec=SURFACE, mew=0.4, zorder=3,
                      label=lab if y == ys[0] else None)
-        axc.plot([ctrl.alignment, pooled.alignment], [y, y], color=RULE, lw=1.0,
-                 zorder=1)
-        axc.plot(ctrl.alignment, y, "o", ms=3.6, color=ORANGE, mec=SURFACE,
-                 mew=0.4, zorder=3)
         rejected = pooled.alignment_p <= 0.05
         axc.plot(pooled.alignment, y, "o", ms=4.4,
                  color=BLUE if rejected else SURFACE, mec=BLUE, mew=1.0,
@@ -137,9 +142,9 @@ def panels_bc(fig, axb, axc):
     axb.set_xticks([-0.2, 0, 0.2, 0.4])
     axb.set_xticklabels(["\u22120.2", "0", "0.2", "0.4"])
     axb.set_xlabel("Distance from the path,\nperturbed \u2212 control")
-    axc.set_xlim(-0.068, 0.115)
-    axc.set_xticks([-0.05, 0, 0.05, 0.1])
-    axc.set_xticklabels(["\u22120.05", "0", "0.05", "0.1"])
+    axc.set_xlim(-0.04, 1.0)
+    axc.set_xticks([0, 0.5, 1.0])
+    axc.set_xticklabels(["0", "0.5", "1"])
     axc.set_xlabel("Agreement in direction\nbetween donors, A")
     axb.legend(loc="lower left", bbox_to_anchor=(-0.05, 1.0), ncol=1,
                handletextpad=0.2, borderaxespad=0.0, labelspacing=0.3)
@@ -151,8 +156,8 @@ X_P = 169.5 / W
 
 if __name__ == "__main__":
     setup()
-    fig = plt.figure(figsize=(TWO_COLUMN, 78 * MM))
-    top, bottom = 0.80, 0.165
+    fig = plt.figure(figsize=(TWO_COLUMN, 72 * MM))
+    top, bottom = 0.79, 0.18
     axa = fig.add_axes([30 / W, 0.26, 24 / W, top - 0.26])
     axb = fig.add_axes([97 / W, bottom, 27 / W, top - bottom])
     axc = fig.add_axes([131 / W, bottom, 28 / W, top - bottom])
@@ -160,9 +165,9 @@ if __name__ == "__main__":
     panels_bc(fig, axb, axc)
     for x, letter, title in ((1.5 / W, "a", "Simulated experiments"),
                              (63 / W, "b", "Distance, by reference"),
-                             (128.5 / W, "c", "Direction, by reference")):
+                             (128.5 / W, "c", "Direction, pooled reference")):
         fig.text(x, 0.955, letter, fontsize=9, fontweight="bold", color=INK,
                  ha="left", va="center")
         fig.text(x + 3.6 / W, 0.953, title, fontsize=7.5, color=INK, ha="left",
                  va="center")
-    save(fig, "figure4")
+    save(fig, "figure5")

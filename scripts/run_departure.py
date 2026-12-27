@@ -37,8 +37,8 @@ def run(c, reference_arms="pooled"):
     label, L, meta, times = c.label, c.L, c.meta, c.times
     treated, control, time_unit = c.treated, c.control, c.time_unit
     rt, rc, units, Vs, Ds = [], [], [], [], []
-    from tclock.departure import (deviation_vectors, _unit, alignment,
-                                  alignment_p, path_basis, _prepare)
+    from tclock.departure import (deviation_vectors, in_all_genes, _unit,
+                                  alignment, alignment_p, path_basis, _prepare)
     for u in sorted(meta.unit.unique()):
         path = held_out_path(c, u, reference_arms, N_GENES)
         tc, cc = [], []
@@ -53,10 +53,14 @@ def run(c, reference_arms="pooled"):
         _, ot = place(path, L[tc].values)
         _, oc = place(path, L[cc].values)
         rt.extend(ot); rc.extend(oc); units.extend([u] * len(tc))
-        V = deviation_vectors(path, L[tc].values, L[cc].values)
+        # Each unit has its own held-out path with its own genes, so every
+        # vector is written into the space of all genes before the units are
+        # brought together; they are then compared gene by gene.
+        V = deviation_vectors(path, L[tc].values, L[cc].values, all_genes=True)
         Vs.append(_unit(V.mean(axis=1, keepdims=True), axis=0))
         d = _prepare(path, L[tc].values) - _prepare(path, L[cc].values)
-        Ds.append((d.mean(axis=1), path_basis(path)))
+        Ds.append((in_all_genes(path, d.mean(axis=1), len(L))[:, 0],
+                   path_basis(path), np.asarray(path.genes)))
 
     V = np.concatenate(Vs, axis=1)
     a = alignment(V)
@@ -68,11 +72,12 @@ def run(c, reference_arms="pooled"):
     # would give, because without that the number only reports the dimension.
     from scipy.stats import beta as _beta
     alongs = []
-    D_all = np.mean([d for d, _ in Ds], axis=0)
+    D_all = np.mean([d for d, _, _ in Ds], axis=0)
     tot = float(D_all @ D_all)
-    for d, B in Ds:
-        proj = B @ (B.T @ D_all)
-        alongs.append(float(proj @ proj) / tot)
+    for d, B, genes in Ds:
+        own = D_all[genes]              # the shared difference on this path's genes
+        proj = B @ (B.T @ own)
+        alongs.append(float(proj @ proj) / float(own @ own))
     along_frac = float(np.mean(alongs))
     off_frac = 1.0 - along_frac
     k = int(Ds[0][1].shape[1])
@@ -80,7 +85,7 @@ def run(c, reference_arms="pooled"):
     expected = k / dim
     along_p = float(_beta.sf(along_frac, k / 2.0, (dim - k) / 2.0))
     enrich = along_frac / expected
-    cons = tot / float(np.mean([dd @ dd for dd, _ in Ds]))
+    cons = tot / float(np.mean([dd @ dd for dd, _, _ in Ds]))
     print(f"{label:<34s} {reference_arms:<8s} "
           f"residual {r.shift:+.4f} [{r.ci_low:+.4f}, {r.ci_high:+.4f}] "
           f"p={r.p_value:.4g} | alignment {a:+.3f} p={p_align:.4g} "

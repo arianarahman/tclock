@@ -1,0 +1,44 @@
+dataset,time,time_unit,n_units,mean_difference,sd,same_direction_as_mean,control_position,treated_position,at_an_end
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",2.0,hours,7,0.04,0.3786,4,2.066,2.106,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",4.0,hours,7,-0.3229,0.452,6,4.277,3.954,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",6.0,hours,7,0.0371,1.0324,3,5.989,6.026,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",8.0,hours,7,0.1714,0.8842,5,8.054,8.226,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",10.0,hours,7,1.0086,1.2766,5,9.689,10.697,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",12.0,hours,7,1.1,1.3697,5,11.363,12.463,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",18.0,hours,7,-0.0257,4.1453,3,18.506,18.48,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",24.0,hours,7,0.9171,0.7476,7,22.003,22.92,0.143
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",2.0,hours,7,0.0971,0.2649,6,2.009,2.106,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",4.0,hours,7,0.0743,0.3723,3,4.109,4.183,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",6.0,hours,7,-0.2829,0.6922,3,6.486,6.203,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",8.0,hours,7,0.8457,0.5573,7,7.26,8.106,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",10.0,hours,7,3.7371,4.4318,7,9.294,13.031,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",12.0,hours,7,3.2343,1.7045,6,10.783,14.017,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",18.0,hours,7,2.3914,3.7254,4,17.623,20.014,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",24.0,hours,7,0.5571,1.6619,6,21.711,22.269,0.214
+"GSE146532 bronchial epithelium, rhinovirus",24.0,hours,15,5.586,12.9015,9,26.502,32.088,0.633
+"GSE146532 bronchial epithelium, rhinovirus",48.0,hours,15,27.96,14.2891,14,25.386,53.346,0.5
+"GSE146532 bronchial epithelium, rhinovirus",72.0,hours,15,24.786,30.3655,12,38.4,63.186,0.5
+"GSE146532 bronchial epithelium, rhinovirus",96.0,hours,15,8.982,38.4288,7,62.4,71.382,0.5
+"GSE327348 macrophages, SM14 vs vehicle",0.0,hours,6,0.01,0.2829,2,0.135,0.145,0.5
+"GSE327348 macrophages, SM14 vs vehicle",2.0,hours,6,1.935,0.7274,6,0.73,2.665,0.0
+"GSE327348 macrophages, SM14 vs vehicle",4.0,hours,6,4.5617,0.7481,6,0.103,4.665,0.417
+"GSE327348 macrophages, SM14 vs vehicle",6.0,hours,6,1.615,8.8602,5,3.592,5.207,0.333
+"GSE327348 macrophages, SM14 vs vehicle",24.0,hours,6,11.0167,18.0785,4,8.0,19.017,0.583
+"GSE327348 macrophages, LPS vs untreated",0.0,hours,6,0.2183,0.2236,5,0.14,0.358,0.083
+"GSE327348 macrophages, LPS vs untreated",2.0,hours,6,2.8317,0.2015,6,0.188,3.02,0.0
+"GSE327348 macrophages, LPS vs untreated",4.0,hours,6,4.775,0.1369,6,0.08,4.855,0.083
+"GSE327348 macrophages, LPS vs untreated",6.0,hours,6,1.24,9.7983,5,4.043,5.283,0.25
+"GSE327348 macrophages, LPS vs untreated",24.0,hours,6,16.7883,2.053,6,0.057,16.845,0.167
+"GSE327348 macrophages, vehicle vs untreated",0.0,hours,6,2.5283,6.4552,3,2.388,4.917,0.083
+"GSE327348 macrophages, vehicle vs untreated",2.0,hours,6,-8.6233,11.7881,3,11.278,2.655,0.167
+"GSE327348 macrophages, vehicle vs untreated",4.0,hours,6,3.5183,5.3602,5,1.447,4.965,0.167
+"GSE327348 macrophages, vehicle vs untreated",6.0,hours,6,4.55,6.0248,5,4.298,8.848,0.167
+"GSE327348 macrophages, vehicle vs untreated",24.0,hours,6,11.13,8.8846,5,7.1,18.23,0.25
+"GSE210223 bronchial epithelium, SARS-CoV-2",1.0,days,13,0.2204,0.3491,7,1.383,1.603,0.423
+"GSE210223 bronchial epithelium, SARS-CoV-2",3.0,days,14,1.8361,1.2619,13,2.199,4.035,0.107
+"GSE210223 bronchial epithelium, SARS-CoV-2",7.0,days,14,1.5347,4.7163,9,4.917,6.451,0.25
+"GSE210223 bronchial epithelium, SARS-CoV-2",14.0,days,13,-1.0365,5.217,10,12.088,11.052,0.462
+"GSE299837 bronchial epithelium, SARS-CoV-2",1.0,days,9,0.0617,0.0639,6,1.048,1.11,0.5
+"GSE299837 bronchial epithelium, SARS-CoV-2",3.0,days,9,2.5133,0.2456,9,1.0,3.513,0.5
+"GSE299837 bronchial epithelium, SARS-CoV-2",7.0,days,9,-4.1514,3.5559,8,10.111,5.96,0.056
+"GSE299837 bronchial epithelium, SARS-CoV-2",14.0,days,9,-1.7617,0.9265,8,13.933,12.171,0.5

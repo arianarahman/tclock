@@ -1,0 +1,221 @@
+dataset,accession,reference,timepoints,pair_times,statistic,units,n_genes,time_unit,span,shift,ci_low,ci_high,n_pairs,n_units,same_direction,p_value,p_floor
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,donor,2000,hours,24.0,0.3657,-0.2628,0.9943,56,7,34,0.1875,0.015625
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,pair,2000,hours,24.0,0.3657,-0.0847,0.8162,56,56,34,0.109189,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,donor,2000,hours,24.0,-0.0093,-0.0248,0.0062,56,7,30,0.203125,0.015625
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,pair,2000,hours,24.0,-0.0093,-0.0237,0.0051,56,56,30,0.198648,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,control,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,donor,2000,hours,24.0,0.0725,-0.5772,0.7222,56,7,27,0.78125,0.015625
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,control,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,pair,2000,hours,24.0,0.0725,-0.4613,0.6063,56,56,27,0.787762,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,control,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,donor,2000,hours,24.0,0.07,0.0535,0.0865,56,7,48,0.015625,0.015625
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,control,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,pair,2000,hours,24.0,0.07,0.0535,0.0864,56,56,48,1e-05,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,donor,200,hours,24.0,1.9504,0.9446,2.9561,56,7,35,0.015625,0.015625
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,pair,200,hours,24.0,1.9504,1.0498,2.8509,56,56,35,1e-05,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,donor,200,hours,24.0,0.0273,-0.0263,0.081,56,7,31,0.265625,0.015625
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,pair,200,hours,24.0,0.0273,-0.0061,0.0608,56,56,31,0.106949,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,donor,500,hours,24.0,0.9439,0.2365,1.6514,56,7,36,0.015625,0.015625
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,pair,500,hours,24.0,0.9439,0.4297,1.4582,56,56,36,0.00024,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,donor,500,hours,24.0,-0.0004,-0.0433,0.0425,56,7,25,0.984375,0.015625
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,pair,500,hours,24.0,-0.0004,-0.025,0.0242,56,56,25,0.97396,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,donor,5000,hours,24.0,0.4107,-0.3556,1.177,56,7,32,0.234375,0.015625
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,pair,5000,hours,24.0,0.4107,-0.1091,0.9306,56,56,32,0.119739,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,donor,5000,hours,24.0,-0.0089,-0.0131,-0.0046,56,7,34,0.015625,0.015625
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,pair,5000,hours,24.0,-0.0089,-0.0199,0.0021,56,56,34,0.108569,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,donor,2000,hours,24.0,1.3318,0.5757,2.0879,56,7,42,0.015625,0.015625
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,pair,2000,hours,24.0,1.3318,0.646,2.0176,56,56,42,5e-05,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,donor,2000,hours,24.0,-0.0202,-0.0431,0.0027,56,7,31,0.0625,0.015625
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,pair,2000,hours,24.0,-0.0202,-0.0402,-0.0002,56,56,31,0.0457,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,control,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,donor,2000,hours,24.0,1.225,0.2649,2.1851,56,7,32,0.03125,0.015625
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,control,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,pair,2000,hours,24.0,1.225,0.2843,2.1657,56,56,32,0.00955,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,control,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,donor,2000,hours,24.0,0.1288,0.1018,0.1558,56,7,52,0.015625,0.015625
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,control,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,pair,2000,hours,24.0,0.1288,0.1083,0.1493,56,56,52,1e-05,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,donor,200,hours,24.0,3.3346,2.2442,4.425,56,7,39,0.015625,0.015625
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,pair,200,hours,24.0,3.3346,2.1581,4.5112,56,56,39,1e-05,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,donor,200,hours,24.0,0.024,-0.0212,0.0691,56,7,34,0.25,0.015625
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,pair,200,hours,24.0,0.024,-0.0111,0.0591,56,56,34,0.174718,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,donor,500,hours,24.0,2.1846,1.4158,2.9535,56,7,41,0.015625,0.015625
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,pair,500,hours,24.0,2.1846,1.3364,3.0329,56,56,41,1e-05,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,donor,500,hours,24.0,-0.014,-0.0535,0.0255,56,7,29,0.4375,0.015625
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,pair,500,hours,24.0,-0.014,-0.0423,0.0143,56,56,29,0.328497,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,donor,5000,hours,24.0,1.1554,0.3455,1.9652,56,7,38,0.03125,0.015625
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",position,pair,5000,hours,24.0,1.1554,0.4541,1.8566,56,56,38,0.00028,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,donor,5000,hours,24.0,-0.0151,-0.0331,0.0029,56,7,32,0.09375,0.015625
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,pooled,all paired timepoints,"2, 4, 6, 8, 10, 12, 18, 24",residual,pair,5000,hours,24.0,-0.0151,-0.0306,0.0004,56,56,32,0.054949,0.0
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",position,donor,2000,hours,72.0,16.8285,6.5698,27.0872,60,15,42,0.00531,6.1e-05
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",position,pair,2000,hours,72.0,16.8285,9.7419,23.9151,60,60,42,8e-05,0.0
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",residual,donor,2000,hours,72.0,-0.2433,-0.2795,-0.2071,60,15,52,6.1e-05,6.1e-05
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",residual,pair,2000,hours,72.0,-0.2433,-0.289,-0.1977,60,60,52,1e-05,0.0
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,control,all paired timepoints,"24, 48, 72, 96",position,donor,2000,hours,72.0,-3.7575,-8.965,1.45,60,15,27,0.146179,6.1e-05
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,control,all paired timepoints,"24, 48, 72, 96",position,pair,2000,hours,72.0,-3.7575,-9.5737,2.0587,60,60,27,0.200098,0.0
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,control,all paired timepoints,"24, 48, 72, 96",residual,donor,2000,hours,72.0,0.2746,0.2038,0.3453,60,15,56,6.1e-05,6.1e-05
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,control,all paired timepoints,"24, 48, 72, 96",residual,pair,2000,hours,72.0,0.2746,0.2237,0.3255,60,60,56,1e-05,0.0
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",position,donor,200,hours,72.0,27.9855,22.4897,33.4813,60,15,53,6.1e-05,6.1e-05
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",position,pair,200,hours,72.0,27.9855,22.3746,33.5964,60,60,53,1e-05,0.0
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",residual,donor,200,hours,72.0,-0.215,-0.2598,-0.1703,60,15,52,6.1e-05,6.1e-05
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",residual,pair,200,hours,72.0,-0.215,-0.2708,-0.1593,60,60,52,1e-05,0.0
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",position,donor,500,hours,72.0,25.245,18.1315,32.3585,60,15,49,0.000122,6.1e-05
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",position,pair,500,hours,72.0,25.245,19.1798,31.3102,60,60,49,1e-05,0.0
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",residual,donor,500,hours,72.0,-0.2425,-0.2822,-0.2027,60,15,51,6.1e-05,6.1e-05
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",residual,pair,500,hours,72.0,-0.2425,-0.2944,-0.1905,60,60,51,1e-05,0.0
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",position,donor,5000,hours,72.0,15.8535,5.0904,26.6166,60,15,41,0.009766,6.1e-05
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",position,pair,5000,hours,72.0,15.8535,8.6524,23.0546,60,60,41,0.00011,0.0
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",residual,donor,5000,hours,72.0,-0.2147,-0.2501,-0.1793,60,15,52,6.1e-05,6.1e-05
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,pooled,all paired timepoints,"24, 48, 72, 96",residual,pair,5000,hours,72.0,-0.2147,-0.257,-0.1724,60,60,52,1e-05,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,2000,hours,24.0,3.8277,-1.8598,9.5152,30,6,23,0.125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,2000,hours,24.0,3.8277,0.3717,7.2837,30,30,23,0.02941,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,2000,hours,24.0,-0.0775,-0.1126,-0.0424,30,6,20,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,2000,hours,24.0,-0.0775,-0.1179,-0.037,30,30,20,0.00033,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,2000,hours,24.0,4.7821,-2.2891,11.8532,24,6,21,0.125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,2000,hours,24.0,4.7821,0.4917,9.0725,24,24,21,0.02949,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,2000,hours,24.0,-0.0991,-0.1341,-0.064,24,6,19,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,2000,hours,24.0,-0.0991,-0.1437,-0.0544,24,24,19,6e-05,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",position,donor,2000,hours,24.0,-3.107,-6.5416,0.3276,30,6,19,0.125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",position,pair,2000,hours,24.0,-3.107,-6.3613,0.1473,30,30,19,0.062149,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,2000,hours,24.0,0.0188,0.007,0.0306,30,6,26,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,2000,hours,24.0,0.0188,0.0118,0.0258,30,30,26,4e-05,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,control,after baseline,"2, 4, 6, 24",position,donor,2000,hours,24.0,-4.7283,-8.0268,-1.4299,24,6,16,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,control,after baseline,"2, 4, 6, 24",position,pair,2000,hours,24.0,-4.7283,-7.5183,-1.9383,24,24,16,0.00236,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,control,after baseline,"2, 4, 6, 24",residual,donor,2000,hours,24.0,0.0224,0.0094,0.0355,24,6,23,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,control,after baseline,"2, 4, 6, 24",residual,pair,2000,hours,24.0,0.0224,0.0161,0.0288,24,24,23,1e-05,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,200,hours,24.0,3.4943,-1.5377,8.5263,30,6,22,0.125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,200,hours,24.0,3.4943,0.1051,6.8835,30,30,22,0.04215,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,200,hours,24.0,-0.1161,-0.1743,-0.0579,30,6,20,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,200,hours,24.0,-0.1161,-0.1732,-0.059,30,30,20,0.00032,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,200,hours,24.0,4.3308,-1.9271,10.5888,24,6,21,0.125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,200,hours,24.0,4.3308,0.1042,8.5575,24,24,21,0.04474,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,200,hours,24.0,-0.1437,-0.2031,-0.0842,24,6,19,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,200,hours,24.0,-0.1437,-0.2059,-0.0814,24,24,19,0.00013,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,500,hours,24.0,3.6497,-1.9527,9.252,30,6,22,0.125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,500,hours,24.0,3.6497,0.2254,7.0739,30,30,22,0.03546,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,500,hours,24.0,-0.1026,-0.1558,-0.0494,30,6,20,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,500,hours,24.0,-0.1026,-0.1561,-0.0491,30,30,20,0.00061,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,500,hours,24.0,4.5375,-2.4465,11.5215,24,6,21,0.125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,500,hours,24.0,4.5375,0.275,8.8,24,24,21,0.03677,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,500,hours,24.0,-0.1289,-0.1777,-0.0801,24,6,18,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,500,hours,24.0,-0.1289,-0.1868,-0.071,24,24,18,0.00014,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,5000,hours,24.0,1.401,-5.8489,8.6509,30,6,20,0.5,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,5000,hours,24.0,1.401,-2.51,5.312,30,30,20,0.473025,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,5000,hours,24.0,-0.0556,-0.081,-0.0302,30,6,22,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,5000,hours,24.0,-0.0556,-0.0855,-0.0257,30,30,22,0.00027,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,5000,hours,24.0,1.785,-7.2627,10.8327,24,6,18,0.5,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,5000,hours,24.0,1.785,-3.1672,6.7372,24,24,18,0.463475,0.0
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,5000,hours,24.0,-0.0716,-0.0998,-0.0434,24,6,20,0.03125,0.03125
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,5000,hours,24.0,-0.0716,-0.1048,-0.0384,24,24,20,1e-05,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,2000,hours,24.0,5.1707,3.0833,7.258,30,6,28,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,2000,hours,24.0,5.1707,2.41,7.9313,30,30,28,0.00051,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,2000,hours,24.0,-0.0368,-0.0929,0.0194,30,6,23,0.1875,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,2000,hours,24.0,-0.0368,-0.0789,0.0054,30,30,23,0.082649,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,2000,hours,24.0,6.4088,3.8168,9.0007,24,6,23,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,2000,hours,24.0,6.4088,3.1132,9.7043,24,24,23,0.00057,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,2000,hours,24.0,-0.0585,-0.0946,-0.0225,24,6,19,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,2000,hours,24.0,-0.0585,-0.0905,-0.0266,24,24,19,0.00124,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",position,donor,2000,hours,24.0,-1.961,-5.8911,1.9691,30,6,18,0.28125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",position,pair,2000,hours,24.0,-1.961,-4.8944,0.9724,30,30,18,0.183238,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,2000,hours,24.0,0.045,0.0063,0.0837,30,6,25,0.09375,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,2000,hours,24.0,0.045,0.0216,0.0685,30,30,25,0.00052,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,control,after baseline,"2, 4, 6, 24",position,donor,2000,hours,24.0,-3.0196,-7.7535,1.7143,24,6,16,0.1875,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,control,after baseline,"2, 4, 6, 24",position,pair,2000,hours,24.0,-3.0196,-6.448,0.4088,24,24,16,0.082299,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,control,after baseline,"2, 4, 6, 24",residual,donor,2000,hours,24.0,0.0474,0.0157,0.079,24,6,21,0.0625,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,control,after baseline,"2, 4, 6, 24",residual,pair,2000,hours,24.0,0.0474,0.0224,0.0723,24,24,21,0.00075,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,200,hours,24.0,5.149,2.8703,7.4277,30,6,25,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,200,hours,24.0,5.149,2.3769,7.9211,30,30,25,0.00051,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,200,hours,24.0,-0.0096,-0.097,0.0778,30,6,17,0.75,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,200,hours,24.0,-0.0096,-0.0609,0.0416,30,30,17,0.724963,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,200,hours,24.0,6.3496,3.5829,9.1163,24,6,23,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,200,hours,24.0,6.3496,3.0271,9.672,24,24,23,0.00059,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,200,hours,24.0,-0.0329,-0.0814,0.0155,24,6,14,0.1875,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,200,hours,24.0,-0.0329,-0.0607,-0.0051,24,24,14,0.02032,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,500,hours,24.0,5.1633,2.9659,7.3608,30,6,25,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,500,hours,24.0,5.1633,2.4405,7.8862,30,30,25,0.00042,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,500,hours,24.0,-0.0042,-0.0876,0.0791,30,6,19,0.84375,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,500,hours,24.0,-0.0042,-0.0559,0.0474,30,30,19,0.878411,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,500,hours,24.0,6.385,3.6991,9.0709,24,6,23,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,500,hours,24.0,6.385,3.1356,9.6344,24,24,23,0.00044,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,500,hours,24.0,-0.0284,-0.0772,0.0204,24,6,15,0.21875,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,500,hours,24.0,-0.0284,-0.0633,0.0065,24,24,15,0.104009,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,5000,hours,24.0,5.1063,3.0991,7.1136,30,6,28,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,5000,hours,24.0,5.1063,2.2992,7.9135,30,30,28,0.00069,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,5000,hours,24.0,-0.0506,-0.0819,-0.0193,30,6,25,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,5000,hours,24.0,-0.0506,-0.0827,-0.0185,30,30,25,0.00311,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,5000,hours,24.0,6.3575,3.8288,8.8862,24,6,23,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,5000,hours,24.0,6.3575,3.0036,9.7114,24,24,23,0.00062,0.0
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,5000,hours,24.0,-0.0709,-0.0952,-0.0465,24,6,21,0.03125,0.03125
+"GSE327348 macrophages, LPS vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,5000,hours,24.0,-0.0709,-0.0966,-0.0451,24,24,21,3e-05,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,2000,hours,24.0,2.6207,-3.6619,8.9032,30,6,21,0.46875,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,2000,hours,24.0,2.6207,-1.0767,6.318,30,30,21,0.159428,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,2000,hours,24.0,-0.0003,-0.0039,0.0032,30,6,19,0.78125,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,2000,hours,24.0,-0.0003,-0.0026,0.0019,30,30,19,0.756762,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,2000,hours,24.0,2.6438,-3.7639,9.0514,24,6,18,0.46875,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,2000,hours,24.0,2.6438,-1.8758,7.1633,24,24,18,0.238418,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,2000,hours,24.0,-0.0018,-0.0044,0.0008,24,6,17,0.09375,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,2000,hours,24.0,-0.0018,-0.0036,0.0,24,24,17,0.053429,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",position,donor,2000,hours,24.0,-0.658,-6.7285,5.4125,30,6,13,0.8125,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",position,pair,2000,hours,24.0,-0.658,-4.5713,3.2553,30,30,13,0.735093,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,2000,hours,24.0,0.0017,0.0,0.0034,30,6,23,0.03125,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,control,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,2000,hours,24.0,0.0017,0.0001,0.0034,30,30,23,0.04002,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,control,after baseline,"2, 4, 6, 24",position,donor,2000,hours,24.0,-1.5617,-8.4281,5.3048,24,6,11,0.65625,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,control,after baseline,"2, 4, 6, 24",position,pair,2000,hours,24.0,-1.5617,-6.3148,3.1915,24,24,11,0.504445,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,control,after baseline,"2, 4, 6, 24",residual,donor,2000,hours,24.0,0.0023,0.0014,0.0033,24,6,19,0.03125,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,control,after baseline,"2, 4, 6, 24",residual,pair,2000,hours,24.0,0.0023,0.0008,0.0039,24,24,19,0.00284,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,200,hours,24.0,-1.2223,-9.5347,7.09,30,6,14,0.6875,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,200,hours,24.0,-1.2223,-6.6096,4.165,30,30,14,0.642794,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,200,hours,24.0,-0.0031,-0.0146,0.0084,30,6,20,0.53125,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,200,hours,24.0,-0.0031,-0.0102,0.004,30,30,20,0.386056,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,200,hours,24.0,-1.7504,-10.6955,7.1947,24,6,10,0.59375,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,200,hours,24.0,-1.7504,-8.2696,4.7687,24,24,10,0.581054,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,200,hours,24.0,-0.0055,-0.019,0.008,24,6,16,0.34375,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,200,hours,24.0,-0.0055,-0.0137,0.0026,24,24,16,0.176048,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,500,hours,24.0,-1.0657,-9.4883,7.357,30,6,15,0.75,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,500,hours,24.0,-1.0657,-5.5012,3.3699,30,30,15,0.627314,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,500,hours,24.0,-0.0001,-0.0065,0.0062,30,6,16,0.90625,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,500,hours,24.0,-0.0001,-0.0038,0.0035,30,30,16,0.938971,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,500,hours,24.0,-2.1596,-10.6987,6.3795,24,6,11,0.5,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,500,hours,24.0,-2.1596,-7.0216,2.7024,24,24,11,0.368916,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,500,hours,24.0,-0.0011,-0.0076,0.0054,24,6,14,0.625,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,500,hours,24.0,-0.0011,-0.0054,0.0031,24,24,14,0.587244,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,donor,5000,hours,24.0,0.8543,-6.1723,7.881,30,6,17,0.8125,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",position,pair,5000,hours,24.0,0.8543,-2.8985,4.6071,30,30,17,0.647694,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,donor,5000,hours,24.0,-0.0005,-0.0029,0.0019,30,6,17,0.625,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,all paired timepoints,"0, 2, 4, 6, 24",residual,pair,5000,hours,24.0,-0.0005,-0.0022,0.0012,30,30,17,0.578044,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,donor,5000,hours,24.0,0.5021,-7.1403,8.1445,24,6,14,0.875,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",position,pair,5000,hours,24.0,0.5021,-4.1123,5.1165,24,24,14,0.825152,0.0
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,donor,5000,hours,24.0,-0.0015,-0.0032,0.0002,24,6,15,0.0625,0.03125
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,pooled,after baseline,"2, 4, 6, 24",residual,pair,5000,hours,24.0,-0.0015,-0.0026,-0.0003,24,24,15,0.0139,0.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",position,donor,2000,days,13.0,0.7911,-0.3167,1.899,54,14,32,0.146362,0.000122
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",position,pair,2000,days,13.0,0.6774,-0.3201,1.675,54,54,32,0.179218,0.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",residual,donor,2000,days,13.0,-0.1104,-0.148,-0.0729,54,14,42,0.000122,0.000122
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",residual,pair,2000,days,13.0,-0.111,-0.1547,-0.0673,54,54,42,1e-05,0.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,control,all paired timepoints,"1, 3, 7, 14",position,donor,2000,days,13.0,3.0021,1.6575,4.3466,54,14,26,0.000488,0.000122
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,control,all paired timepoints,"1, 3, 7, 14",position,pair,2000,days,13.0,2.9604,1.626,4.2948,54,54,26,3e-05,0.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,control,all paired timepoints,"1, 3, 7, 14",residual,donor,2000,days,13.0,0.2097,0.1697,0.2496,54,14,50,0.000122,0.000122
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,control,all paired timepoints,"1, 3, 7, 14",residual,pair,2000,days,13.0,0.2121,0.1821,0.2421,54,54,50,1e-05,0.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",position,donor,200,days,13.0,-0.4914,-1.5986,0.6159,54,14,20,0.345459,0.000122
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",position,pair,200,days,13.0,-0.5722,-1.8348,0.6905,54,54,20,0.365416,0.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",residual,donor,200,days,13.0,-0.1759,-0.2096,-0.1423,54,14,47,0.000122,0.000122
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",residual,pair,200,days,13.0,-0.1777,-0.2164,-0.139,54,54,47,1e-05,0.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",position,donor,500,days,13.0,-0.3023,-1.4095,0.8048,54,14,20,0.556152,0.000122
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",position,pair,500,days,13.0,-0.3885,-1.6289,0.8519,54,54,20,0.531105,0.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",residual,donor,500,days,13.0,-0.1453,-0.1788,-0.1118,54,14,45,0.000122,0.000122
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",residual,pair,500,days,13.0,-0.1464,-0.1862,-0.1066,54,54,45,1e-05,0.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",position,donor,5000,days,13.0,1.3578,0.3105,2.405,54,14,36,0.01062,0.000122
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",position,pair,5000,days,13.0,1.2578,0.3322,2.1833,54,54,36,0.00716,0.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",residual,donor,5000,days,13.0,-0.0859,-0.1205,-0.0513,54,14,42,0.000122,0.000122
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,pooled,all paired timepoints,"1, 3, 7, 14",residual,pair,5000,days,13.0,-0.0866,-0.1286,-0.0445,54,54,42,0.00012,0.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",position,donor,2000,days,13.0,-0.8345,-1.5956,-0.0735,36,9,16,0.039062,0.003906
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",position,pair,2000,days,13.0,-0.8345,-1.863,0.194,36,36,16,0.108449,0.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",residual,donor,2000,days,13.0,-0.1887,-0.2127,-0.1647,36,9,27,0.003906,0.003906
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",residual,pair,2000,days,13.0,-0.1887,-0.2596,-0.1179,36,36,27,1e-05,0.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,control,all paired timepoints,"1, 3, 7, 14",position,donor,2000,days,13.0,-0.0352,-0.9717,0.9012,36,9,16,0.929688,0.003906
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,control,all paired timepoints,"1, 3, 7, 14",position,pair,2000,days,13.0,-0.0352,-1.0392,0.9687,36,36,16,0.944701,0.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,control,all paired timepoints,"1, 3, 7, 14",residual,donor,2000,days,13.0,0.2064,0.1786,0.2343,36,9,35,0.003906,0.003906
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,control,all paired timepoints,"1, 3, 7, 14",residual,pair,2000,days,13.0,0.2064,0.1708,0.242,36,36,35,1e-05,0.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",position,donor,200,days,13.0,-0.0594,-1.8297,1.7108,36,9,15,0.941406,0.003906
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",position,pair,200,days,13.0,-0.0594,-1.4479,1.3291,36,36,15,0.930181,0.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",residual,donor,200,days,13.0,-0.2583,-0.2929,-0.2236,36,9,31,0.003906,0.003906
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",residual,pair,200,days,13.0,-0.2583,-0.3319,-0.1846,36,36,31,1e-05,0.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",position,donor,500,days,13.0,-0.7645,-1.8913,0.3622,36,9,17,0.152344,0.003906
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",position,pair,500,days,13.0,-0.7645,-1.8955,0.3665,36,36,17,0.178238,0.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",residual,donor,500,days,13.0,-0.2291,-0.262,-0.1962,36,9,28,0.003906,0.003906
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",residual,pair,500,days,13.0,-0.2291,-0.305,-0.1533,36,36,28,1e-05,0.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",position,donor,5000,days,13.0,-1.1051,-2.3806,0.1704,36,9,18,0.058594,0.003906
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",position,pair,5000,days,13.0,-1.1051,-2.2227,0.0125,36,36,18,0.051519,0.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",residual,donor,5000,days,13.0,-0.1648,-0.1874,-0.1422,36,9,27,0.003906,0.003906
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,pooled,all paired timepoints,"1, 3, 7, 14",residual,pair,5000,days,13.0,-0.1648,-0.2301,-0.0995,36,36,27,1e-05,0.0

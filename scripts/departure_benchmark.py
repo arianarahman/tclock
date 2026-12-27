@@ -64,9 +64,10 @@ def one_run(L, meta, reference_arms, TIMES=BASE_TIMES):
         res_t.extend(ot)
         res_c.extend(oc)
         units.extend([donor] * len(tc))
-        # each donor's path is its own, so its deviation vectors are averaged
-        # here and the donors are brought together afterwards
-        V = deviation_vectors(path, L[tc].values, L[cc].values)
+        # each donor's path is its own and keeps its own genes, so its
+        # deviation vectors are written into the space of all genes, averaged
+        # here, and the donors brought together afterwards gene by gene
+        V = deviation_vectors(path, L[tc].values, L[cc].values, all_genes=True)
         per_donor.append(_unit(V.mean(axis=1, keepdims=True), axis=0))
     V = np.concatenate(per_donor, axis=1)
     a = alignment(V)

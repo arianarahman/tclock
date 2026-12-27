@@ -1,0 +1,7 @@
+series,time_unit,n_units,n_timepoints,n_samples,mean_abs_error_sampled,rank_correlation_sampled,n_held_out,share_between_neighbours,mean_error_held_out,mean_abs_error_held_out,mean_abs_error_nearest_timepoint,mean_abs_error_share_of_gap,rank_correlation_held_out
+GSE129486,hours,7,9,63,1.155,0.982,49,0.959,0.882,0.945,2.571,0.17,0.98
+GSE146532,hours,15,4,60,7.71,0.911,30,0.967,0.344,6.096,24.0,0.127,0.867
+GSE327348 Veh,hours,6,5,30,5.8,0.625,18,0.556,4.364,5.332,2.0,0.819,0.472
+GSE327348 Unt,hours,6,5,30,6.594,0.018,18,0.444,4.229,6.291,2.0,1.141,-0.289
+GSE210223,days,14,4,54,2.19,0.702,28,0.5,1.988,3.582,3.0,0.449,0.39
+GSE299837,days,9,4,36,0.722,0.971,18,0.889,1.632,2.255,3.0,0.313,0.546

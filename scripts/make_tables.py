@@ -30,6 +30,24 @@ NAMES = {
     "GSE168126 airway epithelium, NICD3": "NICD3",
 }
 ORDER = list(NAMES)
+ADDED = {
+    "GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF":
+        ("IL-17A 1 ng/mL with TNF vs TNF", "GSE129486"),
+    "GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF":
+        ("IL-17A 10 ng/mL with TNF vs TNF", "GSE129486"),
+    "GSE146532 bronchial epithelium, rhinovirus":
+        ("Rhinovirus vs mock infection", "GSE146532"),
+    "GSE327348 macrophages, SM14 vs vehicle":
+        ("SM14 vs vehicle", "GSE327348 Veh"),
+    "GSE327348 macrophages, LPS vs untreated":
+        ("LPS vs untreated", "GSE327348 Unt"),
+    "GSE327348 macrophages, vehicle vs untreated":
+        ("Vehicle vs untreated", "GSE327348 Unt"),
+    "GSE210223 bronchial epithelium, SARS-CoV-2":
+        ("SARS-CoV-2 vs mock, first donors (days)", "GSE210223"),
+    "GSE299837 bronchial epithelium, SARS-CoV-2":
+        ("SARS-CoV-2 vs mock, further donors (days)", "GSE299837"),
+}
 FILES = {
     "GSE266618": ("GSE266618\\_counts.csv.gz", 3),
     "GSE272885": ("GSE272885\\_02a\\_dkotrna\\_txcounts.txt.gz", 6),
@@ -528,6 +546,29 @@ def raptor():
           "Comparison & Unit & RAPToR ages & $P$ & tclock positions & $P$ & "
           "RAPToR ages & tclock positions & Rank corr.", rows, colsep="3pt")
 
+    # The four choices in which the two procedures differ, changed one at a
+    # time from RAPToR as recommended, on the pooled reference.
+    g = read("raptor_components.csv").set_index(
+        ["dataset", "input", "interpolation", "correlation", "genes"])["shift"]
+    walk = [("RAPToR", "spline", "spearman", "all"),
+            ("RAPToR", "polyline", "spearman", "all"),
+            ("tclock", "spline", "spearman", "all"),
+            ("RAPToR", "spline", "pearson", "all"),
+            ("RAPToR", "spline", "spearman", "2000"),
+            ("tclock", "tclock", "tclock", "tclock")]
+    rows = []
+    for name in ORDER:
+        if (name,) + walk[0] not in g.index:
+            continue
+        u = "h" if p.loc[name].time_unit == "hours" else "d"
+        rows.append(" & ".join([NAMES[name], u]
+                               + [num(g[(name,) + k], 2, True) for k in walk]))
+    write("s17b_raptor_choices", "@{}llrrrrrr@{}",
+          " & & & \\multicolumn{4}{c}{One choice changed to that of tclock} & "
+          "\\\\\n\\cmidrule(lr){4-7}\n"
+          "Comparison & Unit & RAPToR as recommended & Polyline & Input & "
+          "Pearson & 2000 genes & tclock", rows)
+
 
 def known_time():
     d = read("held_out_timepoint.csv")
@@ -602,6 +643,107 @@ def known_time():
           size="\\scriptsize")
 
 
+def added_series():
+    e = read("added_estimates.csv")
+    e = e[(e.statistic == "position") & (e.units == "donor")
+          & (e.timepoints == "all paired timepoints") & (e.n_genes == 2000)]
+    d = read("added_departure.csv")
+    d = d[d.reference == "pooled"].set_index("dataset")
+    # The rank correlation of the control samples with their sampling times,
+    # from the placements themselves and not from the rounded summary.
+    k = read("added_held_out_timepoint.csv").groupby("series")[
+        ["time", "position_timepoint_sampled"]].apply(
+        lambda g: g.time.corr(g.position_timepoint_sampled, method="spearman"))
+    r = read("added_raptor_comparison.csv")
+    rows = []
+    for name, (label, series) in ADDED.items():
+        a = e[(e.dataset == name) & (e.reference == "pooled")].iloc[0]
+        b = e[(e.dataset == name) & (e.reference == "control")].iloc[0]
+        ra = r[(r.dataset == name) & (r.reference == "pooled")].iloc[0]
+        rb = r[(r.dataset == name) & (r.reference == "control")].iloc[0]
+        rows.append(" & ".join([
+            label, str(int(a.n_units)), interval(a), pval(a.p_value),
+            pval(a.p_floor), interval(b),
+            num(ra.raptor_shift, 2, True), num(rb.raptor_shift, 2, True),
+            num(d.loc[name].alignment, 2), pval(d.loc[name].alignment_p),
+            num(k.loc[series], 2)]))
+        if name.endswith(("10 ng/mL with TNF", "rhinovirus", "vehicle vs untreated")):
+            rows.append("\\addlinespace[2pt]")
+    write("s19_added_series", "@{}lrlrrlrrrrr@{}",
+          " & & \\multicolumn{4}{c}{Shift, tclock} & "
+          "\\multicolumn{2}{c}{Shift, RAPToR} & "
+          "\\multicolumn{2}{c}{Direction} & Control\\\\\n"
+          "\\cmidrule(lr){3-6}\\cmidrule(lr){7-8}\\cmidrule(lr){9-10}\n"
+          "Comparison & Units & Pooled reference & $P$ & Floor & "
+          "Control-only reference & Pooled & Control-only & $A$ & $P$ & "
+          "rank corr.", rows, colsep="3pt")
+
+
+def calibration():
+    s = read("calibration_summary.csv")
+    g = s[s.grouping == "gap between neighbouring reference timepoints"]
+    rows = [" & ".join([
+        r.group.replace(" h", ""), str(r.n_designs), str(r.n_placements),
+        num(r.mean_abs_error_nearest_timepoint, 2),
+        num(r.tclock_mean_error, 2, True), num(r.tclock_mean_abs_error, 2),
+        f"{100 * r.tclock_share_between_neighbours:.0f}\\%"])
+        for r in g.itertuples()]
+    write("s20_calibration_gap", "@{}rrrrrrr@{}",
+          "Gap (h) & Designs & Placements & Nearer timepoint (h) & "
+          "Mean error (h) & Mean absolute error (h) & Between neighbours", rows)
+
+    label = {"one timepoint left out": "All other timepoints",
+             "every other timepoint": "0, 4, 8, 12, 24 h"}
+    g = s[s.grouping.isin(["design", "design and time window"])]
+    rows = []
+    for r in g.itertuples():
+        design, _, window = r.group.partition("; ")
+        if not window and rows:
+            rows.append("\\addlinespace[2pt]")
+        rows.append(" & ".join([
+            "" if window else label.get(design, design),
+            window.replace(" to ", "--") if window else "All",
+            str(r.n_placements), num(r.mean_gap, 1),
+            num(r.mean_abs_error_nearest_timepoint, 2),
+            num(r.tclock_mean_error, 2, True), num(r.tclock_mean_abs_error, 2),
+            f"{100 * r.tclock_share_between_neighbours:.0f}\\%",
+            num(r.raptor_mean_error, 2, True), num(r.raptor_mean_abs_error, 2),
+            f"{100 * r.raptor_share_between_neighbours:.0f}\\%"]))
+    write("s20b_calibration_designs", "@{}llrrrrrrrrr@{}",
+          " & & & & & \\multicolumn{3}{c}{tclock} & "
+          "\\multicolumn{3}{c}{RAPToR}\\\\\n"
+          "\\cmidrule(lr){6-8}\\cmidrule(l){9-11}\n"
+          "Reference timepoints & Sample taken at & Placements & Mean gap (h) & "
+          "Nearer timepoint (h) & Mean error & Abs.\\ error & Between & "
+          "Mean error & Abs.\\ error & Between", rows)
+
+
+def known_shift():
+    k = read("known_shift.csv")
+    rows = []
+    for name, g in k.groupby("construction", sort=False):
+        a = g[g.reference == "pooled"].iloc[0]
+        b = g[g.reference == "control"].iloc[0]
+        share = lambda x: f"{100 * x / a.true_shift:.0f}\\%"
+        rows.append(" & ".join([
+            name[0].upper() + name[1:], a.reference_timepoints,
+            num(a.true_shift, 0, True),
+            interval(a), share(a["shift"]),
+            interval(b), share(b["shift"]),
+            interval(a, 2, "raptor_ci_low", "raptor_ci_high", "raptor_shift"),
+            share(a.raptor_shift),
+            interval(b, 2, "raptor_ci_low", "raptor_ci_high", "raptor_shift"),
+            share(b.raptor_shift),
+            num(a.alignment, 3), pval(a.alignment_p)]))
+    write("s21_known_shift", "@{}llrlrlrlrlrrr@{}",
+          " & & & \\multicolumn{4}{c}{tclock} & \\multicolumn{4}{c}{RAPToR} & "
+          "\\multicolumn{2}{c}{Direction}\\\\\n"
+          "\\cmidrule(lr){4-7}\\cmidrule(lr){8-11}\\cmidrule(l){12-13}\n"
+          "Shifted arm & Path through (h) & True & Pooled reference & & "
+          "Control-only reference & & Pooled reference & & "
+          "Control-only reference & & $A$ & $P$", rows, colsep="3pt")
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     import sys
@@ -609,6 +751,7 @@ if __name__ == "__main__":
                             "donor_correlation", "recovery", "per_timepoint",
                             "read_depth", "departure", "alignment_methods",
                             "screen", "mixed_models", "second_trajectory",
-                            "raptor", "known_time"]
+                            "raptor", "known_time", "added_series",
+                            "calibration", "known_shift"]
     for name in todo:
         globals()[name]()

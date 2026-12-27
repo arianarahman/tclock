@@ -36,6 +36,10 @@ all, the ``v_i`` are unrelated directions and ``A`` has expectation zero. Under
 a shared departure ``A`` is positive, and it is roughly the share of a unit's
 off-path difference that is common to the units.
 
+When each donor is placed on a path built from the other donors, every path
+keeps its own genes, so the donors' vectors have to be compared gene by gene:
+ask :func:`deviation_vectors` for ``all_genes=True`` before stacking them.
+
 Two limits. The path must be built from both arms: with samples centred within
 donor, the mean difference between the arms lies inside the span of a path
 built from control samples alone, so projecting out that span removes exactly
@@ -54,8 +58,8 @@ import numpy as np
 
 from .estimate import DEFAULT_SEED, pd_unique
 
-__all__ = ["deviation_vectors", "path_basis", "alignment", "alignment_p",
-           "test_departure", "decompose", "DepartureResult"]
+__all__ = ["deviation_vectors", "in_all_genes", "path_basis", "alignment",
+           "alignment_p", "test_departure", "decompose", "DepartureResult"]
 
 
 @dataclass
@@ -95,13 +99,46 @@ def _prepare(path, X):
     return _unit(x, axis=0)
 
 
-def deviation_vectors(path, X_treated, X_control):
+def in_all_genes(path, V, n_all_genes):
+    """Vectors over a path's own genes, written into the space of all genes.
+
+    A path keeps the genes that vary most in its own reference, so two paths
+    built from different donors keep different genes, and row ``i`` of a vector
+    from one is not the gene of row ``i`` of a vector from the other. Vectors
+    from different paths can only be compared gene by gene. This puts each
+    value at the row of its gene in the full expression matrix and leaves the
+    genes the path does not use at zero.
+    """
+    V = np.asarray(V, dtype=float)
+    if V.ndim == 1:
+        V = V[:, None]
+    if V.shape[0] != len(path.genes):
+        raise ValueError(f"{V.shape[0]} rows for a path of {len(path.genes)} genes")
+    if n_all_genes <= int(np.max(path.genes)):
+        raise ValueError(f"the path indexes gene {int(np.max(path.genes))} but "
+                         f"n_all_genes is {n_all_genes}")
+    out = np.zeros((int(n_all_genes), V.shape[1]))
+    out[np.asarray(path.genes)] = V
+    return out
+
+
+def deviation_vectors(path, X_treated, X_control, all_genes: bool = False):
     """Off-path deviation of each treated sample relative to its control.
 
     For each pair the treated sample's difference from its control is taken in
     the normalised gene space, and everything in the span of the path is
     removed (see :func:`path_basis`). What is left is the part of the
     difference the trajectory cannot express.
+
+    Parameters
+    ----------
+    all_genes : bool
+        Return the vectors in the space of every gene of the expression matrix
+        (see :func:`in_all_genes`) instead of the path's own genes. Use it
+        whenever vectors from more than one path are brought together, as when
+        every donor is placed on a path built from the other donors: the paths
+        then select different genes, and the vectors agree row for row only in
+        the space of all genes. ``X_treated`` must then hold every gene.
 
     Returns
     -------
@@ -115,7 +152,11 @@ def deviation_vectors(path, X_treated, X_control):
                          "samples: the arms must be paired")
     d = t - c
     B = path_basis(path)                             # (n_genes, k)
-    return _unit(d - B @ (B.T @ d), axis=0)
+    V = _unit(d - B @ (B.T @ d), axis=0)
+    if not all_genes:
+        return V
+    n_all = np.asarray(X_treated).shape[0]
+    return in_all_genes(path, V, n_all)
 
 
 def path_basis(path, tol: float = 1e-8):

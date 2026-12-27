@@ -12,9 +12,9 @@ give a perturbed and a control sample at every timepoint. It
    other donors, and estimates the paired difference in position with **the
    donor as the unit of replication**, an exact sign-flip test, and the smallest
    P value the design can give reported beside every P value;
-2. tests whether the arms differ in something other than timing, by the
-   **agreement in direction between donors** of the part of the difference that
-   the path cannot express;
+2. tests whether donors share a difference that the path cannot express, by
+   the **agreement in direction between donors** of that part of the
+   difference;
 3. calibrates the profiles of a **pooled screen** against control cells
    resampled to the same number of cells.
 
@@ -25,7 +25,7 @@ Author: Ariana Rahman
 ```bash
 pip install -e .            # numpy, scipy, pandas
 pip install -e '.[dev]'     # and pytest
-pytest -q                   # 40 tests
+pytest -q                   # 44 tests
 ```
 
 `requirements.txt` lists the exact versions with which the results of the paper
@@ -89,11 +89,13 @@ pert = (arm == "perturbed") & (time > 0)
 ctrl = (arm == "control") & (time > 0)
 print(estimate(position[pert], position[ctrl], cluster=donor[pert]))
 
-# Do the donors share a difference that the path cannot express?
+# Do the donors share a difference that the path cannot express? Each
+# held-out path keeps its own genes, so the vectors are written on all genes
+# before donors are compared.
 directions = []
 for d in donors:
     V = deviation_vectors(held_out_path(d), X[:, pert & (donor == d)],
-                          X[:, ctrl & (donor == d)])
+                          X[:, ctrl & (donor == d)], all_genes=True)
     v = V.mean(axis=1)
     directions.append(v / np.linalg.norm(v))
 U = np.column_stack(directions)
@@ -103,10 +105,15 @@ print(f"agreement in direction {alignment(U):+.3f}, P = {p:.3f} (floor {floor:.3
 
 ```
 -5.68 [-6.31, -5.06] 95% t CI, 24/24 pairs in 6 units, p = 0.03125 (floor 0.03125)
-agreement in direction -0.003, P = 0.750 (floor 0.031)
+agreement in direction +0.015, P = 0.031 (floor 0.031)
 ```
 
-The delay is found, and the direction test, correctly, finds nothing beyond it.
+The delay is found. The agreement in direction is very small and still at the
+floor of its test: the pooled path runs between the two arms, which leaves a
+small part of a delay outside the path, the same in every donor, and this toy
+has little noise to hide it. A shift in time alone can therefore give a
+significant agreement, so the P value by itself does not show a departure; read
+the agreement by its size (see Limits).
 
 `estimate` returns a `PairedResult` with `shift`, `ci_low`, `ci_high`,
 `p_value`, `p_floor`, `n_pairs`, `n_units` and `same_direction`.
@@ -154,25 +161,41 @@ z = cal.z(position_of_knockout, cells_in_knockout)
   either reference and with 200 to 5000 genes, while its size changed by up to
   2.6-fold with the number of genes.
 - **The reference matters.** A path built from both arms makes the sign-flip
-  test exact, but it runs between the arms, and in simulation it overstated a
+  test exact, but it runs between the arms. In simulation it overstated a
   constant delay by 9 to 18% on a ten-day T-cell course and by up to 40% on a
-  one-day monocyte course. A path built from the control arm alone was within
-  4%. Where the two disagree on size, the control-only estimate is the better
-  guide.
+  one-day monocyte course, where a path built from the control arm alone was
+  within 4%. With a control-only path the sign-flip calculation is not exact,
+  so its results are sensitivity estimates. Report both.
 - **A position is a time along the sampled path.** Control samples of held-out
   donors were placed at their sampling times (rank correlation 0.97 to 0.98 in
-  nine series). With a sample's own timepoint removed from the path, about half
-  were placed between the neighbouring timepoints and the rest on one of them,
-  with a mean error of 31% of the gap. RAPToR's spline reference was no closer,
-  and on the comparisons of the paper it gave shifts of the same sign and of
-  different size. Sample the window in which the arms are expected to differ.
+  nine series). Between timepoints the error depends on how closely the course
+  is sampled: in a series with nine timepoints in 24 h, a sample whose own
+  timepoint was withheld was placed within about 1 h with reference timepoints
+  4 to 6 h apart, and about 5 h off with timepoints 18 h or more apart, no
+  better than naming the nearer timepoint. Sample the window in which the arms
+  are expected to differ.
+- **A shift is more secure in sign than in size.** Shifts of 2 to 6 h built
+  into real samples by design were returned with the right sign every time and
+  at 62 to 75% of their size on the pooled path (43 to 115% on the control-only
+  path). RAPToR, on the same samples, gave shifts of the same sign and, with its
+  spline reference, of different size.
+- **Read a shift only where the control arm moves along the time course and
+  both references agree.** Where a stimulus was compared with unstimulated
+  cells, the two references disagreed and the estimate was not a time.
 - **Distance from the path is not a test of a departure.** Against a
   control-only path the perturbed arm is further from the path by construction,
   and against either path a pure delay changes the distance. Use the direction
   test.
-- **The direction test needs a pooled path and at least six donors**, and it
-  cannot tell a departure from a delay along a bend of the trajectory that falls
-  between two sampled timepoints.
+- **The direction test needs a pooled path and at least six donors.** It shows
+  that donors share a difference outside the sampled path. It cannot by itself
+  tell a departure from a shift along a bend of the trajectory that falls
+  between two sampled timepoints: shifts in time alone gave a small agreement
+  (0.05 to 0.07 in the series above) that was significant in three of five.
+  Read the agreement by its size, beside that of a shift in time alone where
+  one can be built, and do not compare its size between series.
+- **Vectors from different paths must be compared gene by gene.** Each held-out
+  path keeps its own genes; pass `all_genes=True` to `deviation_vectors`, or use
+  `in_all_genes`, before bringing donors together.
 - A path ends at its last timepoint, so differences there are understated.
 
 ## Reproducing the paper
@@ -191,6 +214,11 @@ the names they have in GEO:
 | GSE165998 | `GSE165998_Raw_counts_matrix.txt.gz` | DMOG, monocytes |
 | GSE231458 | `GSE231458_all_samples.fragments_per_gene.txt.gz` | oleic acid, CD4 T cells |
 | GSE168126 | `GSE168126_Raw_counts_matrix.txt.gz` | NICD3, airway epithelium |
+| GSE129486 | `GSE129486_rnaseq-data-1_gene-counts.tsv.gz`, `GSE129486_rnaseq-data-1_metadata.tsv.gz` | IL-17A with TNF, synovial fibroblasts; the series of known time |
+| GSE146532 | `GSE146532_genecounts.csv.gz`, `GSE146532_series_matrix.txt.gz` | rhinovirus, bronchial epithelium |
+| GSE327348 | `GSE327348_hMDM_SM14_time_course_counts.csv.gz` | SM14 and LPS, macrophages |
+| GSE210223 | `GSE210223_select_14codes_grch38gc37hG_geneCount.txt.gz` | SARS-CoV-2, bronchial epithelium |
+| GSE299837 | `GSE299837_b2_9codes_grch38gc37hG_geneCount.txt.gz` | SARS-CoV-2, bronchial epithelium, further donors |
 | GSE263761 | the nine `GSE263761_CROPseq_KO150_*_filtered_feature_bc_matrix.h5` | pooled screen, macrophages |
 | GSE210498 | `GSE210498_counts_JUNB_WT_Mut_RNA_seq.txt.gz` | a series examined and not included |
 | Traxler et al. 2025 | `S05_CROP-seq_large.xlsx` from https://medical-epigenomics.org/papers/traxler2025/ | published results of the screen |
@@ -212,28 +240,38 @@ python scripts/run_estimates.py
 | `read_depth.py` | `read_depth.csv` | Table S9 |
 | `coverage_sweep.py` | `coverage_sweep.csv` | Fig. 2a,b, Table S4 |
 | `recovery.py` | `recovery.csv`, `timepoint_spacing.csv` | Fig. 2c,d, Tables S6, S7 |
-| `departure_benchmark.py` | `departure_benchmark.csv` | Fig. 4a, Table S10 |
-| `run_departure.py` | `departure.csv` | Fig. 4b,c, Table S11 |
+| `departure_benchmark.py` | `departure_benchmark.csv` | Fig. 5a, Table S10 |
+| `run_departure.py` | `departure.csv` | Fig. 5b,c, Table S11 |
 | `reference_span.py` | `reference_span.csv` | Supplementary Section S4 |
-| `compare_cellalign.py`, `cellalign.R` | `cellalign_comparison.csv`; with `null`, `cellalign_nulls.csv` | Fig. 5, Table S12 |
+| `compare_cellalign.py`, `cellalign.R` | `cellalign_comparison.csv`; with `null`, `cellalign_nulls.csv` | Fig. S2, Table S12 |
 | `compare_genes2genes.py` | `genes2genes_comparison.csv` | Table S12 |
 | `mixed_models.py`, `mixed_models.R` | `mixed_models.csv` | Table S15 |
 | `second_trajectory.py` | `second_trajectory.csv`, `second_trajectory_recovery.csv` | Table S16 |
-| `compare_raptor.py`, `raptor.R` | `raptor_comparison.csv`, `raptor_positions.csv`; with `held_out`, `raptor_held_out.csv` | Tables S17, S18 |
+| `compare_raptor.py`, `raptor.R` | `raptor_comparison.csv`, `raptor_positions.csv`; with `held_out`, `raptor_held_out.csv`; with `grid`, `raptor_components.csv` | Tables S17, S18 |
 | `held_out_timepoint.py` | `held_out_timepoint.csv`, `held_out_timepoint_summary.csv` | Table S18 |
-| `run_screen.py` | `screen_positions.csv`, `screen_scores.csv`, `screen_summary.csv` | Fig. 6, Table S13 |
-| `screen_published.py` | `screen_vs_published.csv`, `screen_published_sets.csv` | Fig. 6c, Table S14 |
-| `unpaired_clones.py` | `unpaired_clones.csv` | Supplementary Section S7 |
-| `figure1_method.py` to `figure6_screen.py`, `figureS1_timepoints.py` | `figures/`, as PDF, PNG and TIFF | Figs 1 to 6, Fig. S1 |
+| `calibration.py` | `calibration_positions.csv`, `calibration_summary.csv`; with `raptor`, RAPToR on the same designs | Fig. 4a,b, Table S20 |
+| `known_shift.py` | `known_shift.csv`; with `raptor`, RAPToR on the same samples | Fig. 4c, Fig. 5c, Table S21 |
+| `added_series.py` | `added_estimates.csv` and the other `added_*.csv`; with `raptor`, `added_raptor_*.csv` | Table S19, Supplementary Section S7 |
+| `run_screen.py` | `screen_positions.csv`, `screen_scores.csv`, `screen_summary.csv` | Fig. S3, Table S13 |
+| `screen_published.py` | `screen_vs_published.csv`, `screen_published_sets.csv` | Fig. S3c, Table S14 |
+| `unpaired_clones.py` | `unpaired_clones.csv` | Supplementary Section S8 |
+| `figure1_method.py` to `figure5_departure.py`, `figureS1_timepoints.py` to `figureS3_screen.py` | `figures/`, as PDF, PNG and TIFF | Figs 1 to 5, Figs S1 to S3 |
 | `make_tables.py` | `tables/` | the supplementary tables, in LaTeX |
 
-`datasets.py` loads the seven series into one shape, `simulate.py` builds the
+`results/added_series_rule.csv` records, for each of the 28 series whose sample
+sheets showed donors, timepoints and arms, whether it met the rule by which
+series were added (at least six donors with both arms at three or more common
+timepoints) and why not where it did not.
+
+`datasets.py` loads the series into one shape, `simulate.py` builds the
 simulated experiments, and `figstyle.py` holds the style of the figures. The
 result tables the paper was written from are in `results/`, so the figure and
 table scripts run as the repository stands. When regenerating, run
 `run_estimates.py` before `pooled.py`, `run_screen.py` before
-`screen_published.py`, and `held_out_timepoint.py` before
-`compare_raptor.py held_out`.
+`screen_published.py`, `held_out_timepoint.py` before
+`compare_raptor.py held_out`, and `known_shift.py` before
+`figure5_departure.py`. RAPToR is run on the input its documentation asks for
+(counts per million, quantile-normalised and log-transformed, no gene centred).
 
 Every script fixes its seed, so a rerun reproduces the tables. The simulation
 scripts (`coverage_sweep.py`, `recovery.py`, `departure_benchmark.py`,
@@ -305,7 +343,7 @@ src/tclock/    path.py        the reference path and placement
                estimate.py    the paired shift, its exact test and its interval
                departure.py   the direction test and the share along the path
                calibrate.py   calibration for pooled screens
-tests/         40 unit tests
+tests/         44 unit tests
 scripts/       one script per table and figure of the paper
 results/       the tables those scripts wrote
 requirements.txt   the package versions used for the paper
@@ -318,7 +356,9 @@ and are not kept in the repository.
 
 Releases are archived on Zenodo. Version 0.1.0 is at
 https://doi.org/10.5281/zenodo.25673253, and that record links to later
-versions. The paper names the version it was written from.
+versions. Version 0.1.0 compared the direction vectors of different donors by
+row position; this is corrected from version 0.2.0, and agreement values from
+0.1.0 should not be used. The paper names the version it was written from.
 
 ## Licence
 

@@ -5,8 +5,9 @@ Author: Ariana Rahman
 import numpy as np
 import pytest
 
-from tclock import (make_path, place, deviation_vectors, path_basis,
-                    alignment, alignment_p, test_departure, decompose)
+from tclock import (make_path, place, deviation_vectors, in_all_genes,
+                    path_basis, alignment, alignment_p, test_departure,
+                    decompose)
 
 RNG = np.random.default_rng(20261226)
 TIMES = np.array([0.0, 24.0, 72.0, 168.0])
@@ -145,3 +146,83 @@ def test_an_unperturbed_pair_sits_at_the_dimensional_null():
     C = at(72.0)[:, None] + 0.05 * RNG.normal(size=(base.shape[0], 8))
     d = decompose(path, T, C)
     assert d["along_enrichment"] < 12.0
+
+
+def held_out_folds(n_units=6, n_all=900, n_genes=300, departure=0.3):
+    """Units with a shared departure, each on a path that keeps its own genes.
+
+    Every unit's path is built from a reference that differs a little from the
+    others, as a path built without that unit does, so the paths keep
+    different genes out of the same expression matrix.
+    """
+    rng = np.random.default_rng(7)
+    base = np.cumsum(rng.normal(size=(n_all, len(TIMES))), axis=1)
+    off = rng.normal(size=n_all)
+    off -= off.mean()
+    off /= np.linalg.norm(off)
+    scale = np.linalg.norm(base[:, 2] - base[:, 1])
+    paths, T, C = [], [], []
+    for _ in range(n_units):
+        ref = base + 0.6 * rng.normal(size=base.shape)
+        paths.append(make_path(ref, TIMES, n_genes=n_genes, n_grid=201))
+        C.append(np.stack([base[:, k] + 0.05 * rng.normal(size=n_all)
+                           for k in (1, 2)], axis=1))
+        T.append(C[-1] + departure * scale * off[:, None]
+                 + 0.05 * rng.normal(size=(n_all, 2)))
+    return paths, T, C
+
+
+def unit_vectors(paths, T, C, all_genes):
+    out = []
+    for path, t, c in zip(paths, T, C):
+        v = deviation_vectors(path, t, c, all_genes=all_genes).mean(axis=1)
+        out.append(v / np.linalg.norm(v))
+    return np.stack(out, axis=1)
+
+
+def test_paths_of_different_folds_keep_different_genes():
+    paths, _, _ = held_out_folds()
+    assert any(not np.array_equal(paths[0].genes, p.genes) for p in paths[1:])
+
+
+def test_vectors_from_different_paths_are_compared_gene_by_gene():
+    """Stacking vectors of different paths by row compares different genes.
+
+    A departure shared by every unit has to align the units. It does when the
+    vectors are written into the space of all genes, and the same vectors
+    stacked by their row within each path, which is what a path's own gene
+    order gives, lose most of that agreement.
+    """
+    paths, T, C = held_out_folds()
+    by_gene = alignment(unit_vectors(paths, T, C, all_genes=True))
+    by_row = alignment(unit_vectors(paths, T, C, all_genes=False))
+    assert by_gene > 0.5
+    assert by_row < 0.5 * by_gene
+    p, floor, exact = alignment_p(unit_vectors(paths, T, C, all_genes=True))
+    assert exact and p <= floor + 1e-12
+
+
+def test_in_all_genes_places_every_value_at_its_gene():
+    paths, T, C = held_out_folds(n_units=2)
+    path = paths[0]
+    V = deviation_vectors(path, T[0], C[0])
+    W = in_all_genes(path, V, T[0].shape[0])
+    assert W.shape == (T[0].shape[0], V.shape[1])
+    assert np.array_equal(W[path.genes], V)
+    rest = np.setdiff1d(np.arange(T[0].shape[0]), path.genes)
+    assert not W[rest].any()
+    assert np.array_equal(W, deviation_vectors(path, T[0], C[0], all_genes=True))
+    with pytest.raises(ValueError):
+        in_all_genes(path, V, int(path.genes.max()))
+
+
+def test_one_path_gives_the_same_alignment_in_either_space():
+    """With a single path the two spaces must agree exactly."""
+    base, path, at = toy()
+    T = np.stack([at(72.0) + 0.05 * RNG.normal(size=base.shape[0])
+                  for _ in range(5)], axis=1)
+    C = np.stack([at(72.0) + 0.05 * RNG.normal(size=base.shape[0])
+                  for _ in range(5)], axis=1)
+    a = alignment(deviation_vectors(path, T, C))
+    b = alignment(deviation_vectors(path, T, C, all_genes=True))
+    assert a == pytest.approx(b, abs=1e-12)

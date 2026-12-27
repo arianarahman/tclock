@@ -1,4 +1,4 @@
-"""Figure 6: a pooled single-cell screen needs size-matched control groups.
+"""Supplementary Figure S3: a pooled single-cell screen needs size-matched control groups.
 
 (a) Position of a pooled profile against the number of cells pooled, for groups
     of non-targeting cells and for each lane's whole non-targeting pool.
@@ -95,7 +95,7 @@ def panel_c(ax, sc):
     ax.set_ylim(-25.5, 4)
     ax.set_xlabel("Position score (Z; negative is behind)")
     ax.set_ylabel("Residual score (Z)")
-    leg = ax.legend(loc="center right", bbox_to_anchor=(1.03, 0.44),
+    leg = ax.legend(loc="center right", bbox_to_anchor=(1.03, 0.585),
                     handletextpad=0.2, borderaxespad=0.2, labelspacing=0.5,
                     frameon=True, borderpad=0.5)
     leg.get_frame().set(edgecolor=RULE, linewidth=0.6, facecolor=SURFACE)
@@ -126,4 +126,4 @@ if __name__ == "__main__":
     panel(a, "a", "Position depends on cells pooled", x=-0.13, y=1.045)
     panel(b1, "b", "Unmatched and matched controls", x=-0.16, y=1.11)
     panel(c, "c", "Scores of 134 knockouts", x=-0.13, y=1.045)
-    save(fig, "figure6")
+    save(fig, "figureS3")

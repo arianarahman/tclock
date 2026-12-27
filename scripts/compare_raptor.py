@@ -2,16 +2,24 @@
 
 RAPToR stages a bulk sample on a reference time series: it interpolates the
 reference with a spline fitted to its principal components and places the
-sample at the time whose interpolated profile it correlates best with. That is
-the operation tclock performs with a polyline through the timepoint means, so
-this script asks whether the two place the same samples in the same way, and
-what tclock's inference returns when it is given RAPToR's ages.
+sample at the time whose interpolated profile it correlates best with. tclock
+places a sample on a polyline through the timepoint means. This script asks
+whether the two place the same samples in the same way, and what tclock's
+inference returns when it is given RAPToR's ages.
 
-For every comparison RAPToR receives the matrix tclock works on and, for each
-donor or replicate, the same reference samples: those of every other unit,
-with both arms pooled or with the control arm alone. The ages it returns are
-paired within unit and passed to tclock's estimate, with the donor or replicate
-as the unit, exactly as tclock's own positions are.
+RAPToR is run on the input its documentation asks for: counts per million of
+the genes tclock keeps, quantile-normalised and log-transformed, with no gene
+centred. For each donor or replicate it receives the same reference samples as
+tclock, those of every other unit, with both arms pooled or with the control
+arm alone. The ages it returns are paired within unit and passed to tclock's
+estimate, with the donor or replicate as the unit, exactly as tclock's own
+positions are.
+
+Writes results/raptor_comparison.csv, one row per comparison and reference:
+the shift, interval and exact P value from RAPToR's ages, the same from
+tclock's positions, the rank correlation between the two sets of positions and
+between the paired differences they give. Also writes
+results/raptor_positions.csv with every sample.
 
 With the argument held_out the script instead repeats the test of
 held_out_timepoint.py with RAPToR: every control sample of an interior
@@ -20,12 +28,18 @@ other units at the other timepoints. It writes results/raptor_held_out.csv,
 one row per sample, beside the position tclock gave the same sample, which it
 reads from results/held_out_timepoint.csv; run held_out_timepoint.py first.
 
-Writes results/raptor_comparison.csv, one row per comparison and reference:
-the shift, interval and exact P value from RAPToR's ages, the same from
-tclock's positions, the rank correlation between the two sets of positions and
-between the paired differences they give. Also writes
-results/raptor_positions.csv with every sample. Needs R with RAPToR installed
-(see README); TCLOCK_RSCRIPT names the Rscript to use.
+With the argument grid it asks which of the differences between the two
+procedures moves an estimate. They differ in the input (RAPToR's, or tclock's
+matrix centred per gene and within donor), the interpolation (a spline or a
+polyline), the correlation (Spearman or Pearson) and the genes (all, or the
+2000 that vary most over the reference). Every sample is staged under each of
+the sixteen combinations on the pooled reference, and
+results/raptor_components.csv gives the shift under each; the combination of
+tclock's four choices is tclock's own procedure, and the table records how
+closely it reproduces tclock's positions.
+
+Needs R with RAPToR and limma installed (see README); TCLOCK_RSCRIPT names the
+Rscript to use.
 
 Author: Ariana Rahman
 """
@@ -53,7 +67,9 @@ def stage(c, reference, mode=None):
                      .replace(",", ""), mode or reference)
     os.makedirs(d, exist_ok=True)
     m = c.meta
-    c.L.to_csv(os.path.join(d, "expr.csv"))
+    c.cpm.to_csv(os.path.join(d, "cpm.csv"))
+    if mode == "grid":
+        c.L.to_csv(os.path.join(d, "expr.csv"))
     pd.DataFrame(dict(sample=m.index, unit=m.unit.values, time=m.time.values,
                       role=np.where(m.arm == c.control, "control", "perturbed"))
                  ).to_csv(os.path.join(d, "meta.csv"), index=False)
@@ -63,16 +79,17 @@ def stage(c, reference, mode=None):
     if r.returncode != 0:
         print(r.stdout[-2000:]); print(r.stderr[-2000:])
         raise RuntimeError(f"RAPToR failed on {c.label}")
-    return pd.read_csv(os.path.join(d, "ages.csv"), index_col=0)
+    return pd.read_csv(os.path.join(
+        d, "ages_grid.csv" if mode == "grid" else "ages.csv"), index_col=0)
 
 
-def held_out():
+def held_out(source=comparisons, prefix=""):
     """RAPToR on control samples whose own timepoint is left out."""
     from held_out_timepoint import control_series
-    ours = pd.read_csv(os.path.join(OUT, "held_out_timepoint.csv"))
+    ours = pd.read_csv(os.path.join(OUT, f"{prefix}held_out_timepoint.csv"))
     ours = ours.dropna(subset=["position_timepoint_held_out"])
     rows = []
-    for name, c in control_series():
+    for name, c in control_series(source):
         print(f"\n=== {name}", flush=True)
         ages = stage(c, "control", "held_out")
         m = c.meta.loc[ages.index]
@@ -87,21 +104,18 @@ def held_out():
               "gap", "position_timepoint_held_out"]].merge(
         d, on=["series", "unit", "time"], how="left", validate="one_to_one")
     d = d.rename(columns={"position_timepoint_held_out": "tclock_position_held_out"})
-    d.to_csv(os.path.join(OUT, "raptor_held_out.csv"), index=False)
+    d.to_csv(os.path.join(OUT, f"{prefix}raptor_held_out.csv"), index=False)
     for name, g in d.groupby("series", sort=False):
         print(f"{name:<16s} mean absolute error: tclock "
               f"{(g.tclock_position_held_out - g.time).abs().mean():.2f}, RAPToR "
               f"{(g.raptor_age_held_out - g.time).abs().mean():.2f} {g.time_unit.iloc[0]}")
-    print(f"\nwrote {os.path.join(OUT, 'raptor_held_out.csv')}")
+    print(f"\nwrote {os.path.join(OUT, prefix + 'raptor_held_out.csv')}")
 
 
-if __name__ == "__main__":
-    if sys.argv[1:] == ["held_out"]:
-        held_out()
-        sys.exit()
-    only = sys.argv[1:] or None
+def compare(source):
+    """Both methods on every comparison of `source`: summary and samples."""
     rows, samples = [], []
-    for c in comparisons(only):
+    for c in source:
         print(f"\n=== {c.label}", flush=True)
         for reference in ("pooled", "control"):
             ours = place_all(c, reference)
@@ -135,9 +149,60 @@ if __name__ == "__main__":
                 arm=np.where(ours.arm == c.control, "control", "perturbed"),
                 tclock_position=ours.position.round(4).values,
                 raptor_age=theirs.position.round(4).values)))
+    return pd.DataFrame(rows), pd.concat(samples)
+
+
+FACTORS = ["input", "interpolation", "correlation", "genes"]
+
+
+def components(source):
+    """The shift under every combination of the two procedures' choices."""
+    rows = []
+    for c in source:
+        print(f"\n=== {c.label}", flush=True)
+        ours = place_all(c, "pooled")
+        ages = stage(c, "pooled", "grid")
+        for key, g in ages.groupby(FACTORS, sort=False):
+            theirs = ours.assign(position=g.age.reindex(ours.index).values)
+            b = pair_up(c, theirs)
+            r = estimate(b.treated.values, b.control.values, cluster=b.unit.values)
+            rows.append(dict(
+                dataset=c.label, time_unit=c.time_unit, **dict(zip(FACTORS, key)),
+                shift=round(r.shift, 4), ci_low=round(r.ci_low, 4),
+                ci_high=round(r.ci_high, 4), p_value=round(r.p_value, 6),
+                p_floor=round(r.p_floor, 6), n_units=r.n_units,
+                position_rank_correlation_with_tclock=round(float(spearmanr(
+                    ours.position, theirs.position)[0]), 4),
+                mean_abs_position_gap_from_tclock=round(float(np.mean(np.abs(
+                    ours.position - theirs.position))), 4)))
+        a = pair_up(c, ours)
+        r = estimate(a.treated.values, a.control.values, cluster=a.unit.values)
+        rows.append(dict(dataset=c.label, time_unit=c.time_unit, input="tclock",
+                         interpolation="tclock", correlation="tclock",
+                         genes="tclock", shift=round(r.shift, 4),
+                         ci_low=round(r.ci_low, 4), ci_high=round(r.ci_high, 4),
+                         p_value=round(r.p_value, 6), p_floor=round(r.p_floor, 6),
+                         n_units=r.n_units,
+                         position_rank_correlation_with_tclock=1.0,
+                         mean_abs_position_gap_from_tclock=0.0))
+        print(pd.DataFrame(rows[-17:])[FACTORS + ["shift"]].to_string(index=False),
+              flush=True)
+    return pd.DataFrame(rows)
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["held_out"]:
+        held_out()
+        sys.exit()
+    if sys.argv[1:2] == ["grid"]:
+        components(comparisons(sys.argv[2:] or None)).to_csv(
+            os.path.join(OUT, "raptor_components.csv"), index=False)
+        sys.exit()
+    only = sys.argv[1:] or None
+    summary, positions = compare(comparisons(only))
     suffix = "" if only is None else "_subset"
-    pd.DataFrame(rows).to_csv(os.path.join(OUT, f"raptor_comparison{suffix}.csv"),
-                              index=False)
-    pd.concat(samples).to_csv(os.path.join(OUT, f"raptor_positions{suffix}.csv"),
-                              index=False)
+    summary.to_csv(os.path.join(OUT, f"raptor_comparison{suffix}.csv"),
+                   index=False)
+    positions.to_csv(os.path.join(OUT, f"raptor_positions{suffix}.csv"),
+                     index=False)
     print(f"\nwrote {os.path.join(OUT, 'raptor_comparison' + suffix + '.csv')}")

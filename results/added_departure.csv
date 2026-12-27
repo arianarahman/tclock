@@ -1,0 +1,17 @@
+dataset,reference,time_unit,n_units,n_pairs,residual_difference,residual_ci_low,residual_ci_high,residual_p,alignment,alignment_p,off_path_fraction,along_path_fraction,expected_along_fraction,along_enrichment,along_p,consistency,floor,exact
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,hours,7,56,-0.0093,-0.0248,0.0062,0.203125,0.4801,0.015625,0.8019,0.19808,0.004,49.49,4.75771283909755e-90,0.6134,0.015625,True
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,hours,7,56,0.07,0.0535,0.0865,0.015625,-0.1086,1.0,0.0548,0.94521,0.0045,209.94,0.0,0.566,0.015625,True
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,hours,7,56,-0.0202,-0.0431,0.0027,0.0625,0.6527,0.015625,0.777,0.22302,0.004,55.73,1.4886687063590262e-103,0.761,0.015625,True
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,hours,7,56,0.1288,0.1018,0.1558,0.015625,-0.1224,1.0,0.0342,0.96576,0.0045,214.51,0.0,0.7183,0.015625,True
+"GSE146532 bronchial epithelium, rhinovirus",pooled,hours,15,60,-0.2433,-0.2795,-0.2071,6.1e-05,0.658,6.1e-05,0.2823,0.71773,0.0015,478.25,0.0,0.8426,6.1e-05,True
+"GSE146532 bronchial epithelium, rhinovirus",control,hours,15,60,0.2746,0.2038,0.3453,6.1e-05,-0.056,1.0,0.0318,0.96817,0.002,483.84,0.0,0.7651,6.1e-05,True
+"GSE327348 macrophages, SM14 vs vehicle",pooled,hours,6,30,-0.0775,-0.1126,-0.0424,0.03125,0.2021,0.03125,0.372,0.62804,0.002,313.86,0.0,0.6018,0.03125,True
+"GSE327348 macrophages, SM14 vs vehicle",control,hours,6,30,0.0188,0.007,0.0306,0.03125,-0.0871,1.0,0.1694,0.83064,0.0025,332.09,0.0,0.4539,0.03125,True
+"GSE327348 macrophages, LPS vs untreated",pooled,hours,6,30,-0.0368,-0.0929,0.0194,0.1875,0.4051,0.03125,0.2568,0.74325,0.002,371.44,0.0,0.8276,0.03125,True
+"GSE327348 macrophages, LPS vs untreated",control,hours,6,30,0.045,0.0063,0.0837,0.09375,-0.0928,1.0,0.1475,0.85253,0.0025,340.84,0.0,0.6043,0.03125,True
+"GSE327348 macrophages, vehicle vs untreated",pooled,hours,6,30,-0.0003,-0.0039,0.0032,0.78125,0.0451,0.03125,0.9607,0.03934,0.002,19.66,1.644494890793023e-16,0.2065,0.03125,True
+"GSE327348 macrophages, vehicle vs untreated",control,hours,6,30,0.0017,0.0,0.0034,0.03125,-0.0045,0.78125,0.5424,0.4576,0.0025,182.95,9.68744966612765e-262,0.198,0.03125,True
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,days,14,54,-0.1104,-0.148,-0.0729,0.000122,0.5758,0.000122,0.6338,0.36621,0.0015,244.02,4.74254333217516e-197,0.6687,0.000122,True
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,days,14,54,0.2097,0.1697,0.2496,0.000122,-0.0515,1.0,0.0407,0.95925,0.002,479.39,0.0,0.5933,0.000122,True
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,days,9,36,-0.1887,-0.2127,-0.1647,0.003906,0.6428,0.003906,0.5393,0.46074,0.0015,307.0,5.2780604009589636e-267,0.8068,0.003906,True
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,days,9,36,0.2064,0.1786,0.2343,0.003906,-0.0908,1.0,0.0565,0.94355,0.002,471.54,0.0,0.6331,0.003906,True

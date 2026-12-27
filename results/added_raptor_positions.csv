@@ -1,0 +1,1441 @@
+dataset,reference,sample,unit,time,arm,tclock_position,raptor_age
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S1,RA1,2.0,control,1.9,2.19
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S10,RA2,2.0,perturbed,2.1,2.13
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S100,RA4,10.0,control,9.48,11.04
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S101,OA3,10.0,control,9.34,11.25
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S103,OA1,10.0,control,10.42,10.95
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S104,OA2,10.0,control,10.28,10.35
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S105,RA1,10.0,perturbed,9.66,9.45
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S106,RA2,10.0,perturbed,10.9,10.83
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S107,RA3,10.0,perturbed,11.2,11.34
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S108,RA4,10.0,perturbed,10.82,11.55
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S109,OA3,10.0,perturbed,12.3,13.41
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S11,RA3,2.0,perturbed,1.98,2.31
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S111,OA1,10.0,perturbed,10.0,8.76
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S112,OA2,10.0,perturbed,10.0,10.17
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S12,RA4,2.0,perturbed,1.8,1.35
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S121,RA1,12.0,control,10.84,11.01
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S122,RA2,12.0,control,11.9,11.04
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S123,RA3,12.0,control,10.96,10.92
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S124,RA4,12.0,control,11.58,12.03
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S125,OA3,12.0,control,10.98,16.8
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S127,OA1,12.0,control,12.3,8.64
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S128,OA2,12.0,control,10.98,10.2
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S129,RA1,12.0,perturbed,11.6,9.39
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S13,OA3,2.0,perturbed,2.0,1.8
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S130,RA2,12.0,perturbed,11.52,11.43
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S131,RA3,12.0,perturbed,13.68,12.45
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S132,RA4,12.0,perturbed,13.62,12.21
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S133,OA3,12.0,perturbed,10.0,19.65
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S135,OA1,12.0,perturbed,13.74,11.55
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S136,OA2,12.0,perturbed,13.08,11.52
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S145,RA1,18.0,control,16.14,11.85
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S146,RA2,18.0,control,22.74,21.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S147,RA3,18.0,control,16.2,17.16
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S148,RA4,18.0,control,16.68,17.94
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S149,OA3,18.0,control,19.98,16.32
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S15,OA1,2.0,perturbed,2.48,2.67
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S151,OA1,18.0,control,22.5,23.82
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S152,OA2,18.0,control,15.3,15.99
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S153,RA1,18.0,perturbed,19.5,16.71
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S154,RA2,18.0,perturbed,17.22,18.15
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S155,RA3,18.0,perturbed,19.68,17.73
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S156,RA4,18.0,perturbed,16.2,20.34
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S157,OA3,18.0,perturbed,21.54,22.14
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S159,OA1,18.0,perturbed,16.56,17.04
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S16,OA2,2.0,perturbed,2.0,1.65
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S160,OA2,18.0,perturbed,18.66,18.9
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S169,RA1,24.0,control,22.08,21.87
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S170,RA2,24.0,control,21.24,20.61
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S171,RA3,24.0,control,22.32,23.07
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S172,RA4,24.0,control,20.52,21.63
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S173,OA3,24.0,control,23.1,22.05
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S175,OA1,24.0,control,22.92,24.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S176,OA2,24.0,control,21.84,21.21
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S177,RA1,24.0,perturbed,22.62,20.64
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S178,RA2,24.0,perturbed,22.92,22.83
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S179,RA3,24.0,perturbed,23.04,24.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S180,RA4,24.0,perturbed,20.58,20.82
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S181,OA3,24.0,perturbed,24.0,24.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S183,OA1,24.0,perturbed,23.28,23.82
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S184,OA2,24.0,perturbed,24.0,23.82
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S193,RA1,0.0,control,0.26,0.66
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S194,RA2,0.0,control,0.0,0.18
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S195,RA3,0.0,control,0.3,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S196,RA4,0.0,control,0.38,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S197,OA3,0.0,control,0.0,0.18
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S199,OA1,0.0,control,0.0,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S2,RA2,2.0,control,2.6,2.49
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S200,OA2,0.0,control,0.06,0.24
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S25,RA1,4.0,control,3.8,3.81
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S26,RA2,4.0,control,4.9,3.54
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S27,RA3,4.0,control,3.72,4.08
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S28,RA4,4.0,control,3.72,4.74
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S29,OA3,4.0,control,5.0,3.42
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S3,RA3,2.0,control,1.82,2.34
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S31,OA1,4.0,control,4.26,4.41
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S32,OA2,4.0,control,4.54,3.72
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S33,RA1,4.0,perturbed,3.48,3.3
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S34,RA2,4.0,perturbed,3.64,3.24
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S35,RA3,4.0,perturbed,3.66,4.14
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S36,RA4,4.0,perturbed,3.66,4.65
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S37,OA3,4.0,perturbed,4.58,3.36
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S39,OA1,4.0,perturbed,4.38,4.32
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S4,RA4,2.0,control,1.76,1.26
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S40,OA2,4.0,perturbed,4.28,3.57
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S49,RA1,6.0,control,6.6,6.45
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S5,OA3,2.0,control,2.16,2.16
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S50,RA2,6.0,control,5.44,5.7
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S51,RA3,6.0,control,5.54,5.55
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S52,RA4,6.0,control,6.8,7.35
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S53,OA3,6.0,control,5.68,5.07
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S55,OA1,6.0,control,5.4,5.64
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S56,OA2,6.0,control,6.46,5.7
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S57,RA1,6.0,perturbed,5.34,5.88
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S58,RA2,6.0,perturbed,5.7,6.75
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S59,RA3,6.0,perturbed,5.54,5.79
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S60,RA4,6.0,perturbed,6.48,8.7
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S61,OA3,6.0,perturbed,7.14,7.35
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S63,OA1,6.0,perturbed,6.58,7.2
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S64,OA2,6.0,perturbed,5.4,5.13
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S7,OA1,2.0,control,1.96,2.22
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S73,RA1,8.0,control,7.26,8.79
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S74,RA2,8.0,control,8.74,9.21
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S75,RA3,8.0,control,8.84,9.18
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S76,RA4,8.0,control,7.32,8.46
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S77,OA3,8.0,control,8.78,8.82
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S79,OA1,8.0,control,8.06,7.98
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S8,OA2,2.0,control,2.26,1.92
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S80,OA2,8.0,control,7.38,7.11
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S81,RA1,8.0,perturbed,8.32,9.03
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S82,RA2,8.0,perturbed,7.26,7.11
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S83,RA3,8.0,perturbed,8.48,8.61
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S84,RA4,8.0,perturbed,7.6,7.89
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S85,OA3,8.0,perturbed,9.86,5.58
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S87,OA1,8.0,perturbed,8.28,8.07
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S88,OA2,8.0,perturbed,7.78,8.85
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S9,RA1,2.0,perturbed,2.38,1.8
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S97,RA1,10.0,control,9.38,9.66
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S98,RA2,10.0,control,10.0,9.9
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",pooled,S99,RA3,10.0,control,8.92,9.24
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S1,RA1,2.0,control,1.82,2.43
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S10,RA2,2.0,perturbed,2.18,2.34
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S100,RA4,10.0,control,9.34,9.45
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S101,OA3,10.0,control,11.0,11.13
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S103,OA1,10.0,control,10.84,10.44
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S104,OA2,10.0,control,10.82,9.48
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S105,RA1,10.0,perturbed,10.0,9.87
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S106,RA2,10.0,perturbed,10.96,11.43
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S107,RA3,10.0,perturbed,11.1,11.34
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S108,RA4,10.0,perturbed,10.78,11.34
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S109,OA3,10.0,perturbed,12.0,22.65
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S11,RA3,2.0,perturbed,1.96,2.25
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S111,OA1,10.0,perturbed,10.0,9.15
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S112,OA2,10.0,perturbed,10.0,9.21
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S12,RA4,2.0,perturbed,1.74,1.5
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S121,RA1,12.0,control,11.0,10.98
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S122,RA2,12.0,control,11.24,23.04
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S123,RA3,12.0,control,11.0,11.43
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S124,RA4,12.0,control,13.56,11.82
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S125,OA3,12.0,control,14.64,11.64
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S127,OA1,12.0,control,14.16,22.41
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S128,OA2,12.0,control,11.06,9.15
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S129,RA1,12.0,perturbed,13.38,10.98
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S13,OA3,2.0,perturbed,2.0,2.19
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S130,RA2,12.0,perturbed,11.52,11.58
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S131,RA3,12.0,perturbed,13.62,14.64
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S132,RA4,12.0,perturbed,15.0,16.26
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S133,OA3,12.0,perturbed,10.0,11.1
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S135,OA1,12.0,perturbed,13.92,16.92
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S136,OA2,12.0,perturbed,13.14,12.87
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S145,RA1,18.0,control,16.5,10.56
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S146,RA2,18.0,control,21.6,20.79
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S147,RA3,18.0,control,16.44,16.08
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S148,RA4,18.0,control,16.02,17.43
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S149,OA3,18.0,control,20.94,20.67
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S15,OA1,2.0,perturbed,2.34,2.82
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S151,OA1,18.0,control,22.56,24.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S152,OA2,18.0,control,21.18,21.63
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S153,RA1,18.0,perturbed,20.1,10.62
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S154,RA2,18.0,perturbed,17.28,16.53
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S155,RA3,18.0,perturbed,20.22,16.86
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S156,RA4,18.0,perturbed,21.78,21.03
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S157,OA3,18.0,perturbed,23.52,21.27
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S159,OA1,18.0,perturbed,21.36,23.82
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S16,OA2,2.0,perturbed,1.96,1.35
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S160,OA2,18.0,perturbed,18.0,18.12
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S169,RA1,24.0,control,21.48,17.52
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S170,RA2,24.0,control,22.74,24.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S171,RA3,24.0,control,22.68,23.55
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S172,RA4,24.0,control,19.8,19.02
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S173,OA3,24.0,control,21.06,20.85
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S175,OA1,24.0,control,22.08,23.16
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S176,OA2,24.0,control,20.64,20.31
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S177,RA1,24.0,perturbed,22.56,17.55
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S178,RA2,24.0,perturbed,23.7,21.39
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S179,RA3,24.0,perturbed,22.32,21.9
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S180,RA4,24.0,perturbed,20.58,18.6
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S181,OA3,24.0,perturbed,24.0,23.49
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S183,OA1,24.0,perturbed,22.62,23.46
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S184,OA2,24.0,perturbed,24.0,22.59
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S193,RA1,0.0,control,0.02,0.66
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S194,RA2,0.0,control,0.02,0.18
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S195,RA3,0.0,control,0.26,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S196,RA4,0.0,control,0.38,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S197,OA3,0.0,control,0.0,0.09
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S199,OA1,0.0,control,0.08,0.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S2,RA2,2.0,control,2.66,2.55
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S200,OA2,0.0,control,0.12,0.27
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S25,RA1,4.0,control,3.74,3.69
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S26,RA2,4.0,control,4.6,3.24
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S27,RA3,4.0,control,3.52,4.89
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S28,RA4,4.0,control,3.52,4.77
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S29,OA3,4.0,control,4.68,3.45
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S3,RA3,2.0,control,1.78,2.61
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S31,OA1,4.0,control,4.42,4.44
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S32,OA2,4.0,control,4.24,3.99
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S33,RA1,4.0,perturbed,3.2,3.39
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S34,RA2,4.0,perturbed,3.5,3.09
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S35,RA3,4.0,perturbed,3.44,4.59
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S36,RA4,4.0,perturbed,3.4,4.77
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S37,OA3,4.0,perturbed,4.4,3.3
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S39,OA1,4.0,perturbed,3.76,4.53
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S4,RA4,2.0,control,1.7,1.38
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S40,OA2,4.0,perturbed,4.26,4.23
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S49,RA1,6.0,control,7.48,6.87
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S5,OA3,2.0,control,2.26,1.56
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S50,RA2,6.0,control,5.58,5.58
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S51,RA3,6.0,control,5.6,7.02
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S52,RA4,6.0,control,7.32,7.47
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S53,OA3,6.0,control,5.68,5.07
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S55,OA1,6.0,control,6.7,6.33
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S56,OA2,6.0,control,6.6,5.1
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S57,RA1,6.0,perturbed,4.32,6.51
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S58,RA2,6.0,perturbed,5.3,8.31
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S59,RA3,6.0,perturbed,5.26,7.2
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S60,RA4,6.0,perturbed,5.04,8.37
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S61,OA3,6.0,perturbed,7.06,5.1
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S63,OA1,6.0,perturbed,5.62,6.51
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S64,OA2,6.0,perturbed,5.52,5.28
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S7,OA1,2.0,control,2.24,2.73
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S73,RA1,8.0,control,7.0,9.18
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S74,RA2,8.0,control,8.92,9.51
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S75,RA3,8.0,control,8.92,8.34
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S76,RA4,8.0,control,7.12,7.77
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S77,OA3,8.0,control,8.86,8.85
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S79,OA1,8.0,control,7.7,24.0
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S8,OA2,2.0,control,2.46,2.61
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S80,OA2,8.0,control,12.0,7.29
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S81,RA1,8.0,perturbed,8.0,9.78
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S82,RA2,8.0,perturbed,6.9,7.17
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S83,RA3,8.0,perturbed,8.46,8.34
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S84,RA4,8.0,perturbed,8.0,7.74
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S85,OA3,8.0,perturbed,6.0,5.4
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S87,OA1,8.0,perturbed,7.28,6.66
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S88,OA2,8.0,perturbed,8.0,8.55
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S9,RA1,2.0,perturbed,2.28,2.46
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S97,RA1,10.0,control,9.52,9.93
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S98,RA2,10.0,control,10.42,10.65
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",control,S99,RA3,10.0,control,11.14,11.58
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S1,RA1,2.0,control,1.86,2.13
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S100,RA4,10.0,control,8.96,9.39
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S101,OA3,10.0,control,9.36,9.78
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S103,OA1,10.0,control,9.76,10.53
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S104,OA2,10.0,control,9.62,10.92
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S113,RA1,10.0,perturbed,10.96,11.04
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S114,RA2,10.0,perturbed,10.88,11.43
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S115,RA3,10.0,perturbed,10.88,11.28
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S116,RA4,10.0,perturbed,11.0,11.64
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S117,OA3,10.0,perturbed,22.98,23.34
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S119,OA1,10.0,perturbed,11.08,15.84
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S120,OA2,10.0,perturbed,13.44,11.34
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S121,RA1,12.0,control,9.18,10.56
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S122,RA2,12.0,control,10.16,10.74
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S123,RA3,12.0,control,10.94,11.22
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S124,RA4,12.0,control,11.22,11.73
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S125,OA3,12.0,control,11.42,11.46
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S127,OA1,12.0,control,11.22,7.89
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S128,OA2,12.0,control,11.34,9.21
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S137,RA1,12.0,perturbed,13.8,11.43
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S138,RA2,12.0,perturbed,13.68,16.17
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S139,RA3,12.0,perturbed,13.98,12.54
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S140,RA4,12.0,perturbed,10.94,11.31
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S141,OA3,12.0,perturbed,16.38,20.22
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S143,OA1,12.0,perturbed,14.7,20.97
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S144,OA2,12.0,perturbed,14.64,11.64
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S145,RA1,18.0,control,14.58,12.27
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S146,RA2,18.0,control,20.7,18.15
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S147,RA3,18.0,control,15.48,15.9
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S148,RA4,18.0,control,15.42,17.07
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S149,OA3,18.0,control,20.34,18.93
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S151,OA1,18.0,control,21.48,22.86
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S152,OA2,18.0,control,15.36,17.4
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S161,RA1,18.0,perturbed,20.64,16.59
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S162,RA2,18.0,perturbed,20.1,20.67
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S163,RA3,18.0,perturbed,19.92,17.94
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S164,RA4,18.0,perturbed,20.7,21.78
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S165,OA3,18.0,perturbed,20.04,20.46
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S167,OA1,18.0,perturbed,18.12,20.91
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S168,OA2,18.0,perturbed,20.58,19.44
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S169,RA1,24.0,control,21.84,16.17
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S17,RA1,2.0,perturbed,1.88,2.07
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S170,RA2,24.0,control,21.96,20.43
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S171,RA3,24.0,control,24.0,22.56
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S172,RA4,24.0,control,19.86,18.78
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S173,OA3,24.0,control,21.9,19.95
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S175,OA1,24.0,control,21.9,22.98
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S176,OA2,24.0,control,20.52,18.45
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S18,RA2,2.0,perturbed,2.0,2.19
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S185,RA1,24.0,perturbed,22.62,22.62
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S186,RA2,24.0,perturbed,24.0,24.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S187,RA3,24.0,perturbed,21.12,21.69
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S188,RA4,24.0,perturbed,20.52,20.43
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S189,OA3,24.0,perturbed,24.0,23.97
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S19,RA3,2.0,perturbed,2.32,2.46
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S191,OA1,24.0,perturbed,22.26,23.61
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S192,OA2,24.0,perturbed,21.36,20.76
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S193,RA1,0.0,control,0.14,0.66
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S194,RA2,0.0,control,0.0,0.27
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S195,RA3,0.0,control,0.3,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S196,RA4,0.0,control,0.38,0.03
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S197,OA3,0.0,control,0.0,0.18
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S199,OA1,0.0,control,0.0,0.12
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S2,RA2,2.0,control,2.38,2.52
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S20,RA4,2.0,perturbed,1.88,1.47
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S200,OA2,0.0,control,0.0,0.03
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S21,OA3,2.0,perturbed,2.26,2.16
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S23,OA1,2.0,perturbed,2.12,2.46
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S24,OA2,2.0,perturbed,2.28,1.74
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S25,RA1,4.0,control,3.68,3.63
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S26,RA2,4.0,control,4.68,3.66
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S27,RA3,4.0,control,3.7,4.11
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S28,RA4,4.0,control,3.7,4.68
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S29,OA3,4.0,control,4.8,3.39
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S3,RA3,2.0,control,1.8,1.41
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S31,OA1,4.0,control,3.84,3.84
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S32,OA2,4.0,control,4.36,3.78
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S4,RA4,2.0,control,1.76,1.47
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S41,RA1,4.0,perturbed,3.48,3.72
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S42,RA2,4.0,perturbed,4.9,4.68
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S43,RA3,4.0,perturbed,4.44,4.83
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S44,RA4,4.0,perturbed,3.96,4.77
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S45,OA3,4.0,perturbed,4.4,3.24
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S47,OA1,4.0,perturbed,3.82,3.96
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S48,OA2,4.0,perturbed,4.28,3.75
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S49,RA1,6.0,control,5.44,6.36
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S5,OA3,2.0,control,2.1,2.16
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S50,RA2,6.0,control,7.14,6.18
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S51,RA3,6.0,control,6.68,6.63
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S52,RA4,6.0,control,5.82,7.05
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S53,OA3,6.0,control,6.88,4.71
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S55,OA1,6.0,control,7.58,5.28
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S56,OA2,6.0,control,5.86,5.79
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S65,RA1,6.0,perturbed,5.44,6.18
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S66,RA2,6.0,perturbed,6.82,8.94
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S67,RA3,6.0,perturbed,6.18,7.59
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S68,RA4,6.0,perturbed,6.12,8.58
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S69,OA3,6.0,perturbed,7.02,5.22
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S7,OA1,2.0,control,1.96,2.52
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S71,OA1,6.0,perturbed,5.86,5.4
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S72,OA2,6.0,perturbed,5.98,5.76
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S73,RA1,8.0,control,7.52,8.7
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S74,RA2,8.0,control,7.66,8.94
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S75,RA3,8.0,control,7.64,8.34
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S76,RA4,8.0,control,7.24,7.47
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S77,OA3,8.0,control,8.48,9.09
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S79,OA1,8.0,control,6.28,7.56
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S8,OA2,2.0,control,2.2,1.59
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S80,OA2,8.0,control,6.0,6.42
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S89,RA1,8.0,perturbed,8.54,9.15
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S90,RA2,8.0,perturbed,8.0,6.99
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S91,RA3,8.0,perturbed,8.32,8.07
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S92,RA4,8.0,perturbed,8.44,8.07
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S93,OA3,8.0,perturbed,8.8,9.45
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S95,OA1,8.0,perturbed,6.78,7.47
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S96,OA2,8.0,perturbed,7.86,7.08
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S97,RA1,10.0,control,9.06,9.45
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S98,RA2,10.0,control,9.08,9.39
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",pooled,S99,RA3,10.0,control,9.22,9.12
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S1,RA1,2.0,control,1.84,2.4
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S100,RA4,10.0,control,9.32,9.42
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S101,OA3,10.0,control,10.96,11.13
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S103,OA1,10.0,control,10.94,10.47
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S104,OA2,10.0,control,10.84,9.48
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S113,RA1,10.0,perturbed,10.44,10.68
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S114,RA2,10.0,perturbed,10.0,11.22
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S115,RA3,10.0,perturbed,10.0,10.83
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S116,RA4,10.0,perturbed,10.72,11.49
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S117,OA3,10.0,perturbed,24.0,24.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S119,OA1,10.0,perturbed,10.0,9.12
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S120,OA2,10.0,perturbed,12.18,13.65
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S121,RA1,12.0,control,10.88,10.92
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S122,RA2,12.0,control,11.28,23.52
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S123,RA3,12.0,control,11.0,11.4
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S124,RA4,12.0,control,13.62,11.85
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S125,OA3,12.0,control,14.7,11.52
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S127,OA1,12.0,control,13.92,22.8
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S128,OA2,12.0,control,11.1,9.21
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S137,RA1,12.0,perturbed,10.0,10.05
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S138,RA2,12.0,perturbed,10.0,11.61
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S139,RA3,12.0,perturbed,15.72,11.61
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S140,RA4,12.0,perturbed,10.0,9.33
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S141,OA3,12.0,perturbed,24.0,22.92
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S143,OA1,12.0,perturbed,24.0,22.86
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S144,OA2,12.0,perturbed,20.04,14.91
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S145,RA1,18.0,control,16.38,10.5
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S146,RA2,18.0,control,21.3,19.8
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S147,RA3,18.0,control,16.5,15.84
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S148,RA4,18.0,control,16.08,17.31
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S149,OA3,18.0,control,21.12,21.12
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S151,OA1,18.0,control,22.32,24.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S152,OA2,18.0,control,21.18,21.69
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S161,RA1,18.0,perturbed,23.82,16.83
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S162,RA2,18.0,perturbed,24.0,23.43
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S163,RA3,18.0,perturbed,22.56,17.31
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S164,RA4,18.0,perturbed,23.04,21.33
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S165,OA3,18.0,perturbed,21.9,19.56
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S167,OA1,18.0,perturbed,21.72,19.47
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S168,OA2,18.0,perturbed,24.0,21.3
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S169,RA1,24.0,control,21.42,17.22
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S17,RA1,2.0,perturbed,1.86,2.46
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S170,RA2,24.0,control,22.56,24.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S171,RA3,24.0,control,22.86,23.31
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S172,RA4,24.0,control,19.92,18.96
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S173,OA3,24.0,control,21.24,21.03
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S175,OA1,24.0,control,22.02,23.37
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S176,OA2,24.0,control,20.64,20.19
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S18,RA2,2.0,perturbed,2.0,1.98
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S185,RA1,24.0,perturbed,24.0,22.32
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S186,RA2,24.0,perturbed,24.0,24.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S187,RA3,24.0,perturbed,23.88,20.94
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S188,RA4,24.0,perturbed,24.0,18.42
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S189,OA3,24.0,perturbed,24.0,24.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S19,RA3,2.0,perturbed,2.28,2.73
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S191,OA1,24.0,perturbed,24.0,21.66
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S192,OA2,24.0,perturbed,22.5,20.94
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S193,RA1,0.0,control,0.02,0.63
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S194,RA2,0.0,control,0.04,0.18
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S195,RA3,0.0,control,0.24,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S196,RA4,0.0,control,0.36,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S197,OA3,0.0,control,0.0,0.09
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S199,OA1,0.0,control,0.06,0.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S2,RA2,2.0,control,2.62,2.55
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S20,RA4,2.0,perturbed,1.82,2.4
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S200,OA2,0.0,control,0.16,0.27
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S21,OA3,2.0,perturbed,2.26,1.77
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S23,OA1,2.0,perturbed,2.08,2.67
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S24,OA2,2.0,perturbed,2.42,2.67
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S25,RA1,4.0,control,3.74,3.69
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S26,RA2,4.0,control,4.56,3.3
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S27,RA3,4.0,control,3.56,4.98
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S28,RA4,4.0,control,3.54,4.77
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S29,OA3,4.0,control,4.72,3.42
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S3,RA3,2.0,control,1.8,2.58
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S31,OA1,4.0,control,4.54,4.47
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S32,OA2,4.0,control,4.28,3.93
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S4,RA4,2.0,control,1.7,1.35
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S41,RA1,4.0,perturbed,3.24,3.42
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S42,RA2,4.0,perturbed,3.72,4.98
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S43,RA3,4.0,perturbed,3.68,4.59
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S44,RA4,4.0,perturbed,3.8,7.35
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S45,OA3,4.0,perturbed,3.7,2.94
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S47,OA1,4.0,perturbed,3.62,4.29
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S48,OA2,4.0,perturbed,3.84,4.53
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S49,RA1,6.0,control,7.3,6.75
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S5,OA3,2.0,control,2.36,1.56
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S50,RA2,6.0,control,5.54,5.58
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S51,RA3,6.0,control,5.58,6.99
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S52,RA4,6.0,control,7.4,7.5
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S53,OA3,6.0,control,5.66,5.13
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S55,OA1,6.0,control,6.78,6.33
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S56,OA2,6.0,control,6.6,5.1
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S65,RA1,6.0,perturbed,4.0,6.72
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S66,RA2,6.0,perturbed,5.68,9.57
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S67,RA3,6.0,perturbed,5.18,7.41
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S68,RA4,6.0,perturbed,8.0,8.76
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S69,OA3,6.0,perturbed,5.16,4.98
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S7,OA1,2.0,control,2.16,2.73
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S71,OA1,6.0,perturbed,5.3,6.09
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S72,OA2,6.0,perturbed,4.84,8.19
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S73,RA1,8.0,control,6.94,9.27
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S74,RA2,8.0,control,8.94,9.51
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S75,RA3,8.0,control,8.92,8.37
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S76,RA4,8.0,control,7.18,7.74
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S77,OA3,8.0,control,8.78,8.88
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S79,OA1,8.0,control,7.74,24.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S8,OA2,2.0,control,2.46,2.61
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S80,OA2,8.0,control,12.0,7.14
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S89,RA1,8.0,perturbed,10.0,9.72
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S90,RA2,8.0,perturbed,5.38,5.76
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S91,RA3,8.0,perturbed,10.0,7.56
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S92,RA4,8.0,perturbed,6.74,7.83
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S93,OA3,8.0,perturbed,10.0,9.0
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S95,OA1,8.0,perturbed,8.0,7.62
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S96,OA2,8.0,perturbed,6.0,6.03
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S97,RA1,10.0,control,9.54,9.9
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S98,RA2,10.0,control,10.48,10.71
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",control,S99,RA3,10.0,control,11.16,11.58
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V072,Subject_01,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V073,Subject_01,48.0,control,24.0,31.56
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V074,Subject_01,72.0,control,24.0,31.29
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V075,Subject_01,96.0,control,24.0,33.09
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V077,Subject_01,24.0,perturbed,24.0,31.2
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V078,Subject_01,48.0,perturbed,58.47,62.52
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V079,Subject_01,72.0,perturbed,63.78,75.84
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V080,Subject_01,96.0,perturbed,73.41,95.91
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V082,Subject_02,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V083,Subject_02,48.0,control,24.0,28.86
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V084,Subject_02,72.0,control,24.0,25.71
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V085,Subject_02,96.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V087,Subject_02,24.0,perturbed,46.05,40.56
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V088,Subject_02,48.0,perturbed,60.27,63.69
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V089,Subject_02,72.0,perturbed,66.75,78.9
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V090,Subject_02,96.0,perturbed,69.09,85.38
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V092,Subject_15,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V093,Subject_15,48.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V094,Subject_15,72.0,control,24.0,26.16
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V095,Subject_15,96.0,control,24.0,25.62
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V097,Subject_15,24.0,perturbed,45.42,40.47
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V098,Subject_15,48.0,perturbed,59.64,62.16
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V099,Subject_15,72.0,perturbed,65.04,73.59
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V100,Subject_15,96.0,perturbed,68.82,79.98
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V122,Subject_06,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V123,Subject_06,48.0,control,24.0,31.29
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V124,Subject_06,72.0,control,24.0,30.48
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V125,Subject_06,96.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V127,Subject_06,24.0,perturbed,24.0,29.4
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V128,Subject_06,48.0,perturbed,58.56,58.74
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V129,Subject_06,72.0,perturbed,62.7,67.65
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V130,Subject_06,96.0,perturbed,70.08,88.44
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V131,Subject_07,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V132,Subject_07,48.0,control,24.0,25.17
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V133,Subject_07,72.0,control,24.0,28.59
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V134,Subject_07,96.0,control,24.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V136,Subject_07,24.0,perturbed,33.36,26.16
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V137,Subject_07,48.0,perturbed,56.49,55.14
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V138,Subject_07,72.0,perturbed,65.13,77.46
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V139,Subject_07,96.0,perturbed,77.37,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V141,Subject_11,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V142,Subject_11,48.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V143,Subject_11,72.0,control,24.0,95.91
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V144,Subject_11,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V146,Subject_11,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V147,Subject_11,48.0,perturbed,57.12,54.96
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V148,Subject_11,72.0,perturbed,63.15,69.36
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V149,Subject_11,96.0,perturbed,69.09,85.29
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V151,Subject_03,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V152,Subject_03,48.0,control,24.0,24.36
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V153,Subject_03,72.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V154,Subject_03,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V156,Subject_03,24.0,perturbed,24.72,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V157,Subject_03,48.0,perturbed,45.87,34.8
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V158,Subject_03,72.0,perturbed,61.26,66.57
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V159,Subject_03,96.0,perturbed,65.22,80.43
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V161,Subject_08,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V162,Subject_08,48.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V163,Subject_08,72.0,control,24.0,25.89
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V164,Subject_08,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V166,Subject_08,24.0,perturbed,30.48,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V167,Subject_08,48.0,perturbed,56.49,52.17
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V168,Subject_08,72.0,perturbed,61.35,62.34
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V169,Subject_08,96.0,perturbed,66.75,75.12
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V171,Subject_04,24.0,control,42.9,52.71
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V172,Subject_04,48.0,control,24.0,24.63
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V173,Subject_04,72.0,control,24.0,93.03
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V174,Subject_04,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V176,Subject_04,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V177,Subject_04,48.0,perturbed,53.07,51.81
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V178,Subject_04,72.0,perturbed,60.72,66.12
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V179,Subject_04,96.0,perturbed,70.71,88.89
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V181,Subject_09,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V182,Subject_09,48.0,control,24.0,88.71
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V183,Subject_09,72.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V184,Subject_09,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V186,Subject_09,24.0,perturbed,31.74,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V187,Subject_09,48.0,perturbed,48.03,59.37
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V188,Subject_09,72.0,perturbed,63.15,77.82
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V189,Subject_09,96.0,perturbed,67.65,88.62
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V191,Subject_05,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V192,Subject_05,48.0,control,44.79,46.5
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V193,Subject_05,72.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V194,Subject_05,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V196,Subject_05,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V197,Subject_05,48.0,perturbed,24.0,32.55
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V198,Subject_05,72.0,perturbed,62.25,70.26
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V199,Subject_05,96.0,perturbed,63.42,74.85
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V201,Subject_12,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V202,Subject_12,48.0,control,24.0,24.36
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V203,Subject_12,72.0,control,24.0,27.78
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V204,Subject_12,96.0,control,24.0,28.32
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V206,Subject_12,24.0,perturbed,42.18,35.07
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V207,Subject_12,48.0,perturbed,60.36,60.45
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V208,Subject_12,72.0,perturbed,61.26,61.53
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V209,Subject_12,96.0,perturbed,69.99,84.93
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V211,Subject_13,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V212,Subject_13,48.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V213,Subject_13,72.0,control,24.0,25.8
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V214,Subject_13,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V216,Subject_13,24.0,perturbed,40.47,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V217,Subject_13,48.0,perturbed,57.39,57.3
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V218,Subject_13,72.0,perturbed,64.14,74.94
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V219,Subject_13,96.0,perturbed,79.98,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V221,Subject_14,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V222,Subject_14,48.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V223,Subject_14,72.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V224,Subject_14,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V226,Subject_14,24.0,perturbed,42.9,27.6
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V227,Subject_14,48.0,perturbed,57.03,57.12
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V228,Subject_14,72.0,perturbed,65.85,80.34
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V229,Subject_14,96.0,perturbed,81.96,96.0
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V231,Subject_10,24.0,control,42.63,46.32
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V232,Subject_10,48.0,control,24.0,39.66
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V233,Subject_10,72.0,control,24.0,43.53
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V234,Subject_10,96.0,control,24.0,94.47
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V236,Subject_10,24.0,perturbed,24.0,33.63
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V237,Subject_10,48.0,perturbed,47.4,47.85
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V238,Subject_10,72.0,perturbed,61.26,65.85
+"GSE146532 bronchial epithelium, rhinovirus",pooled,V239,Subject_10,96.0,perturbed,77.19,89.16
+"GSE146532 bronchial epithelium, rhinovirus",control,V072,Subject_01,24.0,control,38.58,34.98
+"GSE146532 bronchial epithelium, rhinovirus",control,V073,Subject_01,48.0,control,62.61,70.44
+"GSE146532 bronchial epithelium, rhinovirus",control,V074,Subject_01,72.0,control,65.4,75.3
+"GSE146532 bronchial epithelium, rhinovirus",control,V075,Subject_01,96.0,control,77.82,73.05
+"GSE146532 bronchial epithelium, rhinovirus",control,V077,Subject_01,24.0,perturbed,24.0,31.65
+"GSE146532 bronchial epithelium, rhinovirus",control,V078,Subject_01,48.0,perturbed,24.0,25.8
+"GSE146532 bronchial epithelium, rhinovirus",control,V079,Subject_01,72.0,perturbed,96.0,52.71
+"GSE146532 bronchial epithelium, rhinovirus",control,V080,Subject_01,96.0,perturbed,96.0,75.66
+"GSE146532 bronchial epithelium, rhinovirus",control,V082,Subject_02,24.0,control,39.21,41.01
+"GSE146532 bronchial epithelium, rhinovirus",control,V083,Subject_02,48.0,control,59.1,67.83
+"GSE146532 bronchial epithelium, rhinovirus",control,V084,Subject_02,72.0,control,64.77,75.21
+"GSE146532 bronchial epithelium, rhinovirus",control,V085,Subject_02,96.0,control,67.29,77.64
+"GSE146532 bronchial epithelium, rhinovirus",control,V087,Subject_02,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V088,Subject_02,48.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V089,Subject_02,72.0,perturbed,96.0,53.97
+"GSE146532 bronchial epithelium, rhinovirus",control,V090,Subject_02,96.0,perturbed,96.0,64.59
+"GSE146532 bronchial epithelium, rhinovirus",control,V092,Subject_15,24.0,control,38.22,26.88
+"GSE146532 bronchial epithelium, rhinovirus",control,V093,Subject_15,48.0,control,61.26,69.9
+"GSE146532 bronchial epithelium, rhinovirus",control,V094,Subject_15,72.0,control,76.2,83.13
+"GSE146532 bronchial epithelium, rhinovirus",control,V095,Subject_15,96.0,control,82.14,87.63
+"GSE146532 bronchial epithelium, rhinovirus",control,V097,Subject_15,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V098,Subject_15,48.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V099,Subject_15,72.0,perturbed,96.0,42.18
+"GSE146532 bronchial epithelium, rhinovirus",control,V100,Subject_15,96.0,perturbed,96.0,59.64
+"GSE146532 bronchial epithelium, rhinovirus",control,V122,Subject_06,24.0,control,39.39,33.72
+"GSE146532 bronchial epithelium, rhinovirus",control,V123,Subject_06,48.0,control,55.86,59.28
+"GSE146532 bronchial epithelium, rhinovirus",control,V124,Subject_06,72.0,control,67.92,67.74
+"GSE146532 bronchial epithelium, rhinovirus",control,V125,Subject_06,96.0,control,53.25,48.75
+"GSE146532 bronchial epithelium, rhinovirus",control,V127,Subject_06,24.0,perturbed,24.0,35.43
+"GSE146532 bronchial epithelium, rhinovirus",control,V128,Subject_06,48.0,perturbed,24.0,35.43
+"GSE146532 bronchial epithelium, rhinovirus",control,V129,Subject_06,72.0,perturbed,24.0,37.41
+"GSE146532 bronchial epithelium, rhinovirus",control,V130,Subject_06,96.0,perturbed,96.0,72.6
+"GSE146532 bronchial epithelium, rhinovirus",control,V131,Subject_07,24.0,control,29.58,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V132,Subject_07,48.0,control,47.85,44.43
+"GSE146532 bronchial epithelium, rhinovirus",control,V133,Subject_07,72.0,control,67.29,69.72
+"GSE146532 bronchial epithelium, rhinovirus",control,V134,Subject_07,96.0,control,82.59,88.35
+"GSE146532 bronchial epithelium, rhinovirus",control,V136,Subject_07,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V137,Subject_07,48.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V138,Subject_07,72.0,perturbed,96.0,43.17
+"GSE146532 bronchial epithelium, rhinovirus",control,V139,Subject_07,96.0,perturbed,96.0,74.22
+"GSE146532 bronchial epithelium, rhinovirus",control,V141,Subject_11,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V142,Subject_11,48.0,control,45.69,46.86
+"GSE146532 bronchial epithelium, rhinovirus",control,V143,Subject_11,72.0,control,76.65,81.15
+"GSE146532 bronchial epithelium, rhinovirus",control,V144,Subject_11,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V146,Subject_11,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V147,Subject_11,48.0,perturbed,24.0,33.09
+"GSE146532 bronchial epithelium, rhinovirus",control,V148,Subject_11,72.0,perturbed,96.0,46.77
+"GSE146532 bronchial epithelium, rhinovirus",control,V149,Subject_11,96.0,perturbed,96.0,71.7
+"GSE146532 bronchial epithelium, rhinovirus",control,V151,Subject_03,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V152,Subject_03,48.0,control,33.45,42.27
+"GSE146532 bronchial epithelium, rhinovirus",control,V153,Subject_03,72.0,control,76.2,79.08
+"GSE146532 bronchial epithelium, rhinovirus",control,V154,Subject_03,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V156,Subject_03,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V157,Subject_03,48.0,perturbed,24.0,43.08
+"GSE146532 bronchial epithelium, rhinovirus",control,V158,Subject_03,72.0,perturbed,96.0,43.26
+"GSE146532 bronchial epithelium, rhinovirus",control,V159,Subject_03,96.0,perturbed,96.0,76.83
+"GSE146532 bronchial epithelium, rhinovirus",control,V161,Subject_08,24.0,control,32.64,24.63
+"GSE146532 bronchial epithelium, rhinovirus",control,V162,Subject_08,48.0,control,53.16,41.28
+"GSE146532 bronchial epithelium, rhinovirus",control,V163,Subject_08,72.0,control,83.04,66.21
+"GSE146532 bronchial epithelium, rhinovirus",control,V164,Subject_08,96.0,control,93.03,96.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V166,Subject_08,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V167,Subject_08,48.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V168,Subject_08,72.0,perturbed,24.0,31.56
+"GSE146532 bronchial epithelium, rhinovirus",control,V169,Subject_08,96.0,perturbed,96.0,42.45
+"GSE146532 bronchial epithelium, rhinovirus",control,V171,Subject_04,24.0,control,24.0,33.18
+"GSE146532 bronchial epithelium, rhinovirus",control,V172,Subject_04,48.0,control,53.34,47.85
+"GSE146532 bronchial epithelium, rhinovirus",control,V173,Subject_04,72.0,control,67.11,66.84
+"GSE146532 bronchial epithelium, rhinovirus",control,V174,Subject_04,96.0,control,96.0,94.47
+"GSE146532 bronchial epithelium, rhinovirus",control,V176,Subject_04,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V177,Subject_04,48.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V178,Subject_04,72.0,perturbed,24.0,31.56
+"GSE146532 bronchial epithelium, rhinovirus",control,V179,Subject_04,96.0,perturbed,96.0,73.14
+"GSE146532 bronchial epithelium, rhinovirus",control,V181,Subject_09,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V182,Subject_09,48.0,control,48.12,58.56
+"GSE146532 bronchial epithelium, rhinovirus",control,V183,Subject_09,72.0,control,81.6,86.37
+"GSE146532 bronchial epithelium, rhinovirus",control,V184,Subject_09,96.0,control,96.0,96.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V186,Subject_09,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V187,Subject_09,48.0,perturbed,24.0,41.28
+"GSE146532 bronchial epithelium, rhinovirus",control,V188,Subject_09,72.0,perturbed,96.0,59.1
+"GSE146532 bronchial epithelium, rhinovirus",control,V189,Subject_09,96.0,perturbed,96.0,86.1
+"GSE146532 bronchial epithelium, rhinovirus",control,V191,Subject_05,24.0,control,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V192,Subject_05,48.0,control,24.0,45.06
+"GSE146532 bronchial epithelium, rhinovirus",control,V193,Subject_05,72.0,control,82.32,91.68
+"GSE146532 bronchial epithelium, rhinovirus",control,V194,Subject_05,96.0,control,96.0,93.84
+"GSE146532 bronchial epithelium, rhinovirus",control,V196,Subject_05,24.0,perturbed,24.0,25.08
+"GSE146532 bronchial epithelium, rhinovirus",control,V197,Subject_05,48.0,perturbed,39.84,52.71
+"GSE146532 bronchial epithelium, rhinovirus",control,V198,Subject_05,72.0,perturbed,96.0,55.41
+"GSE146532 bronchial epithelium, rhinovirus",control,V199,Subject_05,96.0,perturbed,96.0,61.08
+"GSE146532 bronchial epithelium, rhinovirus",control,V201,Subject_12,24.0,control,35.61,28.05
+"GSE146532 bronchial epithelium, rhinovirus",control,V202,Subject_12,48.0,control,41.73,33.09
+"GSE146532 bronchial epithelium, rhinovirus",control,V203,Subject_12,72.0,control,69.27,71.25
+"GSE146532 bronchial epithelium, rhinovirus",control,V204,Subject_12,96.0,control,88.89,87.54
+"GSE146532 bronchial epithelium, rhinovirus",control,V206,Subject_12,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V207,Subject_12,48.0,perturbed,24.0,32.19
+"GSE146532 bronchial epithelium, rhinovirus",control,V208,Subject_12,72.0,perturbed,24.0,33.99
+"GSE146532 bronchial epithelium, rhinovirus",control,V209,Subject_12,96.0,perturbed,96.0,75.48
+"GSE146532 bronchial epithelium, rhinovirus",control,V211,Subject_13,24.0,control,30.03,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V212,Subject_13,48.0,control,51.54,56.31
+"GSE146532 bronchial epithelium, rhinovirus",control,V213,Subject_13,72.0,control,66.66,79.35
+"GSE146532 bronchial epithelium, rhinovirus",control,V214,Subject_13,96.0,control,95.91,96.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V216,Subject_13,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V217,Subject_13,48.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V218,Subject_13,72.0,perturbed,96.0,38.49
+"GSE146532 bronchial epithelium, rhinovirus",control,V219,Subject_13,96.0,perturbed,96.0,86.91
+"GSE146532 bronchial epithelium, rhinovirus",control,V221,Subject_14,24.0,control,29.67,25.62
+"GSE146532 bronchial epithelium, rhinovirus",control,V222,Subject_14,48.0,control,35.34,43.98
+"GSE146532 bronchial epithelium, rhinovirus",control,V223,Subject_14,72.0,control,68.91,81.15
+"GSE146532 bronchial epithelium, rhinovirus",control,V224,Subject_14,96.0,control,90.69,96.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V226,Subject_14,24.0,perturbed,24.0,24.0
+"GSE146532 bronchial epithelium, rhinovirus",control,V227,Subject_14,48.0,perturbed,24.0,28.05
+"GSE146532 bronchial epithelium, rhinovirus",control,V228,Subject_14,72.0,perturbed,96.0,60.18
+"GSE146532 bronchial epithelium, rhinovirus",control,V229,Subject_14,96.0,perturbed,96.0,95.28
+"GSE146532 bronchial epithelium, rhinovirus",control,V231,Subject_10,24.0,control,24.0,27.42
+"GSE146532 bronchial epithelium, rhinovirus",control,V232,Subject_10,48.0,control,41.37,39.93
+"GSE146532 bronchial epithelium, rhinovirus",control,V233,Subject_10,72.0,control,78.0,51.54
+"GSE146532 bronchial epithelium, rhinovirus",control,V234,Subject_10,96.0,control,78.99,78.18
+"GSE146532 bronchial epithelium, rhinovirus",control,V236,Subject_10,24.0,perturbed,24.0,27.33
+"GSE146532 bronchial epithelium, rhinovirus",control,V237,Subject_10,48.0,perturbed,24.0,32.82
+"GSE146532 bronchial epithelium, rhinovirus",control,V238,Subject_10,72.0,perturbed,96.0,42.18
+"GSE146532 bronchial epithelium, rhinovirus",control,V239,Subject_10,96.0,perturbed,96.0,83.58
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor1_Veh_0h,Donor1,0.0,control,0.31,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor2_Veh_0h,Donor2,0.0,control,0.0,23.91
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor3_Veh_0h,Donor3,0.0,control,0.1,0.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor4_Veh_0h,Donor4,0.0,control,0.0,0.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor5_Veh_0h,Donor5,0.0,control,0.0,4.11
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor6_Veh_0h,Donor6,0.0,control,0.4,0.36
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor1_Veh_2h,Donor1,2.0,control,0.91,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor2_Veh_2h,Donor2,2.0,control,0.66,23.67
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor3_Veh_2h,Donor3,2.0,control,0.16,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor4_Veh_2h,Donor4,2.0,control,0.27,0.18
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor5_Veh_2h,Donor5,2.0,control,1.19,2.79
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor6_Veh_2h,Donor6,2.0,control,1.19,2.91
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor1_Veh_4h,Donor1,4.0,control,0.0,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor2_Veh_4h,Donor2,4.0,control,0.0,23.55
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor3_Veh_4h,Donor3,4.0,control,0.62,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor4_Veh_4h,Donor4,4.0,control,0.0,0.03
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor5_Veh_4h,Donor5,4.0,control,0.0,3.39
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor6_Veh_4h,Donor6,4.0,control,0.0,5.19
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor1_Veh_6h,Donor1,6.0,control,21.39,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor2_Veh_6h,Donor2,6.0,control,0.0,23.46
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor3_Veh_6h,Donor3,6.0,control,0.16,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor4_Veh_6h,Donor4,6.0,control,0.0,0.12
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor5_Veh_6h,Donor5,6.0,control,0.0,5.19
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor6_Veh_6h,Donor6,6.0,control,0.0,5.25
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor1_Veh_24h,Donor1,24.0,control,24.0,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor2_Veh_24h,Donor2,24.0,control,24.0,23.67
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor3_Veh_24h,Donor3,24.0,control,0.0,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor4_Veh_24h,Donor4,24.0,control,0.0,0.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor5_Veh_24h,Donor5,24.0,control,0.0,0.51
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor6_Veh_24h,Donor6,24.0,control,0.0,0.36
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor1_SM14_0h,Donor1,0.0,perturbed,0.0,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor2_SM14_0h,Donor2,0.0,perturbed,0.11,23.79
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor3_SM14_0h,Donor3,0.0,perturbed,0.0,0.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor4_SM14_0h,Donor4,0.0,perturbed,0.0,0.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor5_SM14_0h,Donor5,0.0,perturbed,0.51,0.54
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor6_SM14_0h,Donor6,0.0,perturbed,0.25,0.33
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor1_SM14_2h,Donor1,2.0,perturbed,1.58,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor2_SM14_2h,Donor2,2.0,perturbed,2.77,3.3
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor3_SM14_2h,Donor3,2.0,perturbed,2.66,2.82
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor4_SM14_2h,Donor4,2.0,perturbed,3.01,1.08
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor5_SM14_2h,Donor5,2.0,perturbed,2.92,3.24
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor6_SM14_2h,Donor6,2.0,perturbed,3.05,3.27
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor1_SM14_4h,Donor1,4.0,perturbed,3.11,24.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor2_SM14_4h,Donor2,4.0,perturbed,5.09,5.91
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor3_SM14_4h,Donor3,4.0,perturbed,5.13,5.7
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor4_SM14_4h,Donor4,4.0,perturbed,4.65,0.84
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor5_SM14_4h,Donor5,4.0,perturbed,4.94,5.79
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor6_SM14_4h,Donor6,4.0,perturbed,5.07,6.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor1_SM14_6h,Donor1,6.0,perturbed,4.92,22.71
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor2_SM14_6h,Donor2,6.0,perturbed,5.29,6.33
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor3_SM14_6h,Donor3,6.0,perturbed,5.4,5.94
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor4_SM14_6h,Donor4,6.0,perturbed,5.07,6.06
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor5_SM14_6h,Donor5,6.0,perturbed,5.32,6.87
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor6_SM14_6h,Donor6,6.0,perturbed,5.24,6.09
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor1_SM14_24h,Donor1,24.0,perturbed,5.17,22.71
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor2_SM14_24h,Donor2,24.0,perturbed,20.4,22.86
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor3_SM14_24h,Donor3,24.0,perturbed,16.98,23.22
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor4_SM14_24h,Donor4,24.0,perturbed,24.0,0.0
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor5_SM14_24h,Donor5,24.0,perturbed,23.73,5.37
+"GSE327348 macrophages, SM14 vs vehicle",pooled,Donor6_SM14_24h,Donor6,24.0,perturbed,23.82,23.19
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor1_Veh_0h,Donor1,0.0,control,0.88,24.0
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor2_Veh_0h,Donor2,0.0,control,14.37,23.01
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor3_Veh_0h,Donor3,0.0,control,1.07,5.4
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor4_Veh_0h,Donor4,0.0,control,5.05,3.6
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor5_Veh_0h,Donor5,0.0,control,17.97,3.15
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor6_Veh_0h,Donor6,0.0,control,0.97,0.21
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor1_Veh_2h,Donor1,2.0,control,0.78,24.0
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor2_Veh_2h,Donor2,2.0,control,5.17,23.1
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor3_Veh_2h,Donor3,2.0,control,4.97,5.37
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor4_Veh_2h,Donor4,2.0,control,13.56,3.54
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor5_Veh_2h,Donor5,2.0,control,2.61,3.27
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor6_Veh_2h,Donor6,2.0,control,1.72,3.21
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor1_Veh_4h,Donor1,4.0,control,12.57,24.0
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor2_Veh_4h,Donor2,4.0,control,13.02,23.13
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor3_Veh_4h,Donor3,4.0,control,15.18,5.46
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor4_Veh_4h,Donor4,4.0,control,4.74,3.54
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor5_Veh_4h,Donor5,4.0,control,0.36,3.75
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor6_Veh_4h,Donor6,4.0,control,5.13,5.34
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor1_Veh_6h,Donor1,6.0,control,11.58,24.0
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor2_Veh_6h,Donor2,6.0,control,14.55,22.95
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor3_Veh_6h,Donor3,6.0,control,14.46,5.4
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor4_Veh_6h,Donor4,6.0,control,13.2,3.63
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor5_Veh_6h,Donor5,6.0,control,13.02,4.41
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor6_Veh_6h,Donor6,6.0,control,5.15,5.37
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor1_Veh_24h,Donor1,24.0,control,18.6,24.0
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor2_Veh_24h,Donor2,24.0,control,18.6,23.34
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor3_Veh_24h,Donor3,24.0,control,16.17,23.4
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor4_Veh_24h,Donor4,24.0,control,15.45,3.66
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor5_Veh_24h,Donor5,24.0,control,16.17,4.2
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor6_Veh_24h,Donor6,24.0,control,17.07,5.37
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor1_SM14_0h,Donor1,0.0,perturbed,14.82,24.0
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor2_SM14_0h,Donor2,0.0,perturbed,13.11,23.1
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor3_SM14_0h,Donor3,0.0,perturbed,14.28,5.46
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor4_SM14_0h,Donor4,0.0,perturbed,0.75,0.36
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor5_SM14_0h,Donor5,0.0,perturbed,0.55,3.66
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor6_SM14_0h,Donor6,0.0,perturbed,17.07,5.07
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor1_SM14_2h,Donor1,2.0,perturbed,2.0,24.0
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor2_SM14_2h,Donor2,2.0,perturbed,2.0,3.06
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor3_SM14_2h,Donor3,2.0,perturbed,2.0,3.48
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor4_SM14_2h,Donor4,2.0,perturbed,2.0,3.03
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor5_SM14_2h,Donor5,2.0,perturbed,2.0,3.27
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor6_SM14_2h,Donor6,2.0,perturbed,2.0,3.09
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor1_SM14_4h,Donor1,4.0,perturbed,0.0,24.0
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor2_SM14_4h,Donor2,4.0,perturbed,2.0,22.68
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor3_SM14_4h,Donor3,4.0,perturbed,2.0,5.43
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor4_SM14_4h,Donor4,4.0,perturbed,2.0,3.51
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor5_SM14_4h,Donor5,4.0,perturbed,2.0,3.57
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor6_SM14_4h,Donor6,4.0,perturbed,2.0,3.27
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor1_SM14_6h,Donor1,6.0,perturbed,4.0,24.0
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor2_SM14_6h,Donor2,6.0,perturbed,0.0,21.99
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor3_SM14_6h,Donor3,6.0,perturbed,2.0,5.55
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor4_SM14_6h,Donor4,6.0,perturbed,2.0,3.42
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor5_SM14_6h,Donor5,6.0,perturbed,2.0,5.13
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor6_SM14_6h,Donor6,6.0,perturbed,0.0,5.31
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor1_SM14_24h,Donor1,24.0,perturbed,24.0,24.0
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor2_SM14_24h,Donor2,24.0,perturbed,24.0,23.1
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor3_SM14_24h,Donor3,24.0,perturbed,4.46,5.58
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor4_SM14_24h,Donor4,24.0,perturbed,19.14,3.57
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor5_SM14_24h,Donor5,24.0,perturbed,17.79,4.89
+"GSE327348 macrophages, SM14 vs vehicle",control,Donor6_SM14_24h,Donor6,24.0,perturbed,18.96,5.34
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor1_Unt_0h,Donor1,0.0,control,0.0,0.9
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor2_Unt_0h,Donor2,0.0,control,0.22,0.09
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor3_Unt_0h,Donor3,0.0,control,0.2,0.18
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor4_Unt_0h,Donor4,0.0,control,0.08,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor5_Unt_0h,Donor5,0.0,control,0.31,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor6_Unt_0h,Donor6,0.0,control,0.03,0.12
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor1_Unt_2h,Donor1,2.0,control,0.2,0.66
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor2_Unt_2h,Donor2,2.0,control,0.35,0.36
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor3_Unt_2h,Donor3,2.0,control,0.05,0.21
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor4_Unt_2h,Donor4,2.0,control,0.1,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor5_Unt_2h,Donor5,2.0,control,0.29,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor6_Unt_2h,Donor6,2.0,control,0.14,0.21
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor1_Unt_4h,Donor1,4.0,control,0.0,0.51
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor2_Unt_4h,Donor2,4.0,control,0.04,0.48
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor3_Unt_4h,Donor3,4.0,control,0.15,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor4_Unt_4h,Donor4,4.0,control,0.06,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor5_Unt_4h,Donor5,4.0,control,0.16,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor6_Unt_4h,Donor6,4.0,control,0.07,0.03
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor1_Unt_6h,Donor1,6.0,control,0.11,0.84
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor2_Unt_6h,Donor2,6.0,control,24.0,23.85
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor3_Unt_6h,Donor3,6.0,control,0.0,0.12
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor4_Unt_6h,Donor4,6.0,control,0.06,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor5_Unt_6h,Donor5,6.0,control,0.09,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor6_Unt_6h,Donor6,6.0,control,0.0,0.12
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor1_Unt_24h,Donor1,24.0,control,0.06,0.6
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor2_Unt_24h,Donor2,24.0,control,0.15,0.15
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor3_Unt_24h,Donor3,24.0,control,0.0,0.21
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor4_Unt_24h,Donor4,24.0,control,0.12,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor5_Unt_24h,Donor5,24.0,control,0.01,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor6_Unt_24h,Donor6,24.0,control,0.0,0.18
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor1_LPS_0h,Donor1,0.0,perturbed,0.11,0.66
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor2_LPS_0h,Donor2,0.0,perturbed,0.4,0.69
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor3_LPS_0h,Donor3,0.0,perturbed,0.15,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor4_LPS_0h,Donor4,0.0,perturbed,0.18,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor5_LPS_0h,Donor5,0.0,perturbed,0.73,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor6_LPS_0h,Donor6,0.0,perturbed,0.58,0.0
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor1_LPS_2h,Donor1,2.0,perturbed,2.8,3.09
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor2_LPS_2h,Donor2,2.0,perturbed,2.94,3.15
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor3_LPS_2h,Donor3,2.0,perturbed,2.97,2.85
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor4_LPS_2h,Donor4,2.0,perturbed,2.93,2.88
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor5_LPS_2h,Donor5,2.0,perturbed,3.25,3.87
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor6_LPS_2h,Donor6,2.0,perturbed,3.23,3.21
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor1_LPS_4h,Donor1,4.0,perturbed,4.95,5.91
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor2_LPS_4h,Donor2,4.0,perturbed,4.73,5.82
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor3_LPS_4h,Donor3,4.0,perturbed,4.78,5.37
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor4_LPS_4h,Donor4,4.0,perturbed,4.72,5.22
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor5_LPS_4h,Donor5,4.0,perturbed,4.96,5.76
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor6_LPS_4h,Donor6,4.0,perturbed,4.99,5.76
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor1_LPS_6h,Donor1,6.0,perturbed,5.3,5.91
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor2_LPS_6h,Donor2,6.0,perturbed,5.24,6.42
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor3_LPS_6h,Donor3,6.0,perturbed,5.21,5.94
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor4_LPS_6h,Donor4,6.0,perturbed,5.24,5.94
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor5_LPS_6h,Donor5,6.0,perturbed,5.3,6.39
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor6_LPS_6h,Donor6,6.0,perturbed,5.41,6.51
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor1_LPS_24h,Donor1,24.0,perturbed,17.34,22.89
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor2_LPS_24h,Donor2,24.0,perturbed,17.61,22.62
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor3_LPS_24h,Donor3,24.0,perturbed,13.74,21.93
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor4_LPS_24h,Donor4,24.0,perturbed,15.0,22.17
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor5_LPS_24h,Donor5,24.0,perturbed,19.05,23.13
+"GSE327348 macrophages, LPS vs untreated",pooled,Donor6_LPS_24h,Donor6,24.0,perturbed,18.33,23.16
+"GSE327348 macrophages, LPS vs untreated",control,Donor1_Unt_0h,Donor1,0.0,control,5.03,5.4
+"GSE327348 macrophages, LPS vs untreated",control,Donor2_Unt_0h,Donor2,0.0,control,0.7,5.61
+"GSE327348 macrophages, LPS vs untreated",control,Donor3_Unt_0h,Donor3,0.0,control,2.94,5.64
+"GSE327348 macrophages, LPS vs untreated",control,Donor4_Unt_0h,Donor4,0.0,control,5.11,5.46
+"GSE327348 macrophages, LPS vs untreated",control,Donor5_Unt_0h,Donor5,0.0,control,1.02,0.45
+"GSE327348 macrophages, LPS vs untreated",control,Donor6_Unt_0h,Donor6,0.0,control,5.31,5.52
+"GSE327348 macrophages, LPS vs untreated",control,Donor1_Unt_2h,Donor1,2.0,control,2.95,5.43
+"GSE327348 macrophages, LPS vs untreated",control,Donor2_Unt_2h,Donor2,2.0,control,16.71,5.61
+"GSE327348 macrophages, LPS vs untreated",control,Donor3_Unt_2h,Donor3,2.0,control,17.52,23.4
+"GSE327348 macrophages, LPS vs untreated",control,Donor4_Unt_2h,Donor4,2.0,control,2.93,5.58
+"GSE327348 macrophages, LPS vs untreated",control,Donor5_Unt_2h,Donor5,2.0,control,15.0,0.63
+"GSE327348 macrophages, LPS vs untreated",control,Donor6_Unt_2h,Donor6,2.0,control,2.77,5.61
+"GSE327348 macrophages, LPS vs untreated",control,Donor1_Unt_4h,Donor1,4.0,control,0.83,5.61
+"GSE327348 macrophages, LPS vs untreated",control,Donor2_Unt_4h,Donor2,4.0,control,5.1,3.09
+"GSE327348 macrophages, LPS vs untreated",control,Donor3_Unt_4h,Donor3,4.0,control,3.03,1.11
+"GSE327348 macrophages, LPS vs untreated",control,Donor4_Unt_4h,Donor4,4.0,control,3.17,5.4
+"GSE327348 macrophages, LPS vs untreated",control,Donor5_Unt_4h,Donor5,4.0,control,2.98,0.45
+"GSE327348 macrophages, LPS vs untreated",control,Donor6_Unt_4h,Donor6,4.0,control,5.2,3.0
+"GSE327348 macrophages, LPS vs untreated",control,Donor1_Unt_6h,Donor1,6.0,control,2.8,5.49
+"GSE327348 macrophages, LPS vs untreated",control,Donor2_Unt_6h,Donor2,6.0,control,6.0,5.49
+"GSE327348 macrophages, LPS vs untreated",control,Donor3_Unt_6h,Donor3,6.0,control,14.91,1.26
+"GSE327348 macrophages, LPS vs untreated",control,Donor4_Unt_6h,Donor4,6.0,control,1.13,5.61
+"GSE327348 macrophages, LPS vs untreated",control,Donor5_Unt_6h,Donor5,6.0,control,5.26,0.36
+"GSE327348 macrophages, LPS vs untreated",control,Donor6_Unt_6h,Donor6,6.0,control,5.32,5.52
+"GSE327348 macrophages, LPS vs untreated",control,Donor1_Unt_24h,Donor1,24.0,control,2.8,5.49
+"GSE327348 macrophages, LPS vs untreated",control,Donor2_Unt_24h,Donor2,24.0,control,1.31,5.82
+"GSE327348 macrophages, LPS vs untreated",control,Donor3_Unt_24h,Donor3,24.0,control,15.99,23.19
+"GSE327348 macrophages, LPS vs untreated",control,Donor4_Unt_24h,Donor4,24.0,control,14.64,5.61
+"GSE327348 macrophages, LPS vs untreated",control,Donor5_Unt_24h,Donor5,24.0,control,2.9,0.6
+"GSE327348 macrophages, LPS vs untreated",control,Donor6_Unt_24h,Donor6,24.0,control,1.22,5.73
+"GSE327348 macrophages, LPS vs untreated",control,Donor1_LPS_0h,Donor1,0.0,perturbed,5.05,5.46
+"GSE327348 macrophages, LPS vs untreated",control,Donor2_LPS_0h,Donor2,0.0,perturbed,13.47,5.49
+"GSE327348 macrophages, LPS vs untreated",control,Donor3_LPS_0h,Donor3,0.0,perturbed,3.0,1.05
+"GSE327348 macrophages, LPS vs untreated",control,Donor4_LPS_0h,Donor4,0.0,perturbed,4.92,5.34
+"GSE327348 macrophages, LPS vs untreated",control,Donor5_LPS_0h,Donor5,0.0,perturbed,3.31,2.97
+"GSE327348 macrophages, LPS vs untreated",control,Donor6_LPS_0h,Donor6,0.0,perturbed,4.0,24.0
+"GSE327348 macrophages, LPS vs untreated",control,Donor1_LPS_2h,Donor1,2.0,perturbed,4.0,5.46
+"GSE327348 macrophages, LPS vs untreated",control,Donor2_LPS_2h,Donor2,2.0,perturbed,4.0,3.09
+"GSE327348 macrophages, LPS vs untreated",control,Donor3_LPS_2h,Donor3,2.0,perturbed,4.0,5.76
+"GSE327348 macrophages, LPS vs untreated",control,Donor4_LPS_2h,Donor4,2.0,perturbed,0.0,5.64
+"GSE327348 macrophages, LPS vs untreated",control,Donor5_LPS_2h,Donor5,2.0,perturbed,0.0,0.21
+"GSE327348 macrophages, LPS vs untreated",control,Donor6_LPS_2h,Donor6,2.0,perturbed,0.0,5.64
+"GSE327348 macrophages, LPS vs untreated",control,Donor1_LPS_4h,Donor1,4.0,perturbed,2.0,6.12
+"GSE327348 macrophages, LPS vs untreated",control,Donor2_LPS_4h,Donor2,4.0,perturbed,2.0,23.73
+"GSE327348 macrophages, LPS vs untreated",control,Donor3_LPS_4h,Donor3,4.0,perturbed,0.0,5.97
+"GSE327348 macrophages, LPS vs untreated",control,Donor4_LPS_4h,Donor4,4.0,perturbed,2.0,5.82
+"GSE327348 macrophages, LPS vs untreated",control,Donor5_LPS_4h,Donor5,4.0,perturbed,24.0,6.09
+"GSE327348 macrophages, LPS vs untreated",control,Donor6_LPS_4h,Donor6,4.0,perturbed,0.0,5.97
+"GSE327348 macrophages, LPS vs untreated",control,Donor1_LPS_6h,Donor1,6.0,perturbed,6.0,5.82
+"GSE327348 macrophages, LPS vs untreated",control,Donor2_LPS_6h,Donor2,6.0,perturbed,4.0,5.58
+"GSE327348 macrophages, LPS vs untreated",control,Donor3_LPS_6h,Donor3,6.0,perturbed,0.0,6.21
+"GSE327348 macrophages, LPS vs untreated",control,Donor4_LPS_6h,Donor4,6.0,perturbed,0.0,5.85
+"GSE327348 macrophages, LPS vs untreated",control,Donor5_LPS_6h,Donor5,6.0,perturbed,0.0,6.12
+"GSE327348 macrophages, LPS vs untreated",control,Donor6_LPS_6h,Donor6,6.0,perturbed,0.0,6.09
+"GSE327348 macrophages, LPS vs untreated",control,Donor1_LPS_24h,Donor1,24.0,perturbed,6.0,6.3
+"GSE327348 macrophages, LPS vs untreated",control,Donor2_LPS_24h,Donor2,24.0,perturbed,4.0,5.58
+"GSE327348 macrophages, LPS vs untreated",control,Donor3_LPS_24h,Donor3,24.0,perturbed,6.0,6.39
+"GSE327348 macrophages, LPS vs untreated",control,Donor4_LPS_24h,Donor4,24.0,perturbed,0.0,6.09
+"GSE327348 macrophages, LPS vs untreated",control,Donor5_LPS_24h,Donor5,24.0,perturbed,6.0,6.3
+"GSE327348 macrophages, LPS vs untreated",control,Donor6_LPS_24h,Donor6,24.0,perturbed,6.0,6.24
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor1_Unt_0h,Donor1,0.0,control,4.98,23.82
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor2_Unt_0h,Donor2,0.0,control,0.27,1.23
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor3_Unt_0h,Donor3,0.0,control,0.0,22.44
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor4_Unt_0h,Donor4,0.0,control,4.88,4.83
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor5_Unt_0h,Donor5,0.0,control,0.53,0.78
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor6_Unt_0h,Donor6,0.0,control,3.67,5.55
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor1_Unt_2h,Donor1,2.0,control,0.0,24.0
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor2_Unt_2h,Donor2,2.0,control,1.05,22.86
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor3_Unt_2h,Donor3,2.0,control,24.0,22.08
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor4_Unt_2h,Donor4,2.0,control,18.33,5.04
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor5_Unt_2h,Donor5,2.0,control,22.29,0.93
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor6_Unt_2h,Donor6,2.0,control,2.0,5.55
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor1_Unt_4h,Donor1,4.0,control,0.83,23.7
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor2_Unt_4h,Donor2,4.0,control,0.0,3.54
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor3_Unt_4h,Donor3,4.0,control,0.86,6.45
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor4_Unt_4h,Donor4,4.0,control,3.99,4.23
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor5_Unt_4h,Donor5,4.0,control,3.0,0.87
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor6_Unt_4h,Donor6,4.0,control,0.0,5.34
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor1_Unt_6h,Donor1,6.0,control,16.62,23.79
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor2_Unt_6h,Donor2,6.0,control,2.94,23.97
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor3_Unt_6h,Donor3,6.0,control,0.0,22.08
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor4_Unt_6h,Donor4,6.0,control,1.06,5.19
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor5_Unt_6h,Donor5,6.0,control,5.17,0.69
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor6_Unt_6h,Donor6,6.0,control,0.0,5.64
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor1_Unt_24h,Donor1,24.0,control,0.75,24.0
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor2_Unt_24h,Donor2,24.0,control,1.07,22.35
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor3_Unt_24h,Donor3,24.0,control,14.91,21.66
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor4_Unt_24h,Donor4,24.0,control,24.0,5.19
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor5_Unt_24h,Donor5,24.0,control,0.41,0.72
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor6_Unt_24h,Donor6,24.0,control,1.46,5.88
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor1_Veh_0h,Donor1,0.0,perturbed,4.0,24.0
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor2_Veh_0h,Donor2,0.0,perturbed,15.9,24.0
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor3_Veh_0h,Donor3,0.0,perturbed,0.98,22.53
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor4_Veh_0h,Donor4,0.0,perturbed,4.31,4.77
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor5_Veh_0h,Donor5,0.0,perturbed,0.31,2.73
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor6_Veh_0h,Donor6,0.0,perturbed,4.0,5.25
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor1_Veh_2h,Donor1,2.0,perturbed,0.88,24.0
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor2_Veh_2h,Donor2,2.0,perturbed,5.01,24.0
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor3_Veh_2h,Donor3,2.0,perturbed,2.31,21.9
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor4_Veh_2h,Donor4,2.0,perturbed,2.79,5.01
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor5_Veh_2h,Donor5,2.0,perturbed,2.0,1.2
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor6_Veh_2h,Donor6,2.0,perturbed,2.94,5.46
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor1_Veh_4h,Donor1,4.0,perturbed,2.0,23.82
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor2_Veh_4h,Donor2,4.0,perturbed,12.57,24.0
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor3_Veh_4h,Donor3,4.0,perturbed,3.68,6.24
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor4_Veh_4h,Donor4,4.0,perturbed,0.58,4.29
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor5_Veh_4h,Donor5,4.0,perturbed,5.07,0.81
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor6_Veh_4h,Donor6,4.0,perturbed,5.89,5.64
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor1_Veh_6h,Donor1,6.0,perturbed,12.03,23.7
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor2_Veh_6h,Donor2,6.0,perturbed,14.55,24.0
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor3_Veh_6h,Donor3,6.0,perturbed,4.93,6.54
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor4_Veh_6h,Donor4,6.0,perturbed,10.86,5.16
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor5_Veh_6h,Donor5,6.0,perturbed,5.29,5.34
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor6_Veh_6h,Donor6,6.0,perturbed,5.43,5.64
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor1_Veh_24h,Donor1,24.0,perturbed,4.95,23.85
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor2_Veh_24h,Donor2,24.0,perturbed,24.0,24.0
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor3_Veh_24h,Donor3,24.0,perturbed,21.39,22.35
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor4_Veh_24h,Donor4,24.0,perturbed,24.0,5.01
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor5_Veh_24h,Donor5,24.0,perturbed,15.9,5.16
+"GSE327348 macrophages, vehicle vs untreated",pooled,Donor6_Veh_24h,Donor6,24.0,perturbed,19.14,5.88
+"GSE327348 macrophages, vehicle vs untreated",control,Donor1_Unt_0h,Donor1,0.0,control,5.08,5.4
+"GSE327348 macrophages, vehicle vs untreated",control,Donor2_Unt_0h,Donor2,0.0,control,0.12,5.64
+"GSE327348 macrophages, vehicle vs untreated",control,Donor3_Unt_0h,Donor3,0.0,control,5.27,5.67
+"GSE327348 macrophages, vehicle vs untreated",control,Donor4_Unt_0h,Donor4,0.0,control,4.77,5.43
+"GSE327348 macrophages, vehicle vs untreated",control,Donor5_Unt_0h,Donor5,0.0,control,0.65,0.54
+"GSE327348 macrophages, vehicle vs untreated",control,Donor6_Unt_0h,Donor6,0.0,control,0.0,2.79
+"GSE327348 macrophages, vehicle vs untreated",control,Donor1_Unt_2h,Donor1,2.0,control,24.0,5.4
+"GSE327348 macrophages, vehicle vs untreated",control,Donor2_Unt_2h,Donor2,2.0,control,22.47,5.67
+"GSE327348 macrophages, vehicle vs untreated",control,Donor3_Unt_2h,Donor3,2.0,control,24.0,23.4
+"GSE327348 macrophages, vehicle vs untreated",control,Donor4_Unt_2h,Donor4,2.0,control,2.0,5.58
+"GSE327348 macrophages, vehicle vs untreated",control,Donor5_Unt_2h,Donor5,2.0,control,16.44,0.78
+"GSE327348 macrophages, vehicle vs untreated",control,Donor6_Unt_2h,Donor6,2.0,control,2.34,2.79
+"GSE327348 macrophages, vehicle vs untreated",control,Donor1_Unt_4h,Donor1,4.0,control,0.72,5.64
+"GSE327348 macrophages, vehicle vs untreated",control,Donor2_Unt_4h,Donor2,4.0,control,4.0,3.06
+"GSE327348 macrophages, vehicle vs untreated",control,Donor3_Unt_4h,Donor3,4.0,control,4.68,1.41
+"GSE327348 macrophages, vehicle vs untreated",control,Donor4_Unt_4h,Donor4,4.0,control,4.0,5.37
+"GSE327348 macrophages, vehicle vs untreated",control,Donor5_Unt_4h,Donor5,4.0,control,3.24,0.51
+"GSE327348 macrophages, vehicle vs untreated",control,Donor6_Unt_4h,Donor6,4.0,control,4.37,2.88
+"GSE327348 macrophages, vehicle vs untreated",control,Donor1_Unt_6h,Donor1,6.0,control,20.67,5.49
+"GSE327348 macrophages, vehicle vs untreated",control,Donor2_Unt_6h,Donor2,6.0,control,4.0,5.49
+"GSE327348 macrophages, vehicle vs untreated",control,Donor3_Unt_6h,Donor3,6.0,control,24.0,1.47
+"GSE327348 macrophages, vehicle vs untreated",control,Donor4_Unt_6h,Donor4,6.0,control,1.13,5.61
+"GSE327348 macrophages, vehicle vs untreated",control,Donor5_Unt_6h,Donor5,6.0,control,5.64,0.42
+"GSE327348 macrophages, vehicle vs untreated",control,Donor6_Unt_6h,Donor6,6.0,control,0.0,5.55
+"GSE327348 macrophages, vehicle vs untreated",control,Donor1_Unt_24h,Donor1,24.0,control,0.99,5.46
+"GSE327348 macrophages, vehicle vs untreated",control,Donor2_Unt_24h,Donor2,24.0,control,1.7,23.52
+"GSE327348 macrophages, vehicle vs untreated",control,Donor3_Unt_24h,Donor3,24.0,control,22.65,23.16
+"GSE327348 macrophages, vehicle vs untreated",control,Donor4_Unt_24h,Donor4,24.0,control,20.76,5.58
+"GSE327348 macrophages, vehicle vs untreated",control,Donor5_Unt_24h,Donor5,24.0,control,5.36,0.72
+"GSE327348 macrophages, vehicle vs untreated",control,Donor6_Unt_24h,Donor6,24.0,control,24.0,5.73
+"GSE327348 macrophages, vehicle vs untreated",control,Donor1_Veh_0h,Donor1,0.0,perturbed,4.7,5.37
+"GSE327348 macrophages, vehicle vs untreated",control,Donor2_Veh_0h,Donor2,0.0,perturbed,14.55,5.52
+"GSE327348 macrophages, vehicle vs untreated",control,Donor3_Veh_0h,Donor3,0.0,perturbed,4.37,5.73
+"GSE327348 macrophages, vehicle vs untreated",control,Donor4_Veh_0h,Donor4,0.0,perturbed,5.33,2.91
+"GSE327348 macrophages, vehicle vs untreated",control,Donor5_Veh_0h,Donor5,0.0,perturbed,0.71,2.52
+"GSE327348 macrophages, vehicle vs untreated",control,Donor6_Veh_0h,Donor6,0.0,perturbed,3.97,2.94
+"GSE327348 macrophages, vehicle vs untreated",control,Donor1_Veh_2h,Donor1,2.0,perturbed,4.0,5.31
+"GSE327348 macrophages, vehicle vs untreated",control,Donor2_Veh_2h,Donor2,2.0,perturbed,4.0,5.4
+"GSE327348 macrophages, vehicle vs untreated",control,Donor3_Veh_2h,Donor3,2.0,perturbed,16.08,23.19
+"GSE327348 macrophages, vehicle vs untreated",control,Donor4_Veh_2h,Donor4,2.0,perturbed,3.4,5.52
+"GSE327348 macrophages, vehicle vs untreated",control,Donor5_Veh_2h,Donor5,2.0,perturbed,6.9,0.57
+"GSE327348 macrophages, vehicle vs untreated",control,Donor6_Veh_2h,Donor6,2.0,perturbed,4.58,5.46
+"GSE327348 macrophages, vehicle vs untreated",control,Donor1_Veh_4h,Donor1,4.0,perturbed,2.0,5.52
+"GSE327348 macrophages, vehicle vs untreated",control,Donor2_Veh_4h,Donor2,4.0,perturbed,2.0,5.58
+"GSE327348 macrophages, vehicle vs untreated",control,Donor3_Veh_4h,Donor3,4.0,perturbed,4.0,5.58
+"GSE327348 macrophages, vehicle vs untreated",control,Donor4_Veh_4h,Donor4,4.0,perturbed,3.72,2.97
+"GSE327348 macrophages, vehicle vs untreated",control,Donor5_Veh_4h,Donor5,4.0,perturbed,5.03,0.51
+"GSE327348 macrophages, vehicle vs untreated",control,Donor6_Veh_4h,Donor6,4.0,perturbed,6.0,5.61
+"GSE327348 macrophages, vehicle vs untreated",control,Donor1_Veh_6h,Donor1,6.0,perturbed,10.95,5.52
+"GSE327348 macrophages, vehicle vs untreated",control,Donor2_Veh_6h,Donor2,6.0,perturbed,8.79,5.58
+"GSE327348 macrophages, vehicle vs untreated",control,Donor3_Veh_6h,Donor3,6.0,perturbed,4.53,5.67
+"GSE327348 macrophages, vehicle vs untreated",control,Donor4_Veh_6h,Donor4,6.0,perturbed,12.48,5.58
+"GSE327348 macrophages, vehicle vs untreated",control,Donor5_Veh_6h,Donor5,6.0,perturbed,5.72,0.42
+"GSE327348 macrophages, vehicle vs untreated",control,Donor6_Veh_6h,Donor6,6.0,perturbed,6.0,5.58
+"GSE327348 macrophages, vehicle vs untreated",control,Donor1_Veh_24h,Donor1,24.0,perturbed,4.0,5.4
+"GSE327348 macrophages, vehicle vs untreated",control,Donor2_Veh_24h,Donor2,24.0,perturbed,24.0,5.37
+"GSE327348 macrophages, vehicle vs untreated",control,Donor3_Veh_24h,Donor3,24.0,perturbed,0.0,23.25
+"GSE327348 macrophages, vehicle vs untreated",control,Donor4_Veh_24h,Donor4,24.0,perturbed,24.0,5.55
+"GSE327348 macrophages, vehicle vs untreated",control,Donor5_Veh_24h,Donor5,24.0,perturbed,24.0,0.48
+"GSE327348 macrophages, vehicle vs untreated",control,Donor6_Veh_24h,Donor6,24.0,perturbed,19.5,5.61
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-10G-D1-Mock,10G,1.0,control,1.9075,2.0725
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-10G-D1-Virus,10G,1.0,perturbed,1.975,2.1538
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-10G-D14-Mock,10G,14.0,control,14.0,1.9588
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-10G-D14-Virus,10G,14.0,perturbed,8.9338,6.1838
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-10G-D3-Mock,10G,3.0,control,1.0,2.2188
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-10G-D3-Virus,10G,3.0,perturbed,4.415,3.6162
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-10G-D7-Mock,10G,7.0,control,1.0,2.04
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-10G-D7-Virus,10G,7.0,perturbed,6.35,7.3212
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-26P-D1-Mock,26P,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-26P-D1-Virus,26P,1.0,perturbed,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-26P-D14-Mock,26P,14.0,control,14.0,13.8375
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-26P-D14-Virus,26P,14.0,perturbed,10.4825,10.7988
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-26P-D3-Mock,26P,3.0,control,2.665,5.8588
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-26P-D3-Virus,26P,3.0,perturbed,4.055,5.9562
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-26P-D7-Mock,26P,7.0,control,14.0,6.3138
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-26P-D7-Virus,26P,7.0,perturbed,5.54,7.3862
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-35K-D1-Mock,35K,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-35K-D1-Virus,35K,1.0,perturbed,1.5175,1.26
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-35K-D14-Mock,35K,14.0,control,9.59,10.165
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-35K-D14-Virus,35K,14.0,perturbed,14.0,11.5788
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-35K-D3-Mock,35K,3.0,control,2.5825,3.2588
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-35K-D3-Virus,35K,3.0,perturbed,4.31,5.4362
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-35K-D7-Virus,35K,7.0,perturbed,6.575,7.63
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-35K-D7-Mock,35K,7.0,control,2.995,3.5838
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-3N-D1-Mock,3N,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-3N-D1-Virus,3N,1.0,perturbed,1.57,1.91
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-3N-D14-Mock,3N,14.0,control,6.56,9.3688
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-3N-D14-Virus,3N,14.0,perturbed,10.4038,10.4738
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-3N-D3-Mock,3N,3.0,control,2.395,6.4925
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-3N-D3-Virus,3N,3.0,perturbed,2.8375,5.7125
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-3N-D7-Mock,3N,7.0,control,8.75,9.7262
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-3N-D7-Virus,3N,7.0,perturbed,8.225,9.19
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-5I-D1-Mock,5I,1.0,control,1.975,2.105
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-5I-D1-Virus,5I,1.0,perturbed,1.975,2.1212
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-5I-D14-Virus,5I,14.0,perturbed,10.2462,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-5I-D3-Mock,5I,3.0,control,1.3825,2.4462
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-5I-D3-Virus,5I,3.0,perturbed,4.025,3.0312
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-5I-D7-Mock,5I,7.0,control,1.0,1.4225
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,E-5I-D7-Virus,5I,7.0,perturbed,6.68,6.9638
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-10H-D1-Mock,10H,1.0,control,2.1775,2.235
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-10H-D1-Virus,10H,1.0,perturbed,1.8775,2.0238
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-10H-D14-Mock,10H,14.0,control,14.0,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-10H-D14-Virus,10H,14.0,perturbed,10.0887,13.0412
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-10H-D3-Mock,10H,3.0,control,1.945,2.6412
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-10H-D3-Virus,10H,3.0,perturbed,3.215,3.4375
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-10H-D7-Mock,10H,7.0,control,1.0,1.8612
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-10H-D7-Virus,10H,7.0,perturbed,6.68,9.1088
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-19O-D1-Mock,19O,1.0,control,1.75,2.2188
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-19O-D1-Virus,19O,1.0,perturbed,1.9375,2.3488
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-19O-D14-Mock,19O,14.0,control,14.0,2.82
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-19O-D14-Virus,19O,14.0,perturbed,8.645,5.9562
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-19O-D3-Mock,19O,3.0,control,1.0,2.4462
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-19O-D3-Virus,19O,3.0,perturbed,4.535,3.1938
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-19O-D7-Mock,19O,7.0,control,1.0,2.17
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-19O-D7-Virus,19O,7.0,perturbed,6.995,6.1675
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-25O-D1-Mock,25O,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-25O-D1-Virus,25O,1.0,perturbed,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-25O-D14-Mock,25O,14.0,control,14.0,2.4787
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-25O-D14-Virus,25O,14.0,perturbed,10.9025,3.0475
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-25O-D3-Mock,25O,3.0,control,3.05,2.9662
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-25O-D3-Virus,25O,3.0,perturbed,3.965,3.3562
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-25O-D7-Mock,25O,7.0,control,9.9838,4.4125
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-25O-D7-Virus,25O,7.0,perturbed,5.75,4.705
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-74K-D1-Mock,74K,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-74K-D1-Virus,74K,1.0,perturbed,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-74K-D14-Mock,74K,14.0,control,14.0,2.9825
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-74K-D14-Virus,74K,14.0,perturbed,12.6088,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-74K-D3-Mock,74K,3.0,control,2.995,3.1612
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-74K-D3-Virus,74K,3.0,perturbed,4.37,4.0388
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-74K-D7-Mock,74K,7.0,control,10.6925,3.99
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-74K-D7-Virus,74K,7.0,perturbed,6.125,5.94
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-9N-D1-Mock,9N,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-9N-D1-Virus,9N,1.0,perturbed,1.5475,1.6175
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-9N-D14-Mock,9N,14.0,control,14.0,2.6575
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-9N-D14-Virus,9N,14.0,perturbed,12.635,12.505
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-9N-D3-Mock,9N,3.0,control,3.11,3.0962
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-9N-D3-Virus,9N,3.0,perturbed,2.4775,2.4787
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-9N-D7-Mock,9N,7.0,control,5.39,3.34
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,M-9N-D7-Virus,9N,7.0,perturbed,5.3,5.225
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-37O-D1-Mock,37O,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-37O-D1-Virus,37O,1.0,perturbed,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-37O-D14-Mock,37O,14.0,control,14.0,2.5112
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-37O-D14-Virus,37O,14.0,perturbed,13.685,2.3488
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-37O-D3-Mock,37O,3.0,control,2.965,2.6738
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-37O-D3-Virus,37O,3.0,perturbed,4.55,3.3562
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-37O-D7-Mock,37O,7.0,control,5.045,2.9338
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-37O-D7-Virus,37O,7.0,perturbed,5.84,4.25
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-48G-D1-Mock,48G,1.0,control,1.4425,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-48G-D1-Virus,48G,1.0,perturbed,2.44,2.1212
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-48G-D14-Mock,48G,14.0,control,14.0,1.78
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-48G-D14-Virus,48G,14.0,perturbed,9.4062,9.8888
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-48G-D3-Mock,48G,3.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-48G-D3-Virus,48G,3.0,perturbed,5.015,6.7038
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-48G-D7-Mock,48G,7.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-48G-D7-Virus,48G,7.0,perturbed,6.695,8.8325
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-49O-D1-Mock,49O,1.0,control,1.7275,2.3325
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-49O-D1-Virus,49O,1.0,perturbed,2.005,2.625
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-49O-D14-Mock,49O,14.0,control,14.0,2.95
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-49O-D14-Virus,49O,14.0,perturbed,8.33,4.835
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-49O-D3-Mock,49O,3.0,control,2.095,2.6575
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-49O-D3-Virus,49O,3.0,perturbed,4.4,3.7788
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-49O-D7-Mock,49O,7.0,control,1.0,1.6662
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-49O-D7-Virus,49O,7.0,perturbed,7.0175,6.655
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-58P-D1-Virus,58P,1.0,perturbed,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-58P-D14-Mock,58P,14.0,control,1.0,11.725
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-58P-D14-Virus,58P,14.0,perturbed,13.5538,10.5225
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-58P-D3-Mock,58P,3.0,control,2.605,8.2312
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-58P-D3-Virus,58P,3.0,perturbed,4.325,8.7188
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-58P-D7-Mock,58P,7.0,control,5.975,9.1738
+"GSE210223 bronchial epithelium, SARS-CoV-2",pooled,Y-58P-D7-Virus,58P,7.0,perturbed,6.545,9.1738
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-10G-D1-Mock,10G,1.0,control,2.275,2.6575
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-10G-D1-Virus,10G,1.0,perturbed,1.615,2.755
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-10G-D14-Mock,10G,14.0,control,10.4038,13.1225
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-10G-D14-Virus,10G,14.0,perturbed,14.0,6.2325
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-10G-D3-Mock,10G,3.0,control,2.62,2.7713
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-10G-D3-Virus,10G,3.0,perturbed,14.0,5.55
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-10G-D7-Mock,10G,7.0,control,8.9338,12.3262
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-10G-D7-Virus,10G,7.0,perturbed,14.0,12.3425
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-26P-D1-Mock,26P,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-26P-D1-Virus,26P,1.0,perturbed,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-26P-D14-Mock,26P,14.0,control,13.3438,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-26P-D14-Virus,26P,14.0,perturbed,14.0,13.09
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-26P-D3-Mock,26P,3.0,control,3.035,5.9075
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-26P-D3-Virus,26P,3.0,perturbed,3.005,7.175
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-26P-D7-Mock,26P,7.0,control,5.57,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-26P-D7-Virus,26P,7.0,perturbed,3.005,13.3338
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-35K-D1-Mock,35K,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-35K-D1-Virus,35K,1.0,perturbed,1.0,1.3575
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-35K-D14-Mock,35K,14.0,control,8.3825,11.01
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-35K-D14-Virus,35K,14.0,perturbed,14.0,12.31
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-35K-D3-Mock,35K,3.0,control,3.005,4.0225
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-35K-D3-Virus,35K,3.0,perturbed,3.005,6.4925
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-35K-D7-Virus,35K,7.0,perturbed,14.0,10.9125
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-35K-D7-Mock,35K,7.0,control,4.655,4.5588
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-3N-D1-Mock,3N,1.0,control,1.045,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-3N-D1-Virus,3N,1.0,perturbed,1.99,2.4625
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-3N-D14-Mock,3N,14.0,control,1.0,4.7538
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-3N-D14-Virus,3N,14.0,perturbed,14.0,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-3N-D3-Mock,3N,3.0,control,3.935,4.315
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-3N-D3-Virus,3N,3.0,perturbed,3.005,4.315
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-3N-D7-Mock,3N,7.0,control,14.0,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-3N-D7-Virus,3N,7.0,perturbed,14.0,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-5I-D1-Mock,5I,1.0,control,2.32,2.6738
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-5I-D1-Virus,5I,1.0,perturbed,1.0,2.6738
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-5I-D14-Virus,5I,14.0,perturbed,14.0,12.5212
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-5I-D3-Mock,5I,3.0,control,4.445,3.0312
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-5I-D3-Virus,5I,3.0,perturbed,3.005,5.1438
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-5I-D7-Mock,5I,7.0,control,1.6825,1.8288
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,E-5I-D7-Virus,5I,7.0,perturbed,14.0,7.1912
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-10H-D1-Mock,10H,1.0,control,2.2825,2.9012
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-10H-D1-Virus,10H,1.0,perturbed,1.0,2.69
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-10H-D14-Mock,10H,14.0,control,10.4562,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-10H-D14-Virus,10H,14.0,perturbed,14.0,12.765
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-10H-D3-Mock,10H,3.0,control,4.175,3.665
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-10H-D3-Virus,10H,3.0,perturbed,14.0,6.0538
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-10H-D7-Mock,10H,7.0,control,2.1775,2.3975
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-10H-D7-Virus,10H,7.0,perturbed,14.0,11.3025
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-19O-D1-Mock,19O,1.0,control,2.245,2.7875
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-19O-D1-Virus,19O,1.0,perturbed,1.0,3.015
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-19O-D14-Mock,19O,14.0,control,9.8788,3.665
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-19O-D14-Virus,19O,14.0,perturbed,14.0,6.4925
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-19O-D3-Mock,19O,3.0,control,4.535,3.0312
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-19O-D3-Virus,19O,3.0,perturbed,1.0,3.21
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-19O-D7-Mock,19O,7.0,control,6.155,2.6738
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-19O-D7-Virus,19O,7.0,perturbed,14.0,6.59
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-25O-D1-Mock,25O,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-25O-D1-Virus,25O,1.0,perturbed,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-25O-D14-Mock,25O,14.0,control,14.0,6.3625
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-25O-D14-Virus,25O,14.0,perturbed,14.0,6.33
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-25O-D3-Mock,25O,3.0,control,3.275,4.25
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-25O-D3-Virus,25O,3.0,perturbed,3.005,4.315
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-25O-D7-Mock,25O,7.0,control,14.0,5.2088
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-25O-D7-Virus,25O,7.0,perturbed,14.0,5.4037
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-74K-D1-Mock,74K,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-74K-D1-Virus,74K,1.0,perturbed,1.0,1.195
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-74K-D14-Mock,74K,14.0,control,14.0,5.5012
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-74K-D14-Virus,74K,14.0,perturbed,14.0,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-74K-D3-Mock,74K,3.0,control,3.5,4.1038
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-74K-D3-Virus,74K,3.0,perturbed,3.005,4.3962
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-74K-D7-Mock,74K,7.0,control,9.7212,4.705
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-74K-D7-Virus,74K,7.0,perturbed,14.0,14.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-9N-D1-Mock,9N,1.0,control,1.0375,1.065
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-9N-D1-Virus,9N,1.0,perturbed,1.0,2.0725
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-9N-D14-Mock,9N,14.0,control,13.4487,3.73
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-9N-D14-Virus,9N,14.0,perturbed,14.0,10.8475
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-9N-D3-Mock,9N,3.0,control,4.34,3.9738
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-9N-D3-Virus,9N,3.0,perturbed,2.8225,3.1938
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-9N-D7-Mock,9N,7.0,control,5.975,4.2988
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,M-9N-D7-Virus,9N,7.0,perturbed,14.0,6.3138
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-37O-D1-Mock,37O,1.0,control,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-37O-D1-Virus,37O,1.0,perturbed,1.0,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-37O-D14-Mock,37O,14.0,control,14.0,3.7138
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-37O-D14-Virus,37O,14.0,perturbed,14.0,2.7225
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-37O-D3-Mock,37O,3.0,control,3.44,3.6325
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-37O-D3-Virus,37O,3.0,perturbed,3.005,3.9575
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-37O-D7-Mock,37O,7.0,control,6.155,4.0712
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-37O-D7-Virus,37O,7.0,perturbed,14.0,4.5425
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-48G-D1-Mock,48G,1.0,control,1.5625,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-48G-D1-Virus,48G,1.0,perturbed,3.005,2.3812
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-48G-D14-Mock,48G,14.0,control,8.9338,2.1862
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-48G-D14-Virus,48G,14.0,perturbed,14.0,12.4238
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-48G-D3-Mock,48G,3.0,control,1.6075,1.0
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-48G-D3-Virus,48G,3.0,perturbed,14.0,8.8488
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-48G-D7-Mock,48G,7.0,control,1.7875,1.065
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-48G-D7-Virus,48G,7.0,perturbed,14.0,11.3837
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-49O-D1-Mock,49O,1.0,control,2.305,2.95
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-49O-D1-Virus,49O,1.0,perturbed,1.24,3.3888
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-49O-D14-Mock,49O,14.0,control,9.7737,5.5175
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-49O-D14-Virus,49O,14.0,perturbed,9.8,5.1762
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-49O-D3-Mock,49O,3.0,control,2.485,3.1938
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-49O-D3-Virus,49O,3.0,perturbed,1.0,4.5588
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-49O-D7-Mock,49O,7.0,control,1.9525,2.17
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-49O-D7-Virus,49O,7.0,perturbed,14.0,6.7038
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-58P-D1-Virus,58P,1.0,perturbed,1.0,1.9588
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-58P-D14-Mock,58P,14.0,control,2.26,3.405
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-58P-D14-Virus,58P,14.0,perturbed,14.0,4.445
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-58P-D3-Mock,58P,3.0,control,3.005,4.0712
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-58P-D3-Virus,58P,3.0,perturbed,3.005,4.1363
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-58P-D7-Mock,58P,7.0,control,10.535,4.3475
+"GSE210223 bronchial epithelium, SARS-CoV-2",control,Y-58P-D7-Virus,58P,7.0,perturbed,14.0,4.4288
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-11G-1d-Mock,11G,1.0,control,1.1575,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-18I-1d-Mock,18I,1.0,control,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-21M-1d-Mock,21M,1.0,control,1.0,1.0163
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-30T-1d-Mock,30T,1.0,control,1.1875,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-35P-1d-Mock,35P,1.0,control,1.0,1.5362
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-41T-1d-Mock,41T,1.0,control,1.09,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-46M-1d-Mock,46M,1.0,control,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-51K-1d-Mock,51K,1.0,control,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-83K-1d-Mock,83K,1.0,control,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-11G-1d-Virus,11G,1.0,perturbed,1.165,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-18I-1d-Virus,18I,1.0,perturbed,1.09,1.0488
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-21M-1d-Virus,21M,1.0,perturbed,1.12,1.2438
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-30T-1d-Virus,30T,1.0,perturbed,1.2475,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-35P-1d-Virus,35P,1.0,perturbed,1.1725,1.7312
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-41T-1d-Virus,41T,1.0,perturbed,1.195,1.0812
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-46M-1d-Virus,46M,1.0,perturbed,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-51K-1d-Virus,51K,1.0,perturbed,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-83K-1d-Virus,83K,1.0,perturbed,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-11G-3d-Mock,11G,3.0,control,1.0,1.4875
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-18I-3d-Mock,18I,3.0,control,1.0,1.4875
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-21M-3d-Mock,21M,3.0,control,1.0,1.0325
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-30T-3d-Mock,30T,3.0,control,1.0,12.635
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-35P-3d-Mock,35P,3.0,control,1.0,7.0125
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-41T-3d-Mock,41T,3.0,control,1.0,1.6338
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-46M-3d-Mock,46M,3.0,control,1.0,1.4875
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-51K-3d-Mock,51K,3.0,control,1.0,1.5038
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-83K-3d-Mock,83K,3.0,control,1.0,1.0975
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-11G-3d-Virus,11G,3.0,perturbed,3.26,3.6975
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-18I-3d-Virus,18I,3.0,perturbed,3.47,3.5188
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-21M-3d-Virus,21M,3.0,perturbed,3.2,3.73
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-30T-3d-Virus,30T,3.0,perturbed,3.35,4.315
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-35P-3d-Virus,35P,3.0,perturbed,3.77,4.4125
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-41T-3d-Virus,41T,3.0,perturbed,3.695,3.9088
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-46M-3d-Virus,46M,3.0,perturbed,3.545,3.6488
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-51K-3d-Virus,51K,3.0,perturbed,3.395,3.7625
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-83K-3d-Virus,83K,3.0,perturbed,3.935,3.6812
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-11G-7d-Mock,11G,7.0,control,10.745,12.2612
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-18I-7d-Mock,18I,7.0,control,1.0,1.2925
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-21M-7d-Mock,21M,7.0,control,11.1912,12.57
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-30T-7d-Mock,30T,7.0,control,10.1937,11.985
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-35P-7d-Mock,35P,7.0,control,12.53,10.4088
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-41T-7d-Mock,41T,7.0,control,11.1388,12.9762
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-46M-7d-Mock,46M,7.0,control,11.9787,1.52
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-51K-7d-Mock,51K,7.0,control,10.3512,7.0775
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-83K-7d-Mock,83K,7.0,control,11.8738,1.4388
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-11G-7d-Virus,11G,7.0,perturbed,5.915,6.8012
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-18I-7d-Virus,18I,7.0,perturbed,6.05,6.2
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-21M-7d-Virus,21M,7.0,perturbed,5.33,6.0862
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-30T-7d-Virus,30T,7.0,perturbed,5.9,6.85
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-35P-7d-Virus,35P,7.0,perturbed,5.72,6.1838
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-41T-7d-Virus,41T,7.0,perturbed,6.515,7.7112
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-46M-7d-Virus,46M,7.0,perturbed,6.245,6.6875
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-51K-7d-Virus,51K,7.0,perturbed,6.05,7.045
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-83K-7d-Virus,83K,7.0,perturbed,5.915,6.265
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-11G-14d-Mock,11G,14.0,control,14.0,13.9838
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-18I-14d-Mock,18I,14.0,control,14.0,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-21M-14d-Mock,21M,14.0,control,13.3962,13.8375
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-30T-14d-Mock,30T,14.0,control,14.0,13.0738
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-35P-14d-Mock,35P,14.0,control,14.0,13.1388
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-41T-14d-Mock,41T,14.0,control,14.0,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-46M-14d-Mock,46M,14.0,control,14.0,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-51K-14d-Mock,51K,14.0,control,14.0,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-83K-14d-Mock,83K,14.0,control,14.0,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-11G-14d-Virus,11G,14.0,perturbed,12.32,13.2038
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-21M-14d-Virus,21M,14.0,perturbed,10.7188,12.7812
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-30T-14d-Virus,30T,14.0,perturbed,12.0837,13.5775
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-35P-14d-Virus,35P,14.0,perturbed,10.7975,6.1188
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,E-41T-14d-Virus,41T,14.0,perturbed,12.32,12.5375
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,M-51K-14d-Virus,51K,14.0,perturbed,11.8475,13.7075
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-18I-14d-Virus,18I,14.0,perturbed,13.0288,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-46M-14d-Virus,46M,14.0,perturbed,12.425,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",pooled,Y-83K-14d-Virus,83K,14.0,perturbed,14.0,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-11G-1d-Mock,11G,1.0,control,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-18I-1d-Mock,18I,1.0,control,1.0,1.2763
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-21M-1d-Mock,21M,1.0,control,1.36,1.6012
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-30T-1d-Mock,30T,1.0,control,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-35P-1d-Mock,35P,1.0,control,1.1725,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-41T-1d-Mock,41T,1.0,control,1.1275,1.5525
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-46M-1d-Mock,46M,1.0,control,1.4425,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-51K-1d-Mock,51K,1.0,control,1.42,1.1625
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-83K-1d-Mock,83K,1.0,control,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-11G-1d-Virus,11G,1.0,perturbed,1.1575,1.845
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-18I-1d-Virus,18I,1.0,perturbed,1.3375,2.105
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-21M-1d-Virus,21M,1.0,perturbed,1.0,1.455
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-30T-1d-Virus,30T,1.0,perturbed,1.0,1.585
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-35P-1d-Virus,35P,1.0,perturbed,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-41T-1d-Virus,41T,1.0,perturbed,1.1425,1.91
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-46M-1d-Virus,46M,1.0,perturbed,1.0,1.3412
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-51K-1d-Virus,51K,1.0,perturbed,1.0,1.3575
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-83K-1d-Virus,83K,1.0,perturbed,1.0225,1.8125
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-11G-3d-Mock,11G,3.0,control,3.815,4.0225
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-18I-3d-Mock,18I,3.0,control,3.71,3.2262
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-21M-3d-Mock,21M,3.0,control,2.695,2.4462
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-30T-3d-Mock,30T,3.0,control,4.01,5.9725
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-35P-3d-Mock,35P,3.0,control,3.455,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-41T-3d-Mock,41T,3.0,control,3.17,2.82
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-46M-3d-Mock,46M,3.0,control,3.71,3.5675
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-51K-3d-Mock,51K,3.0,control,4.205,2.7062
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-83K-3d-Mock,83K,3.0,control,2.62,2.1212
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-11G-3d-Virus,11G,3.0,perturbed,1.0,2.4138
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-18I-3d-Virus,18I,3.0,perturbed,1.0,3.1938
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-21M-3d-Virus,21M,3.0,perturbed,1.0,12.5212
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-30T-3d-Virus,30T,3.0,perturbed,1.0,11.5788
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-35P-3d-Virus,35P,3.0,perturbed,1.0,1.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-41T-3d-Virus,41T,3.0,perturbed,1.0,1.6825
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-46M-3d-Virus,46M,3.0,perturbed,1.0,1.9262
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-51K-3d-Virus,51K,3.0,perturbed,1.0,5.7775
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-83K-3d-Virus,83K,3.0,perturbed,1.0,2.4625
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-11G-7d-Mock,11G,7.0,control,8.5138,10.9775
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-18I-7d-Mock,18I,7.0,control,5.075,2.1538
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-21M-7d-Mock,21M,7.0,control,6.185,11.465
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-30T-7d-Mock,30T,7.0,control,6.395,6.915
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-35P-7d-Mock,35P,7.0,control,11.0338,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-41T-7d-Mock,41T,7.0,control,6.365,6.3138
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-46M-7d-Mock,46M,7.0,control,6.305,6.1675
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-51K-7d-Mock,51K,7.0,control,7.3062,7.8088
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-83K-7d-Mock,83K,7.0,control,6.08,6.525
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-11G-7d-Virus,11G,7.0,perturbed,6.995,6.2325
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-18I-7d-Virus,18I,7.0,perturbed,14.0,12.2125
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-21M-7d-Virus,21M,7.0,perturbed,1.0,11.3837
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-30T-7d-Virus,30T,7.0,perturbed,6.995,7.4675
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-35P-7d-Virus,35P,7.0,perturbed,6.995,13.9675
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-41T-7d-Virus,41T,7.0,perturbed,6.995,7.6788
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-46M-7d-Virus,46M,7.0,perturbed,7.0175,6.9312
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-51K-7d-Virus,51K,7.0,perturbed,14.0,6.7525
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-83K-7d-Virus,83K,7.0,perturbed,14.0,11.4325
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-11G-14d-Mock,11G,14.0,control,14.0,13.7075
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-18I-14d-Mock,18I,14.0,control,14.0,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-21M-14d-Mock,21M,14.0,control,12.0837,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-30T-14d-Mock,30T,14.0,control,14.0,12.2125
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-35P-14d-Mock,35P,14.0,control,11.1388,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-41T-14d-Mock,41T,14.0,control,14.0,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-46M-14d-Mock,46M,14.0,control,14.0,13.5288
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-51K-14d-Mock,51K,14.0,control,12.2675,12.5538
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-83K-14d-Mock,83K,14.0,control,13.265,13.5938
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-11G-14d-Virus,11G,14.0,perturbed,14.0,12.44
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-21M-14d-Virus,21M,14.0,perturbed,14.0,13.5612
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-30T-14d-Virus,30T,14.0,perturbed,14.0,12.9438
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-35P-14d-Virus,35P,14.0,perturbed,14.0,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,E-41T-14d-Virus,41T,14.0,perturbed,14.0,13.74
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,M-51K-14d-Virus,51K,14.0,perturbed,14.0,12.8138
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-18I-14d-Virus,18I,14.0,perturbed,14.0,14.0
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-46M-14d-Virus,46M,14.0,perturbed,14.0,13.6425
+"GSE299837 bronchial epithelium, SARS-CoV-2",control,Y-83K-14d-Virus,83K,14.0,perturbed,14.0,14.0

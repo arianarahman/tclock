@@ -1,0 +1,29 @@
+series,donors_with_both_arms_at_three_timepoints,rule,note
+GSE81871,0,not met,three donors per batch
+GSE116405,5,not met,five donors
+GSE116412,5,not met,holds GSE116405 with other assays; RNA-seq of five donors
+GSE125817,4,not met,four donors in the time-course experiment
+GSE129486,7,"met, analysed here",TNF with IL-17A at two doses against TNF alone
+GSE129829,4,not met,at most four donors
+GSE146532,15,"met, analysed here",rhinovirus 1A against mock infection
+GSE160306,0,not met,no time course
+GSE165998,7,"met, primary analysis",DMOG against untreated cells
+GSE168126,6,"met, primary analysis",NICD3 against control vector
+GSE172450,0,not met,no control arm
+GSE184487,0,not met,two timepoints
+GSE205677,7,"met, set aside before running","circadian time course, on which a position is not unique"
+GSE210223,14,"met, analysed here",SARS-CoV-2 against mock inoculation
+GSE224096,0,not met,no paired time course
+GSE231458,9,"met, primary analysis",oleic acid against vehicle
+GSE243270,0,not met,arms are different subjects
+GSE252357,0,not met,arms are different subjects
+GSE270288,0,not met,arms are different subjects
+GSE270290,0,not met,arms are different subjects
+GSE273149,0,not met,arms are different subjects
+GSE273373,0,not met,two timepoints per subject
+GSE280267,0,not met,no perturbed arm
+GSE287697,0,not met,arms are different subjects
+GSE299837,9,"met, analysed here","SARS-CoV-2 against mock inoculation, nine donors not in GSE210223"
+GSE301964,0,not met,no control arm
+GSE304581,0,not met,no donors paired over a time course
+GSE327348,6,"met, analysed here","SM14 against vehicle, LPS against untreated, vehicle against untreated"

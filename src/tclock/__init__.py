@@ -18,16 +18,17 @@ from .path import ReferencePath, make_path, place
 from .estimate import (paired_shift, signflip_p, bootstrap_ci, bca_ci,
                        t_ci, permutation_ci, estimate, CI_METHODS)
 from .calibrate import PooledCalibration
-from .departure import (deviation_vectors, path_basis, alignment, alignment_p,
-                        test_departure, decompose, DepartureResult)
+from .departure import (deviation_vectors, in_all_genes, path_basis,
+                        alignment, alignment_p, test_departure, decompose,
+                        DepartureResult)
 
 __all__ = [
     "ReferencePath", "make_path", "place",
     "paired_shift", "signflip_p", "bootstrap_ci", "bca_ci", "t_ci",
     "permutation_ci", "estimate", "CI_METHODS",
     "PooledCalibration",
-    "deviation_vectors", "path_basis", "alignment", "alignment_p",
-    "test_departure", "decompose",
+    "deviation_vectors", "in_all_genes", "path_basis", "alignment",
+    "alignment_p", "test_departure", "decompose",
     "DepartureResult",
 ]
 __version__ = "0.2.0"

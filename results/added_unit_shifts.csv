@@ -1,0 +1,89 @@
+dataset,accession,timepoints,unit,shift,fraction_of_span
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,all paired timepoints,OA1,-0.315,-0.01313
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,all paired timepoints,OA2,0.77,0.03208
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,all paired timepoints,OA3,0.8,0.03333
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,all paired timepoints,RA1,0.6125,0.02552
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,all paired timepoints,RA2,-0.7875,-0.03281
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,all paired timepoints,RA3,1.1175,0.04656
+"GSE129486 fibroblasts, IL-17A 1 ng/mL with TNF",GSE129486,all paired timepoints,RA4,0.3625,0.0151
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,all paired timepoints,OA1,0.09,0.00375
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,all paired timepoints,OA2,1.895,0.07896
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,all paired timepoints,OA3,2.575,0.10729
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,all paired timepoints,RA1,1.775,0.07396
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,all paired timepoints,RA2,0.8275,0.03448
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,all paired timepoints,RA3,0.9625,0.0401
+"GSE129486 fibroblasts, IL-17A 10 ng/mL with TNF",GSE129486,all paired timepoints,RA4,1.1975,0.0499
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_01,30.915,0.42938
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_02,36.54,0.5075
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_03,-10.7325,-0.14906
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_04,5.4,0.075
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_05,-21.78,-0.3025
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_06,29.835,0.41438
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_07,34.0875,0.47344
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_08,11.7675,0.16344
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_09,-7.3575,-0.10219
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_10,23.805,0.33062
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_11,11.34,0.1575
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_12,34.4475,0.47844
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_13,18.495,0.25688
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_14,19.935,0.27688
+"GSE146532 bronchial epithelium, rhinovirus",GSE146532,all paired timepoints,Subject_15,35.73,0.49625
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,all paired timepoints,Donor1,-6.366,-0.26525
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,all paired timepoints,Donor2,1.8,0.075
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,all paired timepoints,Donor3,5.826,0.24275
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,all paired timepoints,Donor4,7.292,0.30383
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,all paired timepoints,Donor5,7.246,0.30192
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,all paired timepoints,Donor6,7.168,0.29867
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,after baseline,Donor1,-7.88,-0.32833
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,after baseline,Donor2,2.2225,0.0926
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,after baseline,Donor3,7.3075,0.30448
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,after baseline,Donor4,9.115,0.37979
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,after baseline,Donor5,8.93,0.37208
+"GSE327348 macrophages, SM14 vs vehicle",GSE327348,after baseline,Donor6,8.9975,0.3749
+"GSE327348 macrophages, LPS vs untreated",GSE327348,all paired timepoints,Donor1,6.026,0.25108
+"GSE327348 macrophages, LPS vs untreated",GSE327348,all paired timepoints,Donor2,1.232,0.05133
+"GSE327348 macrophages, LPS vs untreated",GSE327348,all paired timepoints,Donor3,5.29,0.22042
+"GSE327348 macrophages, LPS vs untreated",GSE327348,all paired timepoints,Donor4,5.53,0.23042
+"GSE327348 macrophages, LPS vs untreated",GSE327348,all paired timepoints,Donor5,6.486,0.27025
+"GSE327348 macrophages, LPS vs untreated",GSE327348,all paired timepoints,Donor6,6.46,0.26917
+"GSE327348 macrophages, LPS vs untreated",GSE327348,after baseline,Donor1,7.505,0.31271
+"GSE327348 macrophages, LPS vs untreated",GSE327348,after baseline,Donor2,1.495,0.06229
+"GSE327348 macrophages, LPS vs untreated",GSE327348,after baseline,Donor3,6.625,0.27604
+"GSE327348 macrophages, LPS vs untreated",GSE327348,after baseline,Donor4,6.8875,0.28698
+"GSE327348 macrophages, LPS vs untreated",GSE327348,after baseline,Donor5,8.0025,0.33344
+"GSE327348 macrophages, LPS vs untreated",GSE327348,after baseline,Donor6,7.9375,0.33073
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,all paired timepoints,Donor1,0.136,0.00567
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,all paired timepoints,Donor2,13.34,0.55583
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,all paired timepoints,Donor3,-1.296,-0.054
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,all paired timepoints,Donor4,-1.944,-0.081
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,all paired timepoints,Donor5,-0.566,-0.02358
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,all paired timepoints,Donor6,6.054,0.25225
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,after baseline,Donor1,0.415,0.01729
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,after baseline,Donor2,12.7675,0.53198
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,after baseline,Donor3,-1.865,-0.07771
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,after baseline,Donor4,-2.2875,-0.09531
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,after baseline,Donor5,-0.6525,-0.02719
+"GSE327348 macrophages, vehicle vs untreated",GSE327348,after baseline,Donor6,7.485,0.31187
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,10G,0.9416,0.07243
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,10H,0.6847,0.05267
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,19O,1.0906,0.08389
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,25O,-1.6041,-0.12339
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,26P,-2.6469,-0.20361
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,35K,2.5588,0.19683
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,37O,0.5163,0.03971
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,3N,1.0828,0.08329
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,48G,1.5284,0.11757
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,49O,0.7325,0.05635
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,58P,4.9479,0.38061
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,5I,2.7742,0.2134
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,74K,-1.1459,-0.08815
+"GSE210223 bronchial epithelium, SARS-CoV-2",GSE210223,all paired timepoints,9N,-0.385,-0.02962
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,all paired timepoints,11G,-1.0606,-0.08159
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,all paired timepoints,18I,1.6597,0.12767
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,all paired timepoints,21M,-1.5547,-0.11959
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,all paired timepoints,30T,-0.95,-0.07308
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,all paired timepoints,35P,-1.7675,-0.13596
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,all paired timepoints,41T,-0.8759,-0.06738
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,all paired timepoints,46M,-1.1909,-0.09161
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,all paired timepoints,51K,-1.0147,-0.07805
+"GSE299837 bronchial epithelium, SARS-CoV-2",GSE299837,all paired timepoints,83K,-0.7559,-0.05815

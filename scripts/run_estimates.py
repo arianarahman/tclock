@@ -101,10 +101,9 @@ def summarise(c, pairs, reference, n_genes, rows):
                     print(f"  {reference:<8s} {rule:<22s} {r}", flush=True)
 
 
-if __name__ == "__main__":
-    only = sys.argv[1:] or None
+def run(todo):
+    """Every summary for the comparisons in `todo`, as three tables."""
     rows, by_time, by_unit = [], [], []
-    todo = list(comparisons(only)) + ([] if only else list(gse231458(False)))
     for c in todo:
         print(f"\n=== {c.label}: {c.L.shape[0]} genes, {c.L.shape[1]} samples, "
               f"{c.meta.unit.nunique()} units, times {c.times} {c.time_unit}",
@@ -136,11 +135,16 @@ if __name__ == "__main__":
                                         fraction_of_span=round(g["diff"].mean() / c.span, 5)))
         for n in OTHER_GENE_NUMBERS:
             summarise(c, pair_up(c, place_all(c, "pooled", n)), "pooled", n, rows)
+    return pd.DataFrame(rows), pd.DataFrame(by_time), pd.DataFrame(by_unit)
+
+
+if __name__ == "__main__":
+    only = sys.argv[1:] or None
+    todo = list(comparisons(only)) + ([] if only else list(gse231458(False)))
+    estimates, by_time, by_unit = run(todo)
     os.makedirs(OUT, exist_ok=True)
     if only is None:
-        pd.DataFrame(rows).to_csv(os.path.join(OUT, "estimates.csv"), index=False)
-        pd.DataFrame(by_time).to_csv(os.path.join(OUT, "per_timepoint.csv"),
-                                     index=False)
-        pd.DataFrame(by_unit).to_csv(os.path.join(OUT, "unit_shifts.csv"),
-                                     index=False)
+        estimates.to_csv(os.path.join(OUT, "estimates.csv"), index=False)
+        by_time.to_csv(os.path.join(OUT, "per_timepoint.csv"), index=False)
+        by_unit.to_csv(os.path.join(OUT, "unit_shifts.csv"), index=False)
         print("\nwrote estimates.csv, per_timepoint.csv and unit_shifts.csv")

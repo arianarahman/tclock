@@ -1,4 +1,4 @@
-"""Figure 5: cellAlign offsets against the offsets it gives between control donors.
+"""Supplementary Figure S2: cellAlign offsets against the offsets it gives between control donors.
 
 cellAlign aligns one pooled trajectory to another, so its offset is a single
 number per comparison with no interval. For each study the figure sets the
@@ -74,7 +74,7 @@ def draw(real, null):
     ax.legend(loc="lower left", bbox_to_anchor=(-0.38, 1.0), ncol=1,
               handletextpad=0.3, borderaxespad=0.2, labelspacing=0.3)
     fig.subplots_adjust(left=0.27, right=0.975, top=0.86, bottom=0.155)
-    save(fig, "figure5")
+    save(fig, "figureS2")
 
 
 if __name__ == "__main__":
