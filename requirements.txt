@@ -1,0 +1,19 @@
+# The versions with which the tables in results/ and the figures of the paper
+# were produced, under Python 3.13.18.
+#
+#     pip install -r requirements.txt
+#     pip install -e .
+#
+# The package itself needs only numpy, scipy and pandas. matplotlib and pillow
+# are used by the figure scripts, h5py by run_screen.py, openpyxl by
+# screen_published.py and pytest by the tests.
+#
+# Author: Ariana Rahman
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2
+pillow==13.0.0
+h5py==3.16.0
+openpyxl==3.1.5
+pytest==9.1.1

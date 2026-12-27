@@ -28,6 +28,11 @@ pip install -e '.[dev]'     # and pytest
 pytest -q                   # 40 tests
 ```
 
+`requirements.txt` lists the exact versions with which the results of the paper
+were produced, under Python 3.13; to work with those, run
+`pip install -r requirements.txt` first. The tests also pass under Python 3.10
+with numpy 1.26, scipy 1.15 and pandas 2.3.
+
 ## Use
 
 The package works on a matrix of log expression, genes by samples, centred per
@@ -237,14 +242,18 @@ conda run -n r R CMD INSTALL cellAlign-master
 ```
 
 Set `TCLOCK_RSCRIPT` to that environment's `Rscript` if it is not the one on
-your path.
+your path. The offsets in the paper were produced with R 4.3.3, cellAlign 0.1.0
+and dtw 1.23.1.
 
 `compare_genes2genes.py` needs Python 3.10 and `anndata==0.10.8`:
 
 ```bash
 conda create -y -n g2g --override-channels -c conda-forge python=3.10
-conda run -n g2g pip install genes2genes 'anndata==0.10.8'
+conda run -n g2g pip install 'genes2genes==0.2.0' 'anndata==0.10.8'
 ```
+
+The alignments in the paper were produced with Python 3.10.22, genes2genes
+0.2.0, anndata 0.10.8, numpy 1.26.4, pandas 2.3.3 and scipy 1.15.3.
 
 ## Layout
 
@@ -256,6 +265,7 @@ src/tclock/    path.py        the reference path and placement
 tests/         40 unit tests
 scripts/       one script per table and figure of the paper
 results/       the tables those scripts wrote
+requirements.txt   the package versions used for the paper
 ```
 
 `figures/` and `tables/` are written when the figure and table scripts are run,
