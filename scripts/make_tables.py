@@ -774,6 +774,33 @@ def ablation():
           "Path not held out & No centring within donor", rows)
 
 
+def replicate_labels():
+    d = read("replicate_labels.csv")
+    kind = {"GSE266618": "Donors named", "GSE165998": "Donors named"}
+    d["named"] = d.series.str.split().str[0].map(kind).fillna("Replicates numbered")
+    rows = []
+    for _, r in d.sort_values("named", kind="stable").iterrows():
+        p = "0.0001" if r.p_value <= 0.0001 else f"{r.p_value:.3f}"
+        rows.append(f"{r.series} & {r.named} & {r.units} & {r.samples} & "
+                    f"${r.agreement:.3f}$ & ${r.null_sd:.3f}$ & {p}")
+    write("s23a_replicate_labels", "@{}llrrrrr@{}",
+          "Series & Sample sheet & Units & Samples & Agreement & "
+          "s.d.\\ of the null & $P$", rows)
+
+    d = read("replicate_relabelled.csv")
+    rows = []
+    for _, r in d.iterrows():
+        unit = "h" if r.time_unit == "hours" else "d"
+        rows.append(f"{NAMES[r.dataset]} ({unit}) & {interval(r)} & "
+                    f"${r.median_shift:+.2f}$ & "
+                    f"${r.low_shift:+.2f}$ to ${r.high_shift:+.2f}$ & "
+                    f"{100 * r.all_units_agree:.0f}\\% & "
+                    f"{100 * r.excludes_zero:.0f}\\%")
+    write("s23b_replicate_matchings", "@{}lllllr@{}",
+          "Comparison & As deposited & Median & Range & "
+          "All units agree & Interval excludes zero", rows)
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     import sys
@@ -782,6 +809,7 @@ if __name__ == "__main__":
                             "read_depth", "departure", "alignment_methods",
                             "screen", "mixed_models", "second_trajectory",
                             "raptor", "known_time", "added_series",
-                            "calibration", "known_shift", "ablation"]
+                            "calibration", "known_shift", "ablation",
+                            "replicate_labels"]
     for name in todo:
         globals()[name]()

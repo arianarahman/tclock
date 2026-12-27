@@ -1,0 +1,8 @@
+dataset,time_unit,shift,ci_low,ci_high,relabellings,median_shift,low_shift,high_shift,smallest,largest,same_sign,all_units_agree,excludes_zero
+GSE272885 NR4A1 knockout,hours,-2.2744,-3.7381,-0.8107,1000,-2.4894,-2.7857,-2.1893,-2.9562,-2.0306,1.0,1.0,0.959
+GSE272885 SOCS3 knockout,hours,-3.7481,-5.0449,-2.4514,1000,-3.5006,-3.8097,-3.086,-3.9431,-2.7925,1.0,1.0,0.979
+GSE272885 NR4A1+SOCS3 knockout,hours,-3.7669,-3.9225,-3.6113,1000,-3.8981,-4.1156,-3.6725,-4.2144,-3.5213,1.0,1.0,1.0
+"GSE305767 motor neurons, GSK-J4",hours,-2.1522,-4.0981,-0.2064,1000,-2.1489,-2.6,-1.4566,-2.9411,-1.0022,1.0,0.732,0.193
+"GSE209876 hepatocytes, Rab35 vs scrambled",days,0.079,-0.0072,0.1652,1000,0.0793,0.0353,0.1153,0.0233,0.136,1.0,0.513,0.129
+"GSE209876 hepatocytes, scrambled vs mock",days,-0.112,-0.2002,-0.0238,1000,-0.1137,-0.1427,-0.0667,-0.1607,-0.047,1.0,0.84,0.271
+"GSE209876 hepatocytes, Rab35 vs mock",days,-0.0237,-0.1951,0.1478,1000,-0.0203,-0.04,0.0017,-0.049,0.0153,0.965,0.08,0.014
