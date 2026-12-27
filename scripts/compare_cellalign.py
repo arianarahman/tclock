@@ -1,18 +1,20 @@
-"""Head-to-head against cellAlign (Alpert et al., Nature Methods 2018).
+"""The same comparisons with cellAlign (Alpert et al., Nature Methods 2018).
 
-cellAlign is the original trajectory-alignment method and the closest prior art
-to tclock: it interpolates each trajectory onto a common grid, scales it, and
-finds a dynamic-time-warping path between the two. The question for the paper
-is whether that path recovers the perturbation effect tclock reports in hours.
+cellAlign interpolates each trajectory onto a common grid, scales it, and finds
+a dynamic-time-warping path between the two. Here the control arm is the
+reference trajectory, the perturbed arm is the query, pseudotime is the known
+timepoint scaled to [0, 1], and the genes are the 500 with the largest variance
+across the samples of both arms. The warp path gives an offset: at each matched
+pair the reference time minus the query time, so a negative mean means that
+query samples were matched to earlier reference states, which is what a delay
+looks like.
 
-The comparison is set up the way a user would: the control arm is the reference
-trajectory, the perturbed arm is the query, pseudotime is the known timepoint
-scaled to [0, 1], and the gene set is the same most-time-varying set tclock
-uses. The warp path gives an offset: at each matched pair we take the reference
-pseudotime minus the query pseudotime, so a negative mean means query samples
-were matched to earlier reference states, which is what a delay looks like.
+With the argument `null`, each control donor is the query and the other control
+donors are the reference, which shows the offsets cellAlign returns when there
+is no perturbation.
 
-Needs R with cellAlign installed (see README).
+Writes results/cellalign_comparison.csv, or results/cellalign_nulls.csv when
+called with `null`. Needs R with cellAlign installed (see README).
 
 Author: Ariana Rahman
 """
@@ -25,9 +27,11 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), "results")
-RAW = os.environ.get("TCLOCK_RAW", "/tmp")
-RSCRIPT = os.environ.get("TCLOCK_RSCRIPT", "/opt/mc3/envs/r/bin/Rscript")
-WORK = os.environ.get("TCLOCK_CA_WORK", "/tmp/ca/work")
+DATA = os.environ.get("TCLOCK_DATA", os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"))
+RSCRIPT = os.environ.get("TCLOCK_RSCRIPT", "Rscript")
+WORK = os.environ.get("TCLOCK_CA_WORK", os.path.join(
+    os.path.dirname(HERE), "work", "cellalign"))
 N_GENES = int(os.environ.get("CA_GENES", 500))
 NUM_PTS = int(os.environ.get("CA_NUMPTS", 200))
 WIN_SZ = float(os.environ.get("CA_WINSZ", 0.1))
@@ -86,7 +90,7 @@ def align(label, L, meta, arm_col, treated, control, time_col, unit):
 
 def gse266618():
     import gzip
-    sm = os.path.join(RAW, "rb/GSE266618_series_matrix.txt.gz")
+    sm = os.path.join(DATA, "GSE266618_series_matrix.txt.gz")
     ex = [l.rstrip("\n").replace('"', "").split("\t")[1:]
           for l in gzip.open(sm, "rt")
           if l.startswith(("!Sample_title", "!Sample_description"))]
@@ -96,7 +100,7 @@ def gse266618():
     d["donor"] = d.donor.str[-2:]
     d["hours"] = d.t.str.replace("h", "").astype(float)
     d["g"] = d.g.map({"SafeHarbor": "Ctrl", "RHOG": "RHOG"})
-    counts = pd.read_csv(os.path.join(RAW, "rb/GSE266618_counts.csv.gz"), index_col=0)
+    counts = pd.read_csv(os.path.join(DATA, "GSE266618_counts.csv.gz"), index_col=0)
     out = []
     for cell in ("CD8", "CD4"):
         meta = d[d.cell == cell]
@@ -107,7 +111,7 @@ def gse266618():
 
 
 def gse272885():
-    f = os.path.join(RAW, "rb/GSE272885_02a_dkotrna_txcounts.txt.gz")
+    f = os.path.join(DATA, "GSE272885_02a_dkotrna_txcounts.txt.gz")
     c = pd.read_csv(f, sep="\t", index_col=0)
     meta = pd.DataFrame([dict(g=s[0], hours=float(s.split("_")[1]),
                               rep=s.split("_")[2]) for s in c.columns],
@@ -122,7 +126,7 @@ def gse272885():
 
 
 def gse165998():
-    f = os.path.join(RAW, "mono/counts.txt.gz")
+    f = os.path.join(DATA, "GSE165998_Raw_counts_matrix.txt.gz")
     raw = pd.read_csv(f, sep="\t", index_col=0)
     meta = raw[["Treatment", "Donor", "Time"]].copy()
     meta.columns = ["arm", "donor", "hours"]
@@ -141,7 +145,7 @@ def nulls():
     import gzip
     out = []
 
-    sm = os.path.join(RAW, "rb/GSE266618_series_matrix.txt.gz")
+    sm = os.path.join(DATA, "GSE266618_series_matrix.txt.gz")
     ex = [l.rstrip("\n").replace('"', "").split("\t")[1:]
           for l in gzip.open(sm, "rt")
           if l.startswith(("!Sample_title", "!Sample_description"))]
@@ -151,7 +155,7 @@ def nulls():
     d["donor"] = d.donor.str[-2:]
     d["hours"] = d.t.str.replace("h", "").astype(float)
     d["g"] = d.g.map({"SafeHarbor": "Ctrl", "RHOG": "RHOG"})
-    counts = pd.read_csv(os.path.join(RAW, "rb/GSE266618_counts.csv.gz"), index_col=0)
+    counts = pd.read_csv(os.path.join(DATA, "GSE266618_counts.csv.gz"), index_col=0)
     meta = d[(d.cell == "CD8") & (d.g == "Ctrl")].copy()
     L = prepare(counts[meta.index], meta.donor, 3)
     for held in sorted(meta.donor.unique()):
@@ -160,7 +164,7 @@ def nulls():
         out.append(align(f"GSE266618 CD8 control donor {held} vs the others (null)",
                          L, m, "arm", "held", "rest", "hours", "hours"))
 
-    f = os.path.join(RAW, "rb/GSE272885_02a_dkotrna_txcounts.txt.gz")
+    f = os.path.join(DATA, "GSE272885_02a_dkotrna_txcounts.txt.gz")
     c = pd.read_csv(f, sep="\t", index_col=0)
     m2 = pd.DataFrame([dict(g=s[0], hours=float(s.split("_")[1]),
                             rep=s.split("_")[2]) for s in c.columns],
@@ -172,22 +176,30 @@ def nulls():
         m["arm"] = np.where(m.rep == held, "held", "rest")
         out.append(align(f"GSE272885 control replicate {held} vs the others (null)",
                          L2, m, "arm", "held", "rest", "hours", "hours"))
+
+    f = os.path.join(DATA, "GSE165998_Raw_counts_matrix.txt.gz")
+    raw = pd.read_csv(f, sep="\t", index_col=0)
+    m3 = raw[["Treatment", "Donor", "Time"]].copy()
+    m3.columns = ["arm", "donor", "hours"]
+    m3["hours"] = m3.hours.astype(float)
+    counts = raw.drop(columns=["Treatment", "Donor", "Time"]).T
+    counts = counts.apply(pd.to_numeric, errors="coerce").dropna()
+    m3 = m3[(m3.arm == "U") & (m3.hours > 0)].copy()
+    L3 = prepare(counts[m3.index], m3.donor, 7)
+    for held in sorted(m3.donor.unique()):
+        m = m3.copy()
+        m["group"] = np.where(m.donor == held, "held", "rest")
+        out.append(align(f"GSE165998 untreated donor {held} vs the others (null)",
+                         L3, m, "group", "held", "rest", "hours", "hours"))
     return out
 
 
 if __name__ == "__main__":
     os.makedirs(WORK, exist_ok=True)
-    rows = []
-    which = sys.argv[1:] or ["266618", "272885", "165998"]
-    if "266618" in which:
-        rows.extend(gse266618())
-    if "272885" in which:
-        rows.extend(gse272885())
-    if "165998" in which:
-        rows.extend(gse165998())
-    if "null" in which:
-        rows.extend(nulls())
     os.makedirs(OUT, exist_ok=True)
-    pd.DataFrame(rows).to_csv(os.path.join(OUT, "cellalign_comparison.csv" if "null" not in which else "cellalign_nulls.csv"),
-                              index=False)
-    print("\ndone")
+    if sys.argv[1:] == ["null"]:
+        rows, name = nulls(), "cellalign_nulls.csv"
+    else:
+        rows, name = gse266618() + gse272885() + gse165998(), "cellalign_comparison.csv"
+    pd.DataFrame(rows).to_csv(os.path.join(OUT, name), index=False)
+    print(f"\nwrote {os.path.join(OUT, name)}")

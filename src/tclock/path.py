@@ -1,5 +1,9 @@
 """The reference trajectory and the placement of samples on it.
 
+A path is the polyline through the mean profiles of the reference samples at
+each timepoint, restricted to the genes that vary most across them. A sample is
+placed at the point of the path it correlates best with.
+
 Author: Ariana Rahman
 """
 from __future__ import annotations
@@ -61,9 +65,10 @@ def make_path(reference, times, n_grid: int = 801, n_genes: int = 2000,
     ----------
     reference : ndarray, shape (n_all_genes, n_timepoints)
         Log-scale expression, one column per reference timepoint, in time order.
-        Build it from samples that are *held out* of every comparison you intend
-        to make, with the perturbation labels pooled, or the path will carry the
-        effect you are trying to measure.
+        For the samples of one donor, build it from the samples of the *other*
+        donors, so that no sample draws the path towards itself, and pool both
+        arms, so that the path does not change when the arms of a donor are
+        exchanged.
     times : sequence of float
         The timepoints, in the units you want positions reported in.
     n_grid : int
@@ -89,8 +94,7 @@ def make_path(reference, times, n_grid: int = 801, n_genes: int = 2000,
         raise ValueError(
             f"reference has {reference.shape[1]} columns but {len(times)} times")
     if len(times) < 3:
-        raise ValueError("a path needs at least 3 timepoints; 4 or more is the "
-                         "tested regime")
+        raise ValueError("a path needs at least 3 timepoints")
     if np.any(np.diff(times) <= 0):
         raise ValueError("times must be strictly increasing")
 

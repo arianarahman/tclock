@@ -2,12 +2,12 @@
 
 In a pooled screen each perturbation's profile is the sum of however many cells
 carried its guide, and that number varies by an order of magnitude between
-perturbations. Position and residual are both biased by it: a profile built from
-few cells is noisier, sits further off the path, and drifts towards whichever end
-of the path the noise favours. Without correcting for it the estimates track cell
-number rather than biology; in the macrophage screen the uncalibrated position
-correlated with cell count at rho = -0.40, and the five most delayed knockouts
-came out as the five most advanced.
+perturbations. Position and residual both depend on it: a profile built from
+few cells is noisier, sits further off the path, and is placed differently along
+it. In the macrophage screen analysed in the paper, control groups of ten cells
+sit at 9.7 h on average and control groups of 250 cells at 15.1 h on the same
+path, so a perturbation with tens of cells cannot be compared with a control
+pool of hundreds.
 
 The correction is to resample the screen's own control cells into groups of the
 same sizes, place each group, and model the mean and spread of both numbers
@@ -55,7 +55,7 @@ class PooledCalibration:
     def from_controls(cls, control_cells, place_fn, sizes=None,
                       n_per_size: int = 40, statistic: str = "position",
                       degree: int = 2, seed: int = DEFAULT_SEED,
-                      groups=None):
+                      groups=None, spread: str = "sd"):
         """Resample control cells into groups and fit the null.
 
         Parameters
@@ -75,6 +75,9 @@ class PooledCalibration:
             Polynomial degree in log10(size) for both the mean and the spread.
         groups : sequence, optional
             A label per cell (lane, batch); groups are drawn within one label.
+        spread : {"sd", "mad"}
+            How the spread of the control groups at one size is measured. See
+            :meth:`from_placements`.
         """
         control_cells = np.asarray(control_cells)
         n_cells = control_cells.shape[1]
@@ -98,10 +101,44 @@ class PooledCalibration:
                 for _ in range(n_per_size):
                     pick = rng.choice(pool, size=int(s), replace=False)
                     profile = np.asarray(control_cells[:, pick]).sum(axis=1)
-                    xs.append(np.log10(s))
+                    xs.append(int(s))
                     ys.append(_scalar(place_fn(profile)))
-        xs = np.asarray(xs)
-        ys = np.asarray(ys)
+        return cls.from_placements(xs, ys, degree=degree, statistic=statistic,
+                                   spread=spread)
+
+    @classmethod
+    def from_placements(cls, n_cells, values, statistic: str = "position",
+                        degree: int = 2, spread: str = "sd"):
+        """Fit the null from control groups that have already been placed.
+
+        Use this when the pooling and placement are done outside the class, for
+        instance because each profile is normalised by a depth computed over
+        all genes while only the path's genes are kept in memory.
+
+        Parameters
+        ----------
+        n_cells : sequence of int
+            The number of cells pooled into each control group.
+        values : sequence of float
+            The statistic each group received.
+        spread : {"sd", "mad"}
+            The spread of the groups at one size: their standard deviation, or
+            1.4826 times their median absolute deviation. The standard deviation
+            is the default because a position is bounded by the ends of the
+            path, so with few cells a good share of groups sit exactly at an
+            end and the distribution within a size has two modes. A median
+            absolute deviation of such a distribution swings between almost
+            nothing and the whole length of the path from one size to the next,
+            and the scores it gives are not on one scale. Check a calibration by
+            scoring the control groups themselves: their Z scores should have a
+            standard deviation close to one.
+        """
+        if spread not in ("sd", "mad"):
+            raise ValueError("spread must be 'sd' or 'mad'")
+        xs = np.log10(np.asarray(n_cells, dtype=float))
+        ys = np.asarray(values, dtype=float)
+        if len(xs) != len(ys):
+            raise ValueError("n_cells and values must have the same length")
         if len(xs) < 20:
             raise ValueError(f"only {len(xs)} control groups; need many more "
                              "to calibrate a spread")
@@ -109,19 +146,18 @@ class PooledCalibration:
         mean_coef = _fit(xs, ys, degree)
         resid = ys - np.polyval(mean_coef, xs)
 
-        # Spread against size, estimated robustly within each sampled size and
-        # then fitted in log space. A polynomial fitted straight to the absolute
-        # residuals goes to zero wherever a size happens to give identical
-        # placements, which would make every Z score at that size infinite, so
-        # the per-size scale is a median absolute deviation and the fit is
-        # floored at a fraction of the overall scale.
+        def scale(r):
+            if spread == "sd":
+                return float(np.std(r, ddof=1)) if len(r) > 1 else 0.0
+            return float(1.4826 * np.median(np.abs(r - np.median(r))))
+
+        # Spread against size, measured within each sampled size and fitted in
+        # log space. It is floored at a fraction of the overall scale, because
+        # a size at which every group happens to be placed identically would
+        # otherwise make every Z score at that size infinite.
         uniq = np.unique(xs)
-        scales = []
-        for u in uniq:
-            r = resid[xs == u]
-            scales.append(1.4826 * np.median(np.abs(r - np.median(r))))
-        scales = np.asarray(scales)
-        overall = 1.4826 * np.median(np.abs(resid - np.median(resid)))
+        scales = np.asarray([scale(resid[xs == u]) for u in uniq])
+        overall = scale(resid)
         if overall <= 0:
             raise ValueError(
                 "the control groups all placed identically, so there is no "

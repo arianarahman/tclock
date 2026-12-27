@@ -1,23 +1,25 @@
 """Testing a departure from the trajectory by direction instead of by distance.
 
 The residual, ``sqrt(1 - r_max**2)``, is how far a sample sits off the path. A
-paired test on it has almost no power at the sample sizes this work deals with,
-for a structural reason: the space orthogonal to the path has thousands of
-dimensions and measurement noise fills all of them, so the distance a real
-departure adds is small beside the distance noise already contributes. Against
-a reference built from controls alone the test has the opposite problem, a bias
-that makes every perturbed sample look further off by construction.
+paired test on the difference in residual between the arms looks like a test
+for a departure, but what it reports depends on how the reference was built.
+Against a reference built from controls alone, perturbed samples sit further
+from the path whenever the arms differ in any way, a delay included, so the
+difference is positive by construction. Against a reference built from both
+arms that asymmetry is gone, but the residual is an angle, and the same noise
+opens a wider angle where expression is closer to its mean over the time
+course. The residual of a sample therefore depends on where along the path it
+lies, and a pure delay changes it.
 
-The fix is to stop asking how far off the path a perturbation sits and ask
-whether it goes off in a consistent direction. Noise is close to isotropic, so
-noise deviations from independent pairs are close to orthogonal to each other.
-A real departure, a change of state the trajectory does not contain, pushes
-every pair the same way, so their deviation vectors align. Alignment is
-therefore the quantity with power, and it has three further advantages:
+The alternative is to ask whether the perturbed arm leaves the path in a
+consistent direction. Noise is close to isotropic, so the deviations of
+independent donors are close to orthogonal to each other. A change of state
+that the trajectory does not contain pushes every donor the same way, so their
+deviation vectors align. Agreement in direction has three further properties:
 
-* it is invariant to the overall size of the residual, so the control-reference
-  bias, which inflates every residual by much the same amount, does not create
-  a false positive;
+* it does not depend on the overall size of the residual, so a reference that
+  inflates every residual by much the same amount does not create a false
+  positive;
 * swapping the two arms of a pair flips the sign of that pair's deviation
   vector, so the exact sign-flip permutation test applies unchanged;
 * the statistic is a mean of pairwise cosines, so its null expectation is zero
@@ -25,14 +27,21 @@ therefore the quantity with power, and it has three further advantages:
 
 The statistic is
 
-    A = mean over pairs i < j of  cos(v_i, v_j)
+    A = mean over units i < j of  cos(v_i, v_j)
 
-where ``v_i`` is the component of (treated minus control) that is orthogonal to
-the path at the pair's own position, normalised to unit length. Under the null
-that the arms differ only in position along the path, or not at all, the
-``v_i`` are random directions and ``A`` has expectation zero. Under a shared
-departure ``A`` is positive, and it approaches 1 as the departure grows
-relative to noise.
+where ``v_i`` is the difference (treated minus control) of unit ``i`` with
+everything the path can express projected out, normalised to unit length.
+Under the null that the arms differ only in position along the path, or not at
+all, the ``v_i`` are unrelated directions and ``A`` has expectation zero. Under
+a shared departure ``A`` is positive, and it is roughly the share of a unit's
+off-path difference that is common to the units.
+
+Two limits. The path must be built from both arms: with samples centred within
+donor, the mean difference between the arms lies inside the span of a path
+built from control samples alone, so projecting out that span removes exactly
+what the donors share. And the test cannot tell a departure from a delay along
+a bend of the trajectory that falls between two sampled timepoints, because
+delayed samples then lie off the polyline in the same direction in every donor.
 
 Author: Ariana Rahman
 """
@@ -89,10 +98,10 @@ def _prepare(path, X):
 def deviation_vectors(path, X_treated, X_control):
     """Off-path deviation of each treated sample relative to its control.
 
-    For each pair the two samples are placed on the path, the treated sample's
-    difference from its control is taken in the normalised gene space, and the
-    component lying along the path at the pair's own position is removed. What
-    is left is the part of the difference the trajectory cannot express.
+    For each pair the treated sample's difference from its control is taken in
+    the normalised gene space, and everything in the span of the path is
+    removed (see :func:`path_basis`). What is left is the part of the
+    difference the trajectory cannot express.
 
     Returns
     -------
@@ -109,30 +118,35 @@ def deviation_vectors(path, X_treated, X_control):
     return _unit(d - B @ (B.T @ d), axis=0)
 
 
-def path_basis(path, tol: float = 1e-10):
+def path_basis(path, tol: float = 1e-8):
     """An orthonormal basis for everything the trajectory itself can express.
 
     Removing only the tangent at a pair's own position is not enough. The path
     is curved, so a large shift along it leaves a component perpendicular to the
     local tangent, and that component is the same for every pair, which the
     alignment statistic would read as a shared departure. Projecting out the
-    whole span of the curve removes any movement along the trajectory, however
-    curved, so what is left is only what the trajectory cannot reach. The span
-    has at most as many dimensions as the path has reference timepoints, so this
-    costs a handful of dimensions out of thousands.
+    whole linear span of the curve removes any movement along the trajectory,
+    however curved, and any change of scale, so what is left is only what the
+    trajectory cannot reach.
+
+    The span has at most as many dimensions as the path has reference
+    timepoints, and one fewer when the reference profiles sum to zero, as they
+    do when every sample was centred within its donor and the reference pools
+    complete donors. The dimension is therefore taken from the singular values
+    of the curve and not assumed.
     """
     key = getattr(path, "_basis_cache", None)
     if key is not None:
         return key
     C = np.asarray(path.curve, dtype=float)
-    C = C - C.mean(axis=0, keepdims=True)
-    U, S, Vt = np.linalg.svd(C, full_matrices=False)
+    # Every point of a segment is a combination of the segment's two ends, so
+    # a few points per segment span what the whole curve spans.
+    n = len(C)
+    C = C[np.unique(np.round(np.linspace(0, n - 1, 8 * len(path.times)))
+                    .astype(int))]
+    _, S, Vt = np.linalg.svd(C, full_matrices=False)
     k = max(int((S > tol * S[0]).sum()), 1)
-    k = min(k, len(path.times))
-    B = np.concatenate([Vt[:k].T,
-                        _unit(np.asarray(path.curve, dtype=float).mean(axis=0))[:, None]],
-                       axis=1)
-    B, _ = np.linalg.qr(B)
+    B = Vt[:k].T
     try:
         object.__setattr__(path, "_basis_cache", B)
     except Exception:
@@ -188,9 +202,10 @@ def test_departure(path, X_treated, X_control, cluster=None,
     Parameters
     ----------
     path : ReferencePath
-        Built from held-out samples with **both arms pooled**. A control-only
-        path biases the residual, and although alignment is far less sensitive
-        to that than the distance is, a fair path costs nothing.
+        Built from held-out samples with **both arms pooled**. With samples
+        centred within donor, a path built from control samples alone has the
+        mean difference between the arms inside its span, and projecting that
+        span out removes what the donors share.
     X_treated, X_control : ndarray
         Matched columns: column i of one is the partner of column i of the
         other.
@@ -229,24 +244,20 @@ def decompose(path, X_treated, X_control, cluster=None):
 
     The raw split is not interpretable on its own. The path spans ``k`` of the
     ``d`` dimensions the samples live in, with ``k`` at most the number of
-    reference timepoints and ``d`` the number of genes, so a direction with no
-    relation to the trajectory still falls mostly outside it: for an isotropic
-    random direction the expected share of squared length inside a ``k``
-    dimensional subspace is exactly ``k / d``, which is about 0.003 here. That
-    is why the raw off-path fraction reads 0.88 to 0.99 for everything,
-    perturbations that are pure delays included, and it is arithmetic rather
-    than biology.
+    reference timepoints and ``d`` one fewer than the number of genes, so a
+    direction with no relation to the trajectory still falls mostly outside it:
+    for an isotropic random direction the expected share of squared length
+    inside a ``k`` dimensional subspace is exactly ``k / d``, about 0.002 with
+    2000 genes. That is why the raw off-path fraction is above 0.88 for every
+    comparison, and it is arithmetic rather than biology.
 
     Measured against that null the same number becomes useful. The share of
     squared length inside a ``k`` dimensional subspace, for an isotropic
     direction, is Beta(k/2, (d-k)/2) distributed, so the along-path share has an
-    exact null distribution with no simulation. A perturbation that moves cells
-    along the trajectory puts far more than ``k / d`` of its consistent
-    difference in the path's span; one that moves them off the trajectory puts
-    about ``k / d`` there, whatever its size. The enrichment over ``k / d`` is
-    therefore a second, independent read on whether a timing shift is present,
-    computed from the same vectors as the shift itself and with no reference to
-    the position estimate.
+    exact null distribution with no simulation. In the comparisons of the
+    paper the along-path share was 3 to 56 times ``k / d`` and did not follow
+    the size of the shift, so the ratio is reported as a description and not
+    interpreted further.
 
     Pairs are averaged within a unit and then across units, so only what is
     consistent between donors is split; noise that differs between them cancels

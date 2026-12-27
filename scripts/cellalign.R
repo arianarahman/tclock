@@ -1,7 +1,11 @@
-# cellAlign interpolation and global alignment, called by compare_cellalign.py.
-#
+# Global alignment of two arms with cellAlign (Alpert et al., Nature Methods 2018).
 # Author: Ariana Rahman
-
+#
+# Reads one directory per comparison, written by compare_cellalign.py:
+#   ref.csv  genes x reference samples, log2 CPM, donor-centred
+#   qry.csv  genes x query samples, the same genes in the same order
+#   pt.csv   sample, arm, pt   (pseudotime already scaled to [0, 1])
+# Writes align.csv: the warp path, and the mean offset it implies.
 args <- commandArgs(trailingOnly = TRUE)
 dir <- args[1]; numPts <- as.integer(args[2]); winSz <- as.numeric(args[3])
 suppressMessages(library(cellAlign))

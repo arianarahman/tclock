@@ -1,0 +1,4 @@
+comparison,mean_difference_h,smallest,largest,mean_absolute_difference_h,n
+knockout clones minus wild-type clones,-18.13,-37.7,6.66,20.35,6
+wild-type clone WT2 minus wild-type clone WT27,-11.23,-60.04,14.58,18.02,6
+knockout clone KO1 minus knockout clone KO65,5.42,-5.4,38.64,7.89,6

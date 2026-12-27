@@ -1,4 +1,4 @@
-"""Tests of the reference path and of sample placement on it.
+"""Tests of the reference path and of placement on it.
 
 Author: Ariana Rahman
 """

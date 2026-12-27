@@ -1,0 +1,11 @@
+score,comparison,n_in,n_out,median_in,median_out,statistic,value,p_value
+position,"recognised at 6 h, against the rest",25,109,1.274,0.751,"Mann-Whitney U, one-sided",1743.0,0.014991247715910398
+position,"recognised at 24 h, against the rest",12,122,2.113,0.757,"Mann-Whitney U, one-sided",1101.0,0.002043418658025726
+position,"differential expression reported, against the rest",28,106,1.274,0.757,"Mann-Whitney U, one-sided",1881.0,0.015008108001454912
+position,"genes differentially expressed, within the knockouts that have any reported",28,0,,,Spearman rho,0.292,0.13149492124068357
+position,"genes differentially expressed, all knockouts, none reported counted as zero",134,0,,,Spearman rho,0.202,0.019543550938572962
+residual,"recognised at 6 h, against the rest",25,109,2.892,0.807,"Mann-Whitney U, one-sided",1949.0,0.0004086560748679894
+residual,"recognised at 24 h, against the rest",12,122,8.025,0.816,"Mann-Whitney U, one-sided",1216.0,8.245553037851218e-05
+residual,"differential expression reported, against the rest",28,106,2.366,0.772,"Mann-Whitney U, one-sided",2102.0,0.00036333269296009307
+residual,"genes differentially expressed, within the knockouts that have any reported",28,0,,,Spearman rho,0.523,0.0042602499763904145
+residual,"genes differentially expressed, all knockouts, none reported counted as zero",134,0,,,Spearman rho,0.318,0.00018309524876831403

@@ -1,0 +1,431 @@
+dataset,sample,donor,arm,time,time_unit,position,residual
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_007,D1,control,0.0,hours,1.2,0.21735
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_008,D1,perturbed,0.0,hours,1.08,0.2029
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_009,D2,control,0.0,hours,0.12,0.22097
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_010,D2,perturbed,0.0,hours,0.0,0.19723
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_011,D3,control,0.0,hours,0.0,0.231
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_012,D3,perturbed,0.0,hours,0.0,0.22764
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_019,D1,control,24.0,hours,24.48,0.14385
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_020,D1,perturbed,24.0,hours,24.0,0.1416
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_021,D2,control,24.0,hours,25.44,0.13406
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_022,D2,perturbed,24.0,hours,23.88,0.12684
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_023,D3,control,24.0,hours,24.0,0.12815
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_024,D3,perturbed,24.0,hours,24.0,0.13559
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_031,D1,control,72.0,hours,99.84,0.65523
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_032,D1,perturbed,72.0,hours,76.32,0.24232
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_033,D2,control,72.0,hours,80.16,0.33138
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_034,D2,perturbed,72.0,hours,64.8,0.266
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_035,D3,control,72.0,hours,66.0,0.26994
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_036,D3,perturbed,72.0,hours,63.6,0.34684
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_043,D1,control,168.0,hours,162.24,0.24774
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_044,D1,perturbed,168.0,hours,157.92,0.28145
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_045,D2,control,168.0,hours,178.08,0.21619
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_046,D2,perturbed,168.0,hours,163.68,0.24006
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_047,D3,control,168.0,hours,177.0,0.23598
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_048,D3,perturbed,168.0,hours,163.2,0.33461
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_055,D1,control,240.0,hours,240.0,0.2435
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_056,D1,perturbed,240.0,hours,240.0,0.31192
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_057,D2,control,240.0,hours,236.76,0.18459
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_058,D2,perturbed,240.0,hours,233.52,0.28941
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_059,D3,control,240.0,hours,237.84,0.18662
+GSE266618 CD8 RHOG knockout,CART0077_RNAseq_NgsRun1_060,D3,perturbed,240.0,hours,237.48,0.21866
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_001,D1,control,0.0,hours,1.56,0.21025
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_002,D1,perturbed,0.0,hours,1.2,0.20549
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_003,D2,control,0.0,hours,0.36,0.2854
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_004,D2,perturbed,0.0,hours,0.0,0.16871
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_005,D3,control,0.0,hours,0.0,0.2186
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_006,D3,perturbed,0.0,hours,0.0,0.2327
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_013,D1,control,24.0,hours,28.32,0.15738
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_014,D1,perturbed,24.0,hours,25.68,0.12106
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_015,D2,control,24.0,hours,23.04,0.15743
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_016,D2,perturbed,24.0,hours,23.52,0.13883
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_017,D3,control,24.0,hours,24.0,0.11333
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_018,D3,perturbed,24.0,hours,24.0,0.14322
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_025,D1,control,72.0,hours,96.96,0.53766
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_026,D1,perturbed,72.0,hours,88.32,0.49546
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_027,D2,control,72.0,hours,75.84,0.2946
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_028,D2,perturbed,72.0,hours,65.76,0.28366
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_029,D3,control,72.0,hours,66.48,0.24916
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_030,D3,perturbed,72.0,hours,59.76,0.40313
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_037,D1,control,168.0,hours,167.04,0.29432
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_038,D1,perturbed,168.0,hours,162.72,0.30175
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_039,D2,control,168.0,hours,177.36,0.25863
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_040,D2,perturbed,168.0,hours,165.6,0.27231
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_041,D3,control,168.0,hours,174.12,0.25194
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_042,D3,perturbed,168.0,hours,150.72,0.35744
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_049,D1,control,240.0,hours,240.0,0.27781
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_050,D1,perturbed,240.0,hours,240.0,0.30992
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_051,D2,control,240.0,hours,234.96,0.21314
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_052,D2,perturbed,240.0,hours,231.72,0.29082
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_053,D3,control,240.0,hours,238.56,0.21689
+GSE266618 CD4 RHOG knockout,CART0077_RNAseq_NgsRun1_054,D3,perturbed,240.0,hours,238.56,0.25532
+GSE272885 NR4A1 knockout,G_0_1,1,control,0.0,hours,0.0,0.67188
+GSE272885 NR4A1 knockout,G_0_2,2,control,0.0,hours,0.0,0.65008
+GSE272885 NR4A1 knockout,G_0_3,3,control,0.0,hours,0.0,0.64309
+GSE272885 NR4A1 knockout,N_0_1,1,perturbed,0.0,hours,0.0,0.68508
+GSE272885 NR4A1 knockout,N_0_2,2,perturbed,0.0,hours,0.3375,0.71637
+GSE272885 NR4A1 knockout,N_0_3,3,perturbed,0.0,hours,0.4725,0.74342
+GSE272885 NR4A1 knockout,G_6_1,1,control,6.0,hours,5.7825,0.51526
+GSE272885 NR4A1 knockout,G_6_2,2,control,6.0,hours,5.5575,0.51568
+GSE272885 NR4A1 knockout,G_6_3,3,control,6.0,hours,5.6025,0.5809
+GSE272885 NR4A1 knockout,N_6_1,1,perturbed,6.0,hours,7.44,0.50137
+GSE272885 NR4A1 knockout,N_6_2,2,perturbed,6.0,hours,7.44,0.49164
+GSE272885 NR4A1 knockout,N_6_3,3,perturbed,6.0,hours,6.9675,0.48347
+GSE272885 NR4A1 knockout,G_24_1,1,control,24.0,hours,28.26,0.76003
+GSE272885 NR4A1 knockout,G_24_2,2,control,24.0,hours,26.28,0.74151
+GSE272885 NR4A1 knockout,G_24_3,3,control,24.0,hours,26.46,0.82719
+GSE272885 NR4A1 knockout,N_24_1,1,perturbed,24.0,hours,23.9775,0.73461
+GSE272885 NR4A1 knockout,N_24_2,2,perturbed,24.0,hours,23.7075,0.73278
+GSE272885 NR4A1 knockout,N_24_3,3,perturbed,24.0,hours,23.7075,0.69292
+GSE272885 NR4A1 knockout,G_72_1,1,control,72.0,hours,72.0,0.6561
+GSE272885 NR4A1 knockout,G_72_2,2,control,72.0,hours,72.0,0.61834
+GSE272885 NR4A1 knockout,G_72_3,3,control,72.0,hours,72.0,0.60555
+GSE272885 NR4A1 knockout,N_72_1,1,perturbed,72.0,hours,65.34,0.61869
+GSE272885 NR4A1 knockout,N_72_2,2,perturbed,72.0,hours,65.7,0.64285
+GSE272885 NR4A1 knockout,N_72_3,3,perturbed,72.0,hours,61.56,0.60165
+GSE272885 SOCS3 knockout,G_0_1,1,control,0.0,hours,0.0,0.57557
+GSE272885 SOCS3 knockout,G_0_2,2,control,0.0,hours,0.0,0.5522
+GSE272885 SOCS3 knockout,G_0_3,3,control,0.0,hours,0.0,0.55814
+GSE272885 SOCS3 knockout,S_0_1,1,perturbed,0.0,hours,0.0,0.59679
+GSE272885 SOCS3 knockout,S_0_2,2,perturbed,0.0,hours,0.0,0.56805
+GSE272885 SOCS3 knockout,S_0_3,3,perturbed,0.0,hours,0.0,0.61008
+GSE272885 SOCS3 knockout,G_6_1,1,control,6.0,hours,5.85,0.50384
+GSE272885 SOCS3 knockout,G_6_2,2,control,6.0,hours,5.9175,0.49949
+GSE272885 SOCS3 knockout,G_6_3,3,control,6.0,hours,5.985,0.57456
+GSE272885 SOCS3 knockout,S_6_1,1,perturbed,6.0,hours,8.385,0.46936
+GSE272885 SOCS3 knockout,S_6_2,2,perturbed,6.0,hours,7.2375,0.45116
+GSE272885 SOCS3 knockout,S_6_3,3,perturbed,6.0,hours,7.305,0.43268
+GSE272885 SOCS3 knockout,G_24_1,1,control,24.0,hours,30.96,0.77396
+GSE272885 SOCS3 knockout,G_24_2,2,control,24.0,hours,29.16,0.73146
+GSE272885 SOCS3 knockout,G_24_3,3,control,24.0,hours,30.6,0.82808
+GSE272885 SOCS3 knockout,S_24_1,1,perturbed,24.0,hours,23.91,0.6894
+GSE272885 SOCS3 knockout,S_24_2,2,perturbed,24.0,hours,23.3025,0.71645
+GSE272885 SOCS3 knockout,S_24_3,3,perturbed,24.0,hours,22.695,0.77459
+GSE272885 SOCS3 knockout,G_72_1,1,control,72.0,hours,72.0,0.64337
+GSE272885 SOCS3 knockout,G_72_2,2,control,72.0,hours,72.0,0.5967
+GSE272885 SOCS3 knockout,G_72_3,3,control,72.0,hours,72.0,0.61212
+GSE272885 SOCS3 knockout,S_72_1,1,perturbed,72.0,hours,62.46,0.62716
+GSE272885 SOCS3 knockout,S_72_2,2,perturbed,72.0,hours,63.0,0.58201
+GSE272885 SOCS3 knockout,S_72_3,3,perturbed,72.0,hours,61.2,0.65104
+GSE272885 NR4A1+SOCS3 knockout,G_0_1,1,control,0.0,hours,0.0,0.64346
+GSE272885 NR4A1+SOCS3 knockout,G_0_2,2,control,0.0,hours,0.0,0.60878
+GSE272885 NR4A1+SOCS3 knockout,G_0_3,3,control,0.0,hours,0.0,0.60994
+GSE272885 NR4A1+SOCS3 knockout,D_0_1,1,perturbed,0.0,hours,0.0,0.6562
+GSE272885 NR4A1+SOCS3 knockout,D_0_2,2,perturbed,0.0,hours,0.0,0.66442
+GSE272885 NR4A1+SOCS3 knockout,D_0_3,3,perturbed,0.0,hours,0.0,0.6706
+GSE272885 NR4A1+SOCS3 knockout,G_6_1,1,control,6.0,hours,5.9175,0.4842
+GSE272885 NR4A1+SOCS3 knockout,G_6_2,2,control,6.0,hours,5.5575,0.50735
+GSE272885 NR4A1+SOCS3 knockout,G_6_3,3,control,6.0,hours,5.895,0.57911
+GSE272885 NR4A1+SOCS3 knockout,D_6_1,1,perturbed,6.0,hours,7.71,0.41279
+GSE272885 NR4A1+SOCS3 knockout,D_6_2,2,perturbed,6.0,hours,7.9125,0.4322
+GSE272885 NR4A1+SOCS3 knockout,D_6_3,3,perturbed,6.0,hours,7.1025,0.43013
+GSE272885 NR4A1+SOCS3 knockout,G_24_1,1,control,24.0,hours,29.52,0.79224
+GSE272885 NR4A1+SOCS3 knockout,G_24_2,2,control,24.0,hours,29.16,0.75967
+GSE272885 NR4A1+SOCS3 knockout,G_24_3,3,control,24.0,hours,29.88,0.79695
+GSE272885 NR4A1+SOCS3 knockout,D_24_1,1,perturbed,24.0,hours,23.505,0.66399
+GSE272885 NR4A1+SOCS3 knockout,D_24_2,2,perturbed,24.0,hours,23.3025,0.71483
+GSE272885 NR4A1+SOCS3 knockout,D_24_3,3,perturbed,24.0,hours,23.235,0.68164
+GSE272885 NR4A1+SOCS3 knockout,G_72_1,1,control,72.0,hours,72.0,0.64483
+GSE272885 NR4A1+SOCS3 knockout,G_72_2,2,control,72.0,hours,72.0,0.6356
+GSE272885 NR4A1+SOCS3 knockout,G_72_3,3,control,72.0,hours,72.0,0.63686
+GSE272885 NR4A1+SOCS3 knockout,D_72_1,1,perturbed,72.0,hours,61.38,0.64063
+GSE272885 NR4A1+SOCS3 knockout,D_72_2,2,perturbed,72.0,hours,60.48,0.64379
+GSE272885 NR4A1+SOCS3 knockout,D_72_3,3,perturbed,72.0,hours,62.1,0.66028
+"GSE305767 motor neurons, GSK-J4",D4_biol_rep_1,rep1,control,96.0,hours,97.44,0.24082
+"GSE305767 motor neurons, GSK-J4",D4_biol_rep_2,rep2,control,96.0,hours,98.13,0.21556
+"GSE305767 motor neurons, GSK-J4",D4_biol_rep_3,rep3,control,96.0,hours,96.66,0.24171
+"GSE305767 motor neurons, GSK-J4",D4H8_biol_rep_1,rep1,control,104.0,hours,108.58,0.4305
+"GSE305767 motor neurons, GSK-J4",D4H8_biol_rep_2,rep2,control,104.0,hours,107.02,0.36443
+"GSE305767 motor neurons, GSK-J4",D4H8_biol_rep_3,rep3,control,104.0,hours,101.85,0.37854
+"GSE305767 motor neurons, GSK-J4",D4H8_GSKJ4_biol_rep_1,rep1,perturbed,104.0,hours,105.7,0.40934
+"GSE305767 motor neurons, GSK-J4",D4H8_GSKJ4_biol_rep_2,rep2,perturbed,104.0,hours,101.94,0.55079
+"GSE305767 motor neurons, GSK-J4",D4H8_GSKJ4_biol_rep_3,rep3,perturbed,104.0,hours,101.07,0.39411
+"GSE305767 motor neurons, GSK-J4",D5_biol_rep_1,rep1,control,120.0,hours,121.23,0.56981
+"GSE305767 motor neurons, GSK-J4",D5_biol_rep_2,rep2,control,120.0,hours,120.87,0.45929
+"GSE305767 motor neurons, GSK-J4",D5_biol_rep_3,rep3,control,120.0,hours,121.95,0.42762
+"GSE305767 motor neurons, GSK-J4",D5_GSKJ4_biol_rep_1,rep1,perturbed,120.0,hours,120.24,0.48995
+"GSE305767 motor neurons, GSK-J4",D5_GSKJ4_biol_rep_2,rep2,perturbed,120.0,hours,117.76,0.74834
+"GSE305767 motor neurons, GSK-J4",D5_GSKJ4_biol_rep_3,rep3,perturbed,120.0,hours,118.66,0.48482
+"GSE305767 motor neurons, GSK-J4",D6_biol_rep_1,rep1,control,144.0,hours,144.0,0.19332
+"GSE305767 motor neurons, GSK-J4",D6_biol_rep_2,rep2,control,144.0,hours,144.0,0.17896
+"GSE305767 motor neurons, GSK-J4",D6_biol_rep_3,rep3,control,144.0,hours,142.29,0.176
+"GSE305767 motor neurons, GSK-J4",D6_GSKJ4_biol_rep_1,rep1,perturbed,144.0,hours,144.0,0.19071
+"GSE305767 motor neurons, GSK-J4",D6_GSKJ4_biol_rep_2,rep2,perturbed,144.0,hours,143.73,0.18672
+"GSE305767 motor neurons, GSK-J4",D6_GSKJ4_biol_rep_3,rep3,perturbed,144.0,hours,139.32,0.2248
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D1_TC1,TC1,perturbed,1.0,days,1.04,0.10589
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D1_TC3,TC3,perturbed,1.0,days,1.05,0.10641
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D1_TC5,TC5,perturbed,1.0,days,1.0,0.11512
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D2_TC1,TC1,perturbed,2.0,days,1.925,0.21198
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D2_TC3,TC3,perturbed,2.0,days,2.19,0.24968
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D2_TC5,TC5,perturbed,2.0,days,2.0,0.25625
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D3_TC1,TC1,perturbed,3.0,days,3.12,0.23837
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D3_TC3,TC3,perturbed,3.0,days,3.08,0.24851
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D3_TC5,TC5,perturbed,3.0,days,3.2,0.27534
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D4_TC1,TC1,perturbed,4.0,days,4.135,0.30429
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D4_TC3,TC3,perturbed,4.0,days,4.115,0.29004
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D4_TC5,TC5,perturbed,4.0,days,3.91,0.22149
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D5_TC1,TC1,perturbed,5.0,days,4.755,0.31006
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D5_TC3,TC3,perturbed,5.0,days,5.0,0.27708
+"GSE209876 hepatocytes, Rab35 vs scrambled",Rab35_D5_TC5,TC5,perturbed,5.0,days,4.875,0.31856
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D1_TC1,TC1,control,1.0,days,1.005,0.11465
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D1_TC3,TC3,control,1.0,days,1.07,0.11753
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D1_TC5,TC5,control,1.0,days,1.0,0.11237
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D2_TC1,TC1,control,2.0,days,1.965,0.26204
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D2_TC3,TC3,control,2.0,days,2.285,0.26657
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D2_TC5,TC5,control,2.0,days,1.885,0.32393
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D3_TC1,TC1,control,3.0,days,2.93,0.33805
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D3_TC3,TC3,control,3.0,days,2.845,0.44144
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D3_TC5,TC5,control,3.0,days,2.89,0.45682
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D4_TC1,TC1,control,4.0,days,4.075,0.20355
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D4_TC3,TC3,control,4.0,days,3.88,0.40386
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D4_TC5,TC5,control,4.0,days,3.635,0.43813
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D5_TC1,TC1,control,5.0,days,4.755,0.26495
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D5_TC3,TC3,control,5.0,days,5.0,0.32607
+"GSE209876 hepatocytes, Rab35 vs scrambled",Scr_D5_TC5,TC5,control,5.0,days,4.99,0.39678
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D1_TC1,TC1,control,1.0,days,1.03,0.08352
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D1_TC3,TC3,control,1.0,days,1.055,0.08986
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D1_TC5,TC5,control,1.0,days,1.0,0.09671
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D2_TC1,TC1,control,2.0,days,2.005,0.23296
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D2_TC3,TC3,control,2.0,days,2.36,0.3508
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D2_TC5,TC5,control,2.0,days,1.985,0.29958
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D3_TC1,TC1,control,3.0,days,3.19,0.28459
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D3_TC3,TC3,control,3.0,days,3.185,0.28025
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D3_TC5,TC5,control,3.0,days,3.185,0.29263
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D4_TC1,TC1,control,4.0,days,4.145,0.24483
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D4_TC3,TC3,control,4.0,days,4.12,0.25536
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D4_TC5,TC5,control,4.0,days,3.87,0.21779
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D5_TC1,TC1,control,5.0,days,4.925,0.23042
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D5_TC3,TC3,control,5.0,days,5.0,0.26841
+"GSE209876 hepatocytes, scrambled vs mock",Mock_D5_TC5,TC5,control,5.0,days,4.66,0.22153
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D1_TC1,TC1,perturbed,1.0,days,1.0,0.08541
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D1_TC3,TC3,perturbed,1.0,days,1.08,0.09225
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D1_TC5,TC5,perturbed,1.0,days,1.0,0.09231
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D2_TC1,TC1,perturbed,2.0,days,1.925,0.30432
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D2_TC3,TC3,perturbed,2.0,days,2.215,0.24495
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D2_TC5,TC5,perturbed,2.0,days,1.83,0.36876
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D3_TC1,TC1,perturbed,3.0,days,2.9,0.35222
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D3_TC3,TC3,perturbed,3.0,days,2.795,0.5353
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D3_TC5,TC5,perturbed,3.0,days,2.86,0.57209
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D4_TC1,TC1,perturbed,4.0,days,4.065,0.24719
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D4_TC3,TC3,perturbed,4.0,days,3.89,0.40317
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D4_TC5,TC5,perturbed,4.0,days,3.665,0.46297
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D5_TC1,TC1,perturbed,5.0,days,4.85,0.2624
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D5_TC3,TC3,perturbed,5.0,days,5.0,0.29637
+"GSE209876 hepatocytes, scrambled vs mock",Scr_D5_TC5,TC5,perturbed,5.0,days,4.96,0.38293
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D1_TC1,TC1,control,1.0,days,1.005,0.09752
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D1_TC3,TC3,control,1.0,days,1.04,0.10617
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D1_TC5,TC5,control,1.0,days,1.0,0.09845
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D2_TC1,TC1,control,2.0,days,2.035,0.23178
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D2_TC3,TC3,control,2.0,days,2.32,0.30392
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D2_TC5,TC5,control,2.0,days,1.965,0.26372
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D3_TC1,TC1,control,3.0,days,3.05,0.27914
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D3_TC3,TC3,control,3.0,days,3.015,0.24167
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D3_TC5,TC5,control,3.0,days,3.04,0.24832
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D4_TC1,TC1,control,4.0,days,4.1,0.2202
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D4_TC3,TC3,control,4.0,days,4.095,0.27907
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D4_TC5,TC5,control,4.0,days,3.775,0.23242
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D5_TC1,TC1,control,5.0,days,4.82,0.27371
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D5_TC3,TC3,control,5.0,days,5.0,0.25873
+"GSE209876 hepatocytes, Rab35 vs mock",Mock_D5_TC5,TC5,control,5.0,days,4.845,0.24919
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D1_TC1,TC1,perturbed,1.0,days,1.015,0.1055
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D1_TC3,TC3,perturbed,1.0,days,1.05,0.10024
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D1_TC5,TC5,perturbed,1.0,days,1.0,0.08698
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D2_TC1,TC1,perturbed,2.0,days,1.9,0.26634
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D2_TC3,TC3,perturbed,2.0,days,2.085,0.22163
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D2_TC5,TC5,perturbed,2.0,days,1.935,0.23068
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D3_TC1,TC1,perturbed,3.0,days,3.025,0.26252
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D3_TC3,TC3,perturbed,3.0,days,2.94,0.24832
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D3_TC5,TC5,perturbed,3.0,days,3.06,0.26669
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D4_TC1,TC1,perturbed,4.0,days,4.05,0.27678
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D4_TC3,TC3,perturbed,4.0,days,4.085,0.31225
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D4_TC5,TC5,perturbed,4.0,days,3.91,0.27606
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D5_TC1,TC1,perturbed,5.0,days,4.695,0.30949
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D5_TC3,TC3,perturbed,5.0,days,5.0,0.28567
+"GSE209876 hepatocytes, Rab35 vs mock",Rab35_D5_TC5,TC5,perturbed,5.0,days,5.0,0.34863
+"GSE165998 monocytes, DMOG",B0RNAU,B,control,0.0,hours,0.0,0.33138
+"GSE165998 monocytes, DMOG",B2RNAU,B,control,2.0,hours,2.7,0.34412
+"GSE165998 monocytes, DMOG",B2RNAT,B,perturbed,2.0,hours,1.95,0.34946
+"GSE165998 monocytes, DMOG",B10RNAU,B,control,10.0,hours,13.29,0.60452
+"GSE165998 monocytes, DMOG",B10RNAT,B,perturbed,10.0,hours,8.7,0.48443
+"GSE165998 monocytes, DMOG",B24RNAU,B,control,24.0,hours,24.0,0.50092
+"GSE165998 monocytes, DMOG",B24RNAT,B,perturbed,24.0,hours,22.005,0.52646
+"GSE165998 monocytes, DMOG",C0RNAU,C,control,0.0,hours,0.0,0.37363
+"GSE165998 monocytes, DMOG",C2RNAU,C,control,2.0,hours,2.16,0.32862
+"GSE165998 monocytes, DMOG",C2RNAT,C,perturbed,2.0,hours,1.815,0.35107
+"GSE165998 monocytes, DMOG",C10RNAU,C,control,10.0,hours,12.2925,0.58217
+"GSE165998 monocytes, DMOG",C10RNAT,C,perturbed,10.0,hours,8.43,0.46968
+"GSE165998 monocytes, DMOG",C24RNAU,C,control,24.0,hours,24.0,0.5117
+"GSE165998 monocytes, DMOG",C24RNAT,C,perturbed,24.0,hours,22.8975,0.60729
+"GSE165998 monocytes, DMOG",D0RNAU,D,control,0.0,hours,0.135,0.3803
+"GSE165998 monocytes, DMOG",D2RNAU,D,control,2.0,hours,2.55,0.42464
+"GSE165998 monocytes, DMOG",D2RNAT,D,perturbed,2.0,hours,2.01,0.40866
+"GSE165998 monocytes, DMOG",D10RNAU,D,control,10.0,hours,13.3425,0.71011
+"GSE165998 monocytes, DMOG",D10RNAT,D,perturbed,10.0,hours,8.64,0.56349
+"GSE165998 monocytes, DMOG",D24RNAU,D,control,24.0,hours,24.0,0.54655
+"GSE165998 monocytes, DMOG",D24RNAT,D,perturbed,24.0,hours,19.8,0.49926
+"GSE165998 monocytes, DMOG",E0RNAU,E,control,0.0,hours,0.2025,0.28659
+"GSE165998 monocytes, DMOG",E2RNAU,E,control,2.0,hours,3.33,0.38512
+"GSE165998 monocytes, DMOG",E2RNAT,E,perturbed,2.0,hours,3.21,0.35019
+"GSE165998 monocytes, DMOG",E10RNAU,E,control,10.0,hours,13.3425,0.65404
+"GSE165998 monocytes, DMOG",E10RNAT,E,perturbed,10.0,hours,9.54,0.47542
+"GSE165998 monocytes, DMOG",E24RNAU,E,control,24.0,hours,24.0,0.51838
+"GSE165998 monocytes, DMOG",E24RNAT,E,perturbed,24.0,hours,21.6375,0.51638
+"GSE165998 monocytes, DMOG",F0RNAU,F,control,0.0,hours,0.075,0.31737
+"GSE165998 monocytes, DMOG",F2RNAU,F,control,2.0,hours,3.69,0.43736
+"GSE165998 monocytes, DMOG",F2RNAT,F,perturbed,2.0,hours,2.64,0.41709
+"GSE165998 monocytes, DMOG",F10RNAU,F,control,10.0,hours,14.025,0.61028
+"GSE165998 monocytes, DMOG",F10RNAT,F,perturbed,10.0,hours,9.27,0.7132
+"GSE165998 monocytes, DMOG",F24RNAU,F,control,24.0,hours,24.0,0.53924
+"GSE165998 monocytes, DMOG",F24RNAT,F,perturbed,24.0,hours,18.96,0.54557
+"GSE165998 monocytes, DMOG",G0RNAU,G,control,0.0,hours,0.0375,0.26209
+"GSE165998 monocytes, DMOG",G2RNAU,G,control,2.0,hours,1.815,0.27403
+"GSE165998 monocytes, DMOG",G2RNAT,G,perturbed,2.0,hours,1.7625,0.29295
+"GSE165998 monocytes, DMOG",G10RNAU,G,control,10.0,hours,13.5525,0.61003
+"GSE165998 monocytes, DMOG",G10RNAT,G,perturbed,10.0,hours,8.88,0.47387
+"GSE165998 monocytes, DMOG",G24RNAU,G,control,24.0,hours,24.0,0.44417
+"GSE165998 monocytes, DMOG",G24RNAT,G,perturbed,24.0,hours,20.64,0.5389
+"GSE165998 monocytes, DMOG",H0RNAU,H,control,0.0,hours,0.0,0.31997
+"GSE165998 monocytes, DMOG",H2RNAU,H,control,2.0,hours,1.83,0.34368
+"GSE165998 monocytes, DMOG",H2RNAT,H,perturbed,2.0,hours,1.6875,0.34533
+"GSE165998 monocytes, DMOG",H10RNAU,H,control,10.0,hours,13.92,0.6713
+"GSE165998 monocytes, DMOG",H10RNAT,H,perturbed,10.0,hours,8.55,0.6405
+"GSE165998 monocytes, DMOG",H24RNAU,H,control,24.0,hours,24.0,0.52981
+"GSE165998 monocytes, DMOG",H24RNAT,H,perturbed,24.0,hours,17.49,0.50867
+"GSE231458 CD4 T cells, oleic acid",D10-EtOH-24h,D10,control,24.0,hours,22.005,0.48326
+"GSE231458 CD4 T cells, oleic acid",D10-EtOH-30m,D10,control,0.5,hours,0.5,0.41024
+"GSE231458 CD4 T cells, oleic acid",D10-EtOH-3h,D10,control,3.0,hours,2.7125,0.30376
+"GSE231458 CD4 T cells, oleic acid",D10-EtOH-48h,D10,control,48.0,hours,45.72,0.42364
+"GSE231458 CD4 T cells, oleic acid",D10-EtOH-72h,D10,control,72.0,hours,72.0,0.46861
+"GSE231458 CD4 T cells, oleic acid",D10-OA-24h,D10,perturbed,24.0,hours,22.11,0.4878
+"GSE231458 CD4 T cells, oleic acid",D10-OA-30m,D10,perturbed,0.5,hours,0.5,0.40415
+"GSE231458 CD4 T cells, oleic acid",D10-OA-3h,D10,perturbed,3.0,hours,2.8375,0.33113
+"GSE231458 CD4 T cells, oleic acid",D10-OA-48h,D10,perturbed,48.0,hours,52.8,0.44523
+"GSE231458 CD4 T cells, oleic acid",D10-OA-72h,D10,perturbed,72.0,hours,72.0,0.6004
+"GSE231458 CD4 T cells, oleic acid",D11-EtOH-24h,D11,control,24.0,hours,25.8,0.4459
+"GSE231458 CD4 T cells, oleic acid",D11-EtOH-30m,D11,control,0.5,hours,0.9125,0.38181
+"GSE231458 CD4 T cells, oleic acid",D11-EtOH-3h,D11,control,3.0,hours,2.9,0.28199
+"GSE231458 CD4 T cells, oleic acid",D11-EtOH-48h,D11,control,48.0,hours,43.44,0.3823
+"GSE231458 CD4 T cells, oleic acid",D11-EtOH-72h,D11,control,72.0,hours,72.0,0.47279
+"GSE231458 CD4 T cells, oleic acid",D11-OA-24h,D11,perturbed,24.0,hours,28.08,0.44526
+"GSE231458 CD4 T cells, oleic acid",D11-OA-30m,D11,perturbed,0.5,hours,0.9125,0.38898
+"GSE231458 CD4 T cells, oleic acid",D11-OA-3h,D11,perturbed,3.0,hours,5.625,0.28063
+"GSE231458 CD4 T cells, oleic acid",D11-OA-48h,D11,perturbed,48.0,hours,43.8,0.363
+"GSE231458 CD4 T cells, oleic acid",D11-OA-72h,D11,perturbed,72.0,hours,72.0,0.56534
+"GSE231458 CD4 T cells, oleic acid",D12-EtOH-24h,D12,control,24.0,hours,28.68,0.64107
+"GSE231458 CD4 T cells, oleic acid",D12-EtOH-30m,D12,control,0.5,hours,0.5,0.66526
+"GSE231458 CD4 T cells, oleic acid",D12-EtOH-3h,D12,control,3.0,hours,2.5125,0.33689
+"GSE231458 CD4 T cells, oleic acid",D12-EtOH-48h,D12,control,48.0,hours,48.0,0.4967
+"GSE231458 CD4 T cells, oleic acid",D12-EtOH-72h,D12,control,72.0,hours,72.0,0.55399
+"GSE231458 CD4 T cells, oleic acid",D12-OA-24h,D12,perturbed,24.0,hours,27.48,0.60823
+"GSE231458 CD4 T cells, oleic acid",D12-OA-30m,D12,perturbed,0.5,hours,0.5,0.69648
+"GSE231458 CD4 T cells, oleic acid",D12-OA-3h,D12,perturbed,3.0,hours,2.5125,0.36479
+"GSE231458 CD4 T cells, oleic acid",D12-OA-48h,D12,perturbed,48.0,hours,48.0,0.50682
+"GSE231458 CD4 T cells, oleic acid",D12-OA-72h,D12,perturbed,72.0,hours,72.0,0.6322
+"GSE231458 CD4 T cells, oleic acid",D13-EtOH-24h,D13,control,24.0,hours,26.28,0.49076
+"GSE231458 CD4 T cells, oleic acid",D13-EtOH-30m,D13,control,0.5,hours,0.5,0.45178
+"GSE231458 CD4 T cells, oleic acid",D13-EtOH-3h,D13,control,3.0,hours,2.9125,0.29843
+"GSE231458 CD4 T cells, oleic acid",D13-EtOH-48h,D13,control,48.0,hours,44.04,0.42605
+"GSE231458 CD4 T cells, oleic acid",D13-EtOH-72h,D13,control,72.0,hours,72.0,0.45439
+"GSE231458 CD4 T cells, oleic acid",D13-OA-24h,D13,perturbed,24.0,hours,28.68,0.49966
+"GSE231458 CD4 T cells, oleic acid",D13-OA-30m,D13,perturbed,0.5,hours,0.5,0.41472
+"GSE231458 CD4 T cells, oleic acid",D13-OA-3h,D13,perturbed,3.0,hours,6.465,0.29429
+"GSE231458 CD4 T cells, oleic acid",D13-OA-48h,D13,perturbed,48.0,hours,56.28,0.40586
+"GSE231458 CD4 T cells, oleic acid",D13-OA-72h,D13,perturbed,72.0,hours,72.0,0.51537
+"GSE231458 CD4 T cells, oleic acid",D14-EtOH-24h,D14,control,24.0,hours,25.32,0.58524
+"GSE231458 CD4 T cells, oleic acid",D14-EtOH-30m,D14,control,0.5,hours,0.5,0.41773
+"GSE231458 CD4 T cells, oleic acid",D14-EtOH-3h,D14,control,3.0,hours,2.8625,0.26437
+"GSE231458 CD4 T cells, oleic acid",D14-EtOH-48h,D14,control,48.0,hours,50.88,0.41371
+"GSE231458 CD4 T cells, oleic acid",D14-EtOH-72h,D14,control,72.0,hours,58.44,0.41327
+"GSE231458 CD4 T cells, oleic acid",D14-OA-24h,D14,perturbed,24.0,hours,22.95,0.48855
+"GSE231458 CD4 T cells, oleic acid",D14-OA-30m,D14,perturbed,0.5,hours,0.5,0.4057
+"GSE231458 CD4 T cells, oleic acid",D14-OA-3h,D14,perturbed,3.0,hours,2.975,0.26265
+"GSE231458 CD4 T cells, oleic acid",D14-OA-48h,D14,perturbed,48.0,hours,50.28,0.39511
+"GSE231458 CD4 T cells, oleic acid",D14-OA-72h,D14,perturbed,72.0,hours,57.96,0.46741
+"GSE231458 CD4 T cells, oleic acid",D15-EtOH-24h,D15,control,24.0,hours,24.12,0.49616
+"GSE231458 CD4 T cells, oleic acid",D15-EtOH-30m,D15,control,0.5,hours,0.9,0.3847
+"GSE231458 CD4 T cells, oleic acid",D15-EtOH-3h,D15,control,3.0,hours,3.42,0.2721
+"GSE231458 CD4 T cells, oleic acid",D15-EtOH-48h,D15,control,48.0,hours,44.52,0.42056
+"GSE231458 CD4 T cells, oleic acid",D15-EtOH-72h,D15,control,72.0,hours,60.72,0.43662
+"GSE231458 CD4 T cells, oleic acid",D15-OA-24h,D15,perturbed,24.0,hours,26.28,0.43884
+"GSE231458 CD4 T cells, oleic acid",D15-OA-30m,D15,perturbed,0.5,hours,0.9375,0.3513
+"GSE231458 CD4 T cells, oleic acid",D15-OA-3h,D15,perturbed,3.0,hours,6.465,0.28861
+"GSE231458 CD4 T cells, oleic acid",D15-OA-48h,D15,perturbed,48.0,hours,50.76,0.39333
+"GSE231458 CD4 T cells, oleic acid",D15-OA-72h,D15,perturbed,72.0,hours,61.2,0.4428
+"GSE231458 CD4 T cells, oleic acid",D16-EtOH-24h,D16,control,24.0,hours,24.72,0.59046
+"GSE231458 CD4 T cells, oleic acid",D16-EtOH-30m,D16,control,0.5,hours,0.5,0.41182
+"GSE231458 CD4 T cells, oleic acid",D16-EtOH-3h,D16,control,3.0,hours,5.1,0.29696
+"GSE231458 CD4 T cells, oleic acid",D16-EtOH-48h,D16,control,48.0,hours,44.88,0.48284
+"GSE231458 CD4 T cells, oleic acid",D16-EtOH-72h,D16,control,72.0,hours,65.16,0.49056
+"GSE231458 CD4 T cells, oleic acid",D16-OA-24h,D16,perturbed,24.0,hours,22.53,0.52782
+"GSE231458 CD4 T cells, oleic acid",D16-OA-30m,D16,perturbed,0.5,hours,0.5,0.42779
+"GSE231458 CD4 T cells, oleic acid",D16-OA-3h,D16,perturbed,3.0,hours,5.835,0.31991
+"GSE231458 CD4 T cells, oleic acid",D16-OA-48h,D16,perturbed,48.0,hours,50.88,0.45764
+"GSE231458 CD4 T cells, oleic acid",D16-OA-72h,D16,perturbed,72.0,hours,63.36,0.51412
+"GSE231458 CD4 T cells, oleic acid",D17-EtOH-24h,D17,control,24.0,hours,24.84,0.44019
+"GSE231458 CD4 T cells, oleic acid",D17-EtOH-30m,D17,control,0.5,hours,0.75,0.36381
+"GSE231458 CD4 T cells, oleic acid",D17-EtOH-3h,D17,control,3.0,hours,2.9375,0.27327
+"GSE231458 CD4 T cells, oleic acid",D17-EtOH-48h,D17,control,48.0,hours,51.6,0.43846
+"GSE231458 CD4 T cells, oleic acid",D17-EtOH-72h,D17,control,72.0,hours,59.4,0.39982
+"GSE231458 CD4 T cells, oleic acid",D17-OA-24h,D17,perturbed,24.0,hours,26.88,0.49721
+"GSE231458 CD4 T cells, oleic acid",D17-OA-30m,D17,perturbed,0.5,hours,0.7875,0.36844
+"GSE231458 CD4 T cells, oleic acid",D17-OA-3h,D17,perturbed,3.0,hours,3.0,0.26593
+"GSE231458 CD4 T cells, oleic acid",D17-OA-48h,D17,perturbed,48.0,hours,49.8,0.40012
+"GSE231458 CD4 T cells, oleic acid",D17-OA-72h,D17,perturbed,72.0,hours,60.84,0.42806
+"GSE231458 CD4 T cells, oleic acid",D19-EtOH-24h,D19,control,24.0,hours,28.2,0.54667
+"GSE231458 CD4 T cells, oleic acid",D19-EtOH-30m,D19,control,0.5,hours,1.275,0.40341
+"GSE231458 CD4 T cells, oleic acid",D19-EtOH-3h,D19,control,3.0,hours,4.155,0.43326
+"GSE231458 CD4 T cells, oleic acid",D19-EtOH-48h,D19,control,48.0,hours,44.52,0.48337
+"GSE231458 CD4 T cells, oleic acid",D19-EtOH-72h,D19,control,72.0,hours,56.52,0.39775
+"GSE231458 CD4 T cells, oleic acid",D19-OA-24h,D19,perturbed,24.0,hours,25.32,0.51586
+"GSE231458 CD4 T cells, oleic acid",D19-OA-30m,D19,perturbed,0.5,hours,1.325,0.56266
+"GSE231458 CD4 T cells, oleic acid",D19-OA-3h,D19,perturbed,3.0,hours,8.88,0.41687
+"GSE231458 CD4 T cells, oleic acid",D19-OA-48h,D19,perturbed,48.0,hours,39.48,0.44679
+"GSE231458 CD4 T cells, oleic acid",D19-OA-72h,D19,perturbed,72.0,hours,54.12,0.42412
+"GSE168126 airway epithelium, NICD3",NS6_GFP_day_0,NS6,control,0.0,days,0.1125,0.40451
+"GSE168126 airway epithelium, NICD3",NS6_GFP_day_3,NS6,control,3.0,days,3.46,0.87924
+"GSE168126 airway epithelium, NICD3",NS6_GFP_day_5,NS6,control,5.0,days,4.72,0.79119
+"GSE168126 airway epithelium, NICD3",NS6_GFP_day_7,NS6,control,7.0,days,6.22,0.61981
+"GSE168126 airway epithelium, NICD3",NS6_NICD3_day_0,NS6,perturbed,0.0,days,0.4612,0.3976
+"GSE168126 airway epithelium, NICD3",NS6_NICD3_day_3,NS6,perturbed,3.0,days,3.13,0.82525
+"GSE168126 airway epithelium, NICD3",NS6_NICD3_day_5,NS6,perturbed,5.0,days,5.635,0.67268
+"GSE168126 airway epithelium, NICD3",NS6_NICD3_day_7,NS6,perturbed,7.0,days,6.4225,0.63166
+"GSE168126 airway epithelium, NICD3",NS8_GFP_day_0,NS8,control,0.0,days,0.4275,0.6699
+"GSE168126 airway epithelium, NICD3",NS8_GFP_day_3,NS8,control,3.0,days,3.4675,0.88455
+"GSE168126 airway epithelium, NICD3",NS8_GFP_day_5,NS8,control,5.0,days,4.87,0.8056
+"GSE168126 airway epithelium, NICD3",NS8_GFP_day_7,NS8,control,7.0,days,5.86,0.86928
+"GSE168126 airway epithelium, NICD3",NS8_NICD3_day_0,NS8,perturbed,0.0,days,0.1462,0.47672
+"GSE168126 airway epithelium, NICD3",NS8_NICD3_day_3,NS8,perturbed,3.0,days,3.0025,0.93885
+"GSE168126 airway epithelium, NICD3",NS8_NICD3_day_5,NS8,perturbed,5.0,days,6.5725,0.73572
+"GSE168126 airway epithelium, NICD3",NS8_NICD3_day_7,NS8,perturbed,7.0,days,7.0,0.68077
+"GSE168126 airway epithelium, NICD3",NS9_GFP_day_0,NS9,control,0.0,days,0.1687,0.41639
+"GSE168126 airway epithelium, NICD3",NS9_GFP_day_3,NS9,control,3.0,days,2.9363,0.85819
+"GSE168126 airway epithelium, NICD3",NS9_GFP_day_5,NS9,control,5.0,days,5.38,0.81155
+"GSE168126 airway epithelium, NICD3",NS9_GFP_day_7,NS9,control,7.0,days,6.6175,0.71739
+"GSE168126 airway epithelium, NICD3",NS9_NICD3_day_0,NS9,perturbed,0.0,days,0.045,0.42973
+"GSE168126 airway epithelium, NICD3",NS9_NICD3_day_3,NS9,perturbed,3.0,days,3.3175,0.8582
+"GSE168126 airway epithelium, NICD3",NS9_NICD3_day_5,NS9,perturbed,5.0,days,5.395,0.68294
+"GSE168126 airway epithelium, NICD3",NS9_NICD3_day_7,NS9,perturbed,7.0,days,6.31,0.64192
+"GSE168126 airway epithelium, NICD3",NS10_GFP_day_0,NS10,control,0.0,days,0.1575,0.52198
+"GSE168126 airway epithelium, NICD3",NS10_GFP_day_3,NS10,control,3.0,days,2.9587,0.9381
+"GSE168126 airway epithelium, NICD3",NS10_GFP_day_5,NS10,control,5.0,days,4.6075,0.82994
+"GSE168126 airway epithelium, NICD3",NS10_GFP_day_7,NS10,control,7.0,days,6.1525,0.73293
+"GSE168126 airway epithelium, NICD3",NS10_NICD3_day_0,NS10,perturbed,0.0,days,0.0,0.47647
+"GSE168126 airway epithelium, NICD3",NS10_NICD3_day_3,NS10,perturbed,3.0,days,3.0025,0.91651
+"GSE168126 airway epithelium, NICD3",NS10_NICD3_day_5,NS10,perturbed,5.0,days,5.74,0.81097
+"GSE168126 airway epithelium, NICD3",NS10_NICD3_day_7,NS10,perturbed,7.0,days,6.205,0.78111
+"GSE168126 airway epithelium, NICD3",NS11_GFP_day_0,NS11,control,0.0,days,0.0,0.41644
+"GSE168126 airway epithelium, NICD3",NS11_GFP_day_3,NS11,control,3.0,days,2.7562,0.88141
+"GSE168126 airway epithelium, NICD3",NS11_GFP_day_5,NS11,control,5.0,days,5.2,0.73535
+"GSE168126 airway epithelium, NICD3",NS11_GFP_day_7,NS11,control,7.0,days,7.0,0.70815
+"GSE168126 airway epithelium, NICD3",NS11_NICD3_day_0,NS11,perturbed,0.0,days,0.0,0.38548
+"GSE168126 airway epithelium, NICD3",NS11_NICD3_day_3,NS11,perturbed,3.0,days,2.7225,0.83617
+"GSE168126 airway epithelium, NICD3",NS11_NICD3_day_5,NS11,perturbed,5.0,days,5.5075,0.68447
+"GSE168126 airway epithelium, NICD3",NS11_NICD3_day_7,NS11,perturbed,7.0,days,6.1225,0.57807
+"GSE168126 airway epithelium, NICD3",NS12_GFP_day_0,NS12,control,0.0,days,0.2925,0.50685
+"GSE168126 airway epithelium, NICD3",NS12_GFP_day_3,NS12,control,3.0,days,3.61,0.83729
+"GSE168126 airway epithelium, NICD3",NS12_GFP_day_5,NS12,control,5.0,days,4.615,0.76878
+"GSE168126 airway epithelium, NICD3",NS12_GFP_day_7,NS12,control,7.0,days,6.625,0.65644
+"GSE168126 airway epithelium, NICD3",NS12_NICD3_day_0,NS12,perturbed,0.0,days,0.5625,0.36832
+"GSE168126 airway epithelium, NICD3",NS12_NICD3_day_3,NS12,perturbed,3.0,days,3.28,0.82891
+"GSE168126 airway epithelium, NICD3",NS12_NICD3_day_5,NS12,perturbed,5.0,days,5.8075,0.64138
+"GSE168126 airway epithelium, NICD3",NS12_NICD3_day_7,NS12,perturbed,7.0,days,6.82,0.55589

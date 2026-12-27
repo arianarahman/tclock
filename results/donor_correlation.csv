@@ -1,0 +1,4 @@
+dataset,n_donors,n_pairs,intraclass_correlation,permutation_p,width_pairs_as_units,width_donor_as_unit
+"GSE165998 monocytes, DMOG",7,21,0.242,0.0348,1.908,1.498
+"GSE231458 CD4 T cells, oleic acid",9,45,0.112,0.09035,1.758,2.321
+"GSE168126 airway epithelium, NICD3",6,24,-0.009,0.47693,0.518,0.514

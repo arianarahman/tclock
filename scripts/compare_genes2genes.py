@@ -1,19 +1,16 @@
-"""Head-to-head against Genes2Genes (Sumanaweera et al., Nature Methods 2024).
+"""The same comparisons with Genes2Genes (Sumanaweera et al., Nature Methods 2025).
 
 Genes2Genes aligns two pseudotime trajectories gene by gene with dynamic
 programming and reports, per gene, a string of matches, insertions and
-deletions. It is the closest published method to what tclock does, so the
-question for the paper is whether it recovers the same perturbation effect.
+deletions. Here the control arm is the reference trajectory, the perturbed arm
+is the query, pseudotime is the known timepoint scaled to [0, 1], and the genes
+are the 500 with the largest variance across the samples of both arms. From the
+aggregate alignment we read a direction and a size: insertions mean that the
+query needs extra reference states inserted to match, which is what a delayed
+query looks like.
 
-The comparison is set up the way a user would: the control arm is the reference
-trajectory, the perturbed arm is the query, pseudotime is the known timepoint
-scaled to [0, 1], and the gene set is the same most-time-varying set tclock
-uses. From the aggregate alignment we read a direction and a size: insertions
-mean the query needs extra reference states inserted to match, which is what a
-delayed query looks like.
-
-Runs under Python 3.10 (genes2genes depends on packages that do not build on
-3.13). See README.
+Writes results/genes2genes_comparison.csv. Runs under Python 3.10 with the
+genes2genes package (see README).
 
 Author: Ariana Rahman
 """
@@ -28,7 +25,8 @@ import matplotlib
 matplotlib.use("Agg")
 
 warnings.filterwarnings("ignore")
-RAW = os.environ.get("TCLOCK_RAW", "/tmp")
+DATA = os.environ.get("TCLOCK_DATA", os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"))
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                    "results")
 N_GENES = int(os.environ.get("G2G_GENES", 500))
@@ -112,7 +110,7 @@ def align(label, L, meta, arm_col, treated, control, time_col, unit):
 
 def gse266618():
     import gzip
-    sm = os.path.join(RAW, "rb/GSE266618_series_matrix.txt.gz")
+    sm = os.path.join(DATA, "GSE266618_series_matrix.txt.gz")
     ex = [l.rstrip("\n").replace('"', "").split("\t")[1:]
           for l in gzip.open(sm, "rt")
           if l.startswith(("!Sample_title", "!Sample_description"))]
@@ -122,7 +120,7 @@ def gse266618():
     d["donor"] = d.donor.str[-2:]
     d["hours"] = d.t.str.replace("h", "").astype(float)
     d["g"] = d.g.map({"SafeHarbor": "Ctrl", "RHOG": "RHOG"})
-    counts = pd.read_csv(os.path.join(RAW, "rb/GSE266618_counts.csv.gz"), index_col=0)
+    counts = pd.read_csv(os.path.join(DATA, "GSE266618_counts.csv.gz"), index_col=0)
     meta = d[d.cell == "CD8"]
     L = prepare(counts[meta.index], meta.donor, 3)
     return align("GSE266618 CD8 RHOG knockout", L, meta, "g", "RHOG", "Ctrl",
@@ -130,7 +128,7 @@ def gse266618():
 
 
 def gse272885():
-    f = os.path.join(RAW, "rb/GSE272885_02a_dkotrna_txcounts.txt.gz")
+    f = os.path.join(DATA, "GSE272885_02a_dkotrna_txcounts.txt.gz")
     c = pd.read_csv(f, sep="\t", index_col=0)
     meta = pd.DataFrame([dict(g=s[0], hours=float(s.split("_")[1]),
                               rep=s.split("_")[2]) for s in c.columns],

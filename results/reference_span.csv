@@ -1,0 +1,25 @@
+dataset,reference,path_dimensions,smallest_share,largest_share
+GSE266618 CD8 RHOG knockout,control,5,1.0,1.0
+GSE266618 CD8 RHOG knockout,pooled,4,0.3488,0.4959
+GSE266618 CD4 RHOG knockout,control,5,1.0,1.0
+GSE266618 CD4 RHOG knockout,pooled,4,0.2838,0.4387
+GSE272885 NR4A1 knockout,control,4,1.0,1.0
+GSE272885 NR4A1 knockout,pooled,3,0.115,0.175
+GSE272885 SOCS3 knockout,control,4,1.0,1.0
+GSE272885 SOCS3 knockout,pooled,3,0.1752,0.2411
+GSE272885 NR4A1+SOCS3 knockout,control,4,1.0,1.0
+GSE272885 NR4A1+SOCS3 knockout,pooled,3,0.138,0.1766
+"GSE305767 motor neurons, GSK-J4",control,4,1.0,1.0
+"GSE305767 motor neurons, GSK-J4",pooled,3,0.1158,0.2235
+"GSE209876 hepatocytes, Rab35 vs scrambled",control,5,1.0,1.0
+"GSE209876 hepatocytes, Rab35 vs scrambled",pooled,4,0.1711,0.2382
+"GSE209876 hepatocytes, scrambled vs mock",control,5,1.0,1.0
+"GSE209876 hepatocytes, scrambled vs mock",pooled,4,0.4009,0.4692
+"GSE209876 hepatocytes, Rab35 vs mock",control,5,1.0,1.0
+"GSE209876 hepatocytes, Rab35 vs mock",pooled,4,0.1877,0.1996
+"GSE165998 monocytes, DMOG",control,4,1.0,1.0
+"GSE165998 monocytes, DMOG",pooled,3,0.1373,0.1976
+"GSE231458 CD4 T cells, oleic acid",control,5,1.0,1.0
+"GSE231458 CD4 T cells, oleic acid",pooled,4,0.0317,0.0366
+"GSE168126 airway epithelium, NICD3",control,4,1.0,1.0
+"GSE168126 airway epithelium, NICD3",pooled,3,0.0436,0.0601

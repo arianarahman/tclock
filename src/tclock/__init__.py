@@ -1,4 +1,4 @@
-"""tclock: express a perturbation as a shift in transcriptional time.
+"""tclock: donor-level inference for shifts in transcriptional timing.
 
 The estimator places each transcriptome on a reference trajectory built from
 held-out samples and returns two scale-free numbers:
@@ -9,7 +9,8 @@ held-out samples and returns two scale-free numbers:
               of the angle between the sample and the nearest point of the path
 
 Neither number is interpretable on its own, because both depend on the
-reference. Only differences between matched samples are reportable.
+reference. Only differences between matched samples are reportable, and the
+unit of replication for those differences is the donor.
 
 Author: Ariana Rahman
 """
@@ -25,7 +26,8 @@ __all__ = [
     "paired_shift", "signflip_p", "bootstrap_ci", "bca_ci", "t_ci",
     "permutation_ci", "estimate", "CI_METHODS",
     "PooledCalibration",
-    "deviation_vectors", "path_basis", "alignment", "alignment_p", "test_departure", "decompose",
+    "deviation_vectors", "path_basis", "alignment", "alignment_p",
+    "test_departure", "decompose",
     "DepartureResult",
 ]
 __version__ = "0.1.0"

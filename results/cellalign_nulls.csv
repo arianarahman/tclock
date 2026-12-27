@@ -5,3 +5,10 @@ GSE266618 CD8 control donor D3 vs the others (null),cellAlign,337,0.911,0.0367,-
 GSE272885 control replicate 1 vs the others (null),cellAlign,376,0.3484,0.2066,2.794,0.362,hours,500,200,0.1
 GSE272885 control replicate 2 vs the others (null),cellAlign,376,0.4468,0.1846,-2.383,0.0,hours,500,200,0.1
 GSE272885 control replicate 3 vs the others (null),cellAlign,380,0.5132,0.2008,-2.646,-0.362,hours,500,200,0.1
+GSE165998 untreated donor B vs the others (null),cellAlign,373,0.0,0.0474,3.279,2.764,hours,500,200,0.1
+GSE165998 untreated donor C vs the others (null),cellAlign,376,0.4761,0.0706,-0.978,0.0,hours,500,200,0.1
+GSE165998 untreated donor D vs the others (null),cellAlign,376,0.4521,0.0947,-0.971,0.0,hours,500,200,0.1
+GSE165998 untreated donor E vs the others (null),cellAlign,375,0.8133,0.0942,-3.279,-2.985,hours,500,200,0.1
+GSE165998 untreated donor F vs the others (null),cellAlign,373,0.1019,0.0829,3.204,2.985,hours,500,200,0.1
+GSE165998 untreated donor G vs the others (null),cellAlign,372,0.4812,0.037,-1.026,0.0,hours,500,200,0.1
+GSE165998 untreated donor H vs the others (null),cellAlign,378,0.9471,0.0823,-3.568,-3.04,hours,500,200,0.1

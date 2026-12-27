@@ -5,11 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "tclock"
 version = "0.1.0"
-description = "Trajectory-anchored estimation of perturbation effects as a shift in transcriptional time"
+description = "Donor-level inference for shifts in transcriptional timing in paired time-course perturbation experiments"
+authors = [{name = "Ariana Rahman"}]
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
-authors = [{name = "Ariana Rahman"}]
 dependencies = ["numpy>=1.21", "scipy>=1.7", "pandas>=1.3"]
 
 [project.optional-dependencies]

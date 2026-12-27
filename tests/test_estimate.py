@@ -1,4 +1,4 @@
-"""Tests of the paired estimator, its intervals and its permutation tests.
+"""Tests of the paired estimate, the sign-flip test and the intervals.
 
 Author: Ariana Rahman
 """

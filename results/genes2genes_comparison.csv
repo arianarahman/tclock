@@ -1,2 +1,5 @@
 dataset,method,matches,insertions,deletions,implied_offset,unit,median_gene_similarity_pct,pct_genes_perfect_match,alignment
 GSE266618 CD8 RHOG knockout,Genes2Genes,15,0,0,0.0,hours,100.0,100.0,MMMMMMMMMMMMMMM
+GSE272885 NR4A1 knockout,Genes2Genes,15,0,0,0.0,hours,100.0,100.0,MMMMMMMMMMMMMMM
+GSE272885 SOCS3 knockout,Genes2Genes,15,0,0,0.0,hours,100.0,100.0,MMMMMMMMMMMMMMM
+GSE272885 NR4A1+SOCS3 knockout,Genes2Genes,15,0,0,0.0,hours,100.0,100.0,MMMMMMMMMMMMMMM

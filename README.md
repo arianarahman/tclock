@@ -1,70 +1,266 @@
 # tclock
 
-Donor-level inference for perturbation effects measured along a transcriptional trajectory.
+Donor-level inference for shifts in transcriptional timing in paired
+time-course perturbation experiments.
+
+A perturbation often changes the timing of a transcriptional programme: a
+knockout delays a response, a drug stalls a differentiation. `tclock` measures
+that as one number in units of time, for the design in which a few donors each
+give a perturbed and a control sample at every timepoint. It
+
+1. places each bulk or pseudobulk sample on a reference path built from the
+   other donors, and estimates the paired difference in position with **the
+   donor as the unit of replication**, an exact sign-flip test, and the smallest
+   P value the design can give reported beside every P value;
+2. tests whether the arms differ in something other than timing, by the
+   **agreement in direction between donors** of the part of the difference that
+   the path cannot express;
+3. calibrates the profiles of a **pooled screen** against control cells
+   resampled to the same number of cells.
 
 Author: Ariana Rahman
-
-A perturbation is often read as a displacement along a reference trajectory, in pseudotime or in real hours. `tclock` computes that displacement for paired samples and, more to the point, does the inference on it correctly. Two things in current practice are wrong, and this package is built around fixing them.
-
-- **The unit of replication is the donor, not the pair.** Timepoints within one donor share that donor's response, so six pairs from three donors carry three units of information. Over 150 simulated experiments per design, four interval methods cover between 0.75 and 0.91 where 0.95 is claimed, and they differ from one another by two or three points: the interval method was never the problem. Clustering by donor restores coverage to 0.89 to 0.97, at the cost of an exact permutation floor of 2/2^n.
-- **The off-path distance should not be tested.** With seven donors and a fair reference it rejects on a comparison containing no perturbation 90% of the time, on a pure delay 100% of the time, and on a large genuine departure only 10% of the time. Power that falls as the effect grows is the signature of a statistic measuring the wrong quantity. `test_departure` replaces it with the agreement in direction between per-donor deviation vectors, which is exact under a sign-flip null and invariant to the magnitudes that bias the distance.
 
 ## Install
 
 ```bash
-pip install -e ".[dev]"
-pytest
+pip install -e .            # numpy, scipy, pandas
+pip install -e '.[dev]'     # and pytest
+pytest -q                   # 40 tests
 ```
-
-Requires Python 3.9 or later, with NumPy, SciPy and pandas. The test suite has 36 cases and runs in a few seconds.
 
 ## Use
 
+The package works on a matrix of log expression, genes by samples, centred per
+gene and then within donor. The example below builds a toy experiment with six
+donors in which the perturbed samples are six hours behind their controls, and
+runs both analyses. It takes a few seconds.
+
 ```python
-from tclock import make_path, place, estimate, test_departure, decompose
+import numpy as np
+from tclock import make_path, place, estimate, deviation_vectors, alignment, alignment_p
 
-path = make_path(X_reference, times, n_genes=2000)        # held-out donors, arms pooled
-result = estimate(path, X_treated, X_control, cluster=donors)
-print(result.shift, result.ci, result.p)
+rng = np.random.default_rng(1)
+times = np.array([0.0, 24.0, 72.0, 168.0, 240.0])
+donors = ["d1", "d2", "d3", "d4", "d5", "d6"]
+n_genes = 3000
 
-dep = test_departure(path, X_treated, X_control, cluster=donors)
-print(dep.alignment, dep.p)                               # needs six or more donors
+# A toy trajectory: every gene follows its own course between the timepoints.
+knots = rng.normal(size=(n_genes, len(times))).cumsum(axis=1)
+
+def state(t):
+    return np.array([np.interp(t, times, k) for k in knots])
+
+# Each donor gives a control and a perturbed sample at every timepoint. From
+# 24 h onwards the perturbed sample is six hours behind its control.
+samples, donor, time, arm = [], [], [], []
+for d in donors:
+    offset = rng.normal(scale=0.5, size=n_genes)          # the donor's own level
+    for t in times:
+        for a, delay in (("control", 0.0), ("perturbed", 6.0 if t > 0 else 0.0)):
+            samples.append(state(t - delay) + offset
+                           + rng.normal(scale=0.3, size=n_genes))
+            donor.append(d); time.append(t); arm.append(a)
+X = np.array(samples).T                                   # genes by samples
+donor, time, arm = np.array(donor), np.array(time), np.array(arm)
+
+# Centre every gene, then centre within donor.
+X = X - X.mean(axis=1, keepdims=True)
+for d in donors:
+    X[:, donor == d] -= X[:, donor == d].mean(axis=1, keepdims=True)
+
+# Place the samples of each donor on a path built from the other donors,
+# with both arms pooled.
+def held_out_path(d):
+    ref = np.stack([X[:, (donor != d) & (time == t)].mean(axis=1) for t in times],
+                   axis=1)
+    return make_path(ref, times)
+
+position = np.empty(len(donor))
+for d in donors:
+    position[donor == d], _ = place(held_out_path(d), X[:, donor == d])
+
+# The paired shift, with the donor as the unit.
+pert = (arm == "perturbed") & (time > 0)
+ctrl = (arm == "control") & (time > 0)
+print(estimate(position[pert], position[ctrl], cluster=donor[pert]))
+
+# Do the donors share a difference that the path cannot express?
+directions = []
+for d in donors:
+    V = deviation_vectors(held_out_path(d), X[:, pert & (donor == d)],
+                          X[:, ctrl & (donor == d)])
+    v = V.mean(axis=1)
+    directions.append(v / np.linalg.norm(v))
+U = np.column_stack(directions)
+p, floor, exact = alignment_p(U)
+print(f"agreement in direction {alignment(U):+.3f}, P = {p:.3f} (floor {floor:.3f})")
 ```
 
-Two options change the answer and are exposed rather than hidden. `center_genes` is `False` by default, which keeps the estimate scale-free and is what every bulk result uses; set it `True` for pooled single-cell profiles. `reference_arms` may be `"pooled"` or `"control"`; **use `"pooled"`**, because against a control-only path the perturbed samples are further off by construction and every residual comparison becomes significant for that reason alone.
+```
+-5.68 [-6.31, -5.06] 95% t CI, 24/24 pairs in 6 units, p = 0.03125 (floor 0.03125)
+agreement in direction -0.003, P = 0.750 (floor 0.031)
+```
 
-## Reading the two numbers
+The delay is found, and the direction test, correctly, finds nothing beyond it.
 
-`estimate` returns a position shift, in the units of the reference times. `test_departure` asks separately whether the perturbed samples left the trajectory. Three rules come out of the simulations and the datasets:
+`estimate` returns a `PairedResult` with `shift`, `ci_low`, `ci_high`,
+`p_value`, `p_floor`, `n_pairs`, `n_units` and `same_direction`.
 
-1. Report the clustered interval first and the permutation p value beside it as the assumption-free bound. Below six donors that p value cannot fall under 0.25 whatever the effect, so a three-donor experiment makes a statement about the sampled pairs and not about donors.
-2. The estimator understates. A true shift of 3, 6, 12, 24 and 48 hours is recovered as 44%, 52%, 63%, 77% and 71% of the truth, so quote the measured value with that curve beside it.
-3. Read `decompose`'s along-path share against `k/d`, never raw. The path spans at most as many dimensions as it has timepoints, out of thousands of genes, so an unrelated direction is already 88% to 99% off-path. The enrichment over `k/d` is the usable quantity.
+**Pass `cluster` whenever one donor contributes several pairs.** The differences
+are then averaged within each donor, and the test and the interval are computed
+on the donors. The exact two-sided sign-flip test cannot return less than
+`2 / 2**n` for `n` donors: 0.25 for three, 0.031 for six, 0.016 for seven. A
+result at that floor is as extreme as the design can show, and with three donors
+no P value below 0.25 is possible.
 
-## When the method applies
+When every donor is placed on the same path, `test_departure(path, treated,
+control, cluster=...)` runs the direction test in one call, and `decompose`
+gives the share of the mean difference that lies along the path.
 
-- Reference intervals no larger than the shift you hope to detect. With a 12 hour shift injected, 0/72/240 hours recovers none of it while 0/24/72 hours recovers 72%. The number of timepoints is not the condition; the spacing is.
-- Both arms from the same cell source, and the control carrying the same manipulation. Transfection alone moves the clock as far as a knockdown does, in the other direction.
-- The reference built from the same cells as the samples placed on it. A dense path from a different cell system places a study's own 24 hour controls at 1.2 hours.
-- Six or more donors, if the departure test is to be used at all.
-- For pooled single-cell profiles, enough cells rather than enough reads. Downsampling to roughly 25,000 reads per sample leaves the effect intact, while profiles built from tens of cells invert: calibrate against hundreds of resampled control groups of matched size with `PooledCalibration`.
+### Pooled screens
+
+In a pooled screen the profile of a perturbation is the sum of the cells that
+carry its guide, and its position on the path depends on how many cells that is.
+Score each perturbation against control groups of its own size:
+
+```python
+from tclock import PooledCalibration
+
+# cells: the number of cells in each resampled control group
+# values: the position (or residual) each of those groups received
+cal = PooledCalibration.from_placements(cells, values, statistic="position")
+z = cal.z(position_of_knockout, cells_in_knockout)
+```
+
+`scripts/run_screen.py` shows the whole procedure on a published screen.
+
+## What to report
+
+- the shift with its 95% interval on donor means;
+- the exact P value together with the smallest value the design could give;
+- the estimate against a pooled reference and against a control-only reference;
+- the difference at every timepoint, because the mean over timepoints
+  summarises a difference that is rarely constant.
+
+## Limits
+
+- **The size of a shift is less certain than its sign.** In the comparisons of
+  the paper, every estimate whose interval excluded zero kept its sign against
+  either reference and with 200 to 5000 genes, while its size changed by up to
+  2.6-fold with the number of genes.
+- **The reference matters.** A path built from both arms makes the sign-flip
+  test exact, but it runs between the arms, and in simulation it overstated a
+  constant delay by 9 to 18%. A path built from the control arm alone was within
+  3%. Where the two disagree on size, the control-only estimate is the better
+  guide.
+- **Distance from the path is not a test of a departure.** Against a
+  control-only path the perturbed arm is further from the path by construction,
+  and against either path a pure delay changes the distance. Use the direction
+  test.
+- **The direction test needs a pooled path and at least six donors**, and it
+  cannot tell a departure from a delay along a bend of the trajectory that falls
+  between two sampled timepoints.
+- A path ends at its last timepoint, so differences there are understated.
+
+## Reproducing the paper
+
+Every table and figure of the paper is written by a script in `scripts/` from
+the files deposited by the original authors. Put those files in one folder,
+`data/` at the top of the repository or the folder named by `TCLOCK_DATA`, under
+the names they have in GEO:
+
+| Series | File | Used for |
+|---|---|---|
+| GSE266618 | `GSE266618_counts.csv.gz`, `GSE266618_series_matrix.txt.gz` | RHOG knockout, CAR T cells |
+| GSE272885 | `GSE272885_02a_dkotrna_txcounts.txt.gz` | NR4A1, SOCS3 and double knockout, CAR T cells |
+| GSE305767 | `GSE305767_allSample_raw_counts.txt.gz` | GSK-J4, motor neuron differentiation |
+| GSE209876 | `GSE209876_RAW.tar`, unpacked into `GSE209876_RAW/` | Rab35 siRNA, hepatocytes |
+| GSE165998 | `GSE165998_Raw_counts_matrix.txt.gz` | DMOG, monocytes |
+| GSE231458 | `GSE231458_all_samples.fragments_per_gene.txt.gz` | oleic acid, CD4 T cells |
+| GSE168126 | `GSE168126_Raw_counts_matrix.txt.gz` | NICD3, airway epithelium |
+| GSE263761 | the nine `GSE263761_CROPseq_KO150_*_filtered_feature_bc_matrix.h5` | pooled screen, macrophages |
+| GSE210498 | `GSE210498_counts_JUNB_WT_Mut_RNA_seq.txt.gz` | a series examined and not included |
+| Traxler et al. 2025 | `S05_CROP-seq_large.xlsx` from https://medical-epigenomics.org/papers/traxler2025/ | published results of the screen |
+
+Run the scripts from the top of the repository, after `pip install -e .`:
+
+```bash
+export PYTHONPATH=scripts
+python scripts/run_estimates.py
+```
+
+| Script | Writes to `results/` | In the paper |
+|---|---|---|
+| `dataset_summary.py` | `datasets.csv` | Table 1, Table S1 |
+| `run_estimates.py` | `estimates.csv`, `per_timepoint.csv`, `unit_shifts.csv` | Fig. 3, Tables S2, S3, S8 |
+| `placements.py` | `placements.csv`, `path_projection.csv` | Fig. 1, Fig. S1 |
+| `pooled.py` | `pooled.csv` | Supplementary Section S2, the two CAR T-cell studies combined |
+| `donor_correlation.py` | `donor_correlation.csv` | Table S5 |
+| `read_depth.py` | `read_depth.csv` | Table S9 |
+| `coverage_sweep.py` | `coverage_sweep.csv` | Fig. 2a,b, Table S4 |
+| `recovery.py` | `recovery.csv`, `timepoint_spacing.csv` | Fig. 2c,d, Tables S6, S7 |
+| `departure_benchmark.py` | `departure_benchmark.csv` | Fig. 4a, Table S10 |
+| `run_departure.py` | `departure.csv` | Fig. 4b,c, Table S11 |
+| `reference_span.py` | `reference_span.csv` | Supplementary Section S4 |
+| `compare_cellalign.py`, `cellalign.R` | `cellalign_comparison.csv`; with `null`, `cellalign_nulls.csv` | Fig. 5, Table S12 |
+| `compare_genes2genes.py` | `genes2genes_comparison.csv` | Table S12 |
+| `run_screen.py` | `screen_positions.csv`, `screen_scores.csv`, `screen_summary.csv` | Fig. 6, Table S13 |
+| `screen_published.py` | `screen_vs_published.csv`, `screen_published_sets.csv` | Fig. 6c, Table S14 |
+| `unpaired_clones.py` | `unpaired_clones.csv` | Supplementary Section S7 |
+| `figure1_method.py` to `figure6_screen.py`, `figureS1_timepoints.py` | `figures/`, as PDF, PNG and TIFF | Figs 1 to 6, Fig. S1 |
+| `make_tables.py` | `tables/` | the supplementary tables, in LaTeX |
+
+`datasets.py` loads the seven series into one shape, `simulate.py` builds the
+simulated experiments, and `figstyle.py` holds the style of the figures. The
+result tables the paper was written from are in `results/`, so the figure and
+table scripts run as the repository stands. When regenerating, run
+`run_estimates.py` before `pooled.py`, and `run_screen.py` before
+`screen_published.py`.
+
+Every script fixes its seed, so a rerun reproduces the tables. The three
+simulation scripts (`coverage_sweep.py`, `recovery.py` and
+`departure_benchmark.py`) are the slow ones and can take hours on one core; set
+`N_PROC` to the number of cores to run their cells in parallel. The figure
+scripts need matplotlib and Pillow, `run_screen.py` needs h5py, and
+`screen_published.py` needs openpyxl.
+
+### cellAlign and Genes2Genes
+
+`compare_cellalign.py` calls `cellalign.R`, which needs R with cellAlign.
+cellAlign is not on CRAN; install it from its source:
+
+```bash
+conda create -y -n r --override-channels -c conda-forge \
+    r-base=4.3 r-ggplot2 r-reshape2 r-pheatmap r-dtw r-rcpp
+curl -sL https://codeload.github.com/shenorrLab/cellAlign/tar.gz/refs/heads/master | tar xz
+conda run -n r R CMD INSTALL cellAlign-master
+```
+
+Set `TCLOCK_RSCRIPT` to that environment's `Rscript` if it is not the one on
+your path.
+
+`compare_genes2genes.py` needs Python 3.10 and `anndata==0.10.8`:
+
+```bash
+conda create -y -n g2g --override-channels -c conda-forge python=3.10
+conda run -n g2g pip install genes2genes 'anndata==0.10.8'
+```
 
 ## Layout
 
-| Path | What it holds |
-|---|---|
-| `src/tclock/path.py` | the reference trajectory and the placement of samples on it |
-| `src/tclock/estimate.py` | paired differences, clustered intervals, exact sign-flip tests |
-| `src/tclock/departure.py` | the direction-based departure test and the corrected decomposition |
-| `src/tclock/calibrate.py` | calibration of pooled-screen profiles against matched control groups |
-| `tests/` | 36 tests covering the stated invariances, the permutation floors and the decomposition |
-| `scripts/` | one script per table, each fixing a seed so the tables reproduce exactly |
-| `results/` | the tables themselves, as committed |
+```
+src/tclock/    path.py        the reference path and placement
+               estimate.py    the paired shift, its exact test and its interval
+               departure.py   the direction test and the share along the path
+               calibrate.py   calibration for pooled screens
+tests/         40 unit tests
+scripts/       one script per table and figure of the paper
+results/       the tables those scripts wrote
+```
 
-## Reproducing the tables
+`figures/` and `tables/` are written when the figure and table scripts are run,
+and are not kept in the repository.
 
-Every script expects the published count matrices in a directory given by the `RAW` environment variable, downloads not included. The accessions are GSE266618, GSE272885, GSE305767, GSE209876, GSE165998, GSE231458, GSE168126, GSE263761 and GSE263759, all from the NCBI Gene Expression Omnibus. `scripts/compare_cellalign.py` additionally needs R with the cellAlign package, and `scripts/compare_genes2genes.py` needs Python 3.10 with `anndata==0.10.8`.
+## Licence
 
-## Citation
-
-Rahman A, Islam MT. Donor-level inference for perturbation effects measured along a transcriptional trajectory. Manuscript in preparation, 2026.
+MIT. See `LICENSE`.

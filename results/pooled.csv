@@ -1,3 +1,4 @@
-grouping,n_units,n_studies,pooled_fraction,ci_low,ci_high,tau2,i2_percent,all_same_direction,signflip_p,signflip_floor
-"CAR T knockouts, two studies",6,2,-0.0777,-0.4076,0.2521,0.0013,96.2,True,0.03125,0.03125
-All four studies,12,4,-0.0449,-0.1495,0.0598,0.00427,99.0,False,0.00928,0.00049
+timepoints,n_units,n_studies,units_behind,signflip_p,signflip_floor,mean_fraction,pooled_fraction,ci_low,ci_high,tau2,i2_percent
+all paired timepoints,6,2,6,0.03125,0.03125,-0.0337,-0.034,-0.1812,0.1133,0.000255,94.7
+after baseline,6,2,6,0.03125,0.03125,-0.0442,-0.0444,-0.2557,0.1669,0.00053,95.7
+late timepoints,6,2,6,0.03125,0.03125,-0.0772,-0.0777,-0.4076,0.2521,0.001297,96.2

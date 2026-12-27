@@ -1,4 +1,6 @@
 dataset,method,path_length,frac_path_query_behind,normalized_distance,implied_offset,implied_offset_median,unit,n_genes,num_pts,win_sz
+GSE266618 CD8 RHOG knockout,cellAlign,333,0.955,0.0272,-19.271,-13.266,hours,500,200,0.1
+GSE266618 CD4 RHOG knockout,cellAlign,324,0.8981,0.0237,-18.876,-13.266,hours,500,200,0.1
 GSE272885 NR4A1 knockout,cellAlign,377,0.8117,0.225,-10.111,-9.407,hours,500,200,0.1
 GSE272885 SOCS3 knockout,cellAlign,380,0.8211,0.1811,-10.056,-9.226,hours,500,200,0.1
 GSE272885 NR4A1+SOCS3 knockout,cellAlign,375,0.8773,0.2218,-10.653,-9.769,hours,500,200,0.1

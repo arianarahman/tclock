@@ -1,4 +1,4 @@
-"""Tests for the direction-based departure test.
+"""Tests of the direction test for a departure from the path.
 
 Author: Ariana Rahman
 """

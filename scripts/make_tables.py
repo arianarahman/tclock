@@ -1,0 +1,436 @@
+"""Write the LaTeX tables of the supplement from the result tables.
+
+Every number in the supplementary tables is read from the CSV files that the
+analysis scripts write, so nothing is retyped.
+
+Author: Ariana Rahman
+"""
+import os
+
+import pandas as pd
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RESULTS = os.environ.get("TCLOCK_RESULTS", os.path.join(HERE, "results"))
+OUT = os.environ.get("TCLOCK_TABLES", os.path.join(HERE, "tables"))
+
+NAMES = {
+    "GSE266618 CD8 RHOG knockout": "RHOG knockout, CD8",
+    "GSE266618 CD4 RHOG knockout": "RHOG knockout, CD4",
+    "GSE272885 NR4A1 knockout": "NR4A1 knockout",
+    "GSE272885 SOCS3 knockout": "SOCS3 knockout",
+    "GSE272885 NR4A1+SOCS3 knockout": "NR4A1 + SOCS3 knockout",
+    "GSE305767 motor neurons, GSK-J4": "GSK-J4",
+    "GSE209876 hepatocytes, Rab35 vs scrambled": "Rab35 vs scrambled siRNA",
+    "GSE209876 hepatocytes, scrambled vs mock": "Scrambled siRNA vs lipid only",
+    "GSE209876 hepatocytes, Rab35 vs mock": "Rab35 siRNA vs lipid only",
+    "GSE165998 monocytes, DMOG": "DMOG",
+    "GSE231458 CD4 T cells, oleic acid": "Oleic acid",
+    "GSE231458 CD4 T cells, oleic acid, with the unlisted donor":
+        "Oleic acid, ten donors",
+    "GSE168126 airway epithelium, NICD3": "NICD3",
+}
+ORDER = list(NAMES)
+FILES = {
+    "GSE266618": ("GSE266618\\_counts.csv.gz", 3),
+    "GSE272885": ("GSE272885\\_02a\\_dkotrna\\_txcounts.txt.gz", 6),
+    "GSE305767": ("GSE305767\\_allSample\\_raw\\_counts.txt.gz", 6),
+    "GSE209876": ("GSE209876\\_RAW.tar", 9),
+    "GSE165998": ("GSE165998\\_Raw\\_counts\\_matrix.txt.gz", 7),
+    "GSE231458": ("GSE231458\\_all\\_samples.fragments\\_per\\_gene.txt.gz", 9),
+    "GSE168126": ("GSE168126\\_Raw\\_counts\\_matrix.txt.gz", 6),
+}
+
+
+def read(name):
+    return pd.read_csv(os.path.join(RESULTS, name))
+
+
+def num(x, nd=2, plus=False):
+    """A number in math mode, so that the minus sign is a minus sign."""
+    if pd.isna(x):
+        return "--"
+    s = f"{x:+.{nd}f}" if plus else f"{x:.{nd}f}"
+    if float(s) == 0 and s.startswith(("-", "+")) and not plus:
+        s = s[1:]
+    return f"${s}$"
+
+
+def interval(r, nd=2, low="ci_low", high="ci_high", est="shift"):
+    return (f"{num(r[est], nd, True)} [{num(r[low], nd, True)}, "
+            f"{num(r[high], nd, True)}]")
+
+
+def pval(p):
+    if pd.isna(p):
+        return "--"
+    if p >= 0.095:
+        return f"{p:.2f}"
+    if p >= 0.001:
+        return f"{p:.3f}" if p >= 0.01 else f"{p:.4f}"
+    mant, exp = f"{p:.1e}".split("e")
+    return f"${mant}\\times10^{{{int(exp)}}}$"
+
+
+def write(name, spec, header, rows, note=None, size="\\footnotesize",
+          colsep="3.5pt"):
+    lines = [size + "\\sffamily", f"\\setlength{{\\tabcolsep}}{{{colsep}}}",
+             f"\\begin{{tabular}}{{{spec}}}", "\\toprule", header + "\\\\",
+             "\\midrule"]
+    rule = ("\\addlinespace", "\\midrule", "\\cmidrule")
+    lines += [r if r.startswith(rule) else r + "\\\\" for r in rows]
+    lines += ["\\bottomrule", "\\end{tabular}"]
+    if note:
+        lines += ["", "\\vspace{2pt}", "{\\footnotesize\\sffamily " + note + "}"]
+    with open(os.path.join(OUT, name + ".tex"), "w") as f:
+        f.write("\n".join(lines) + "\n")
+    print("wrote", name)
+
+
+def datasets():
+    d = read("datasets.csv").set_index("dataset")
+    rows = []
+    for k in ORDER:
+        if k not in d.index:
+            continue
+        r = d.loc[k]
+        f, m = FILES[r.accession]
+        unit = "h" if r.time_unit == "hours" else "d"
+        rows.append(" & ".join([
+            NAMES[k], r.accession, f"\\texttt{{{f}}}", str(r.samples),
+            str(r.units), f"{r.reference_timepoints} {unit}",
+            f"{r.paired_timepoints} {unit}", str(m), f"{r.genes_kept:,}"]))
+    write("s1_datasets", "@{}llp{63mm}rrllrr@{}",
+          "Comparison & Series & Supplementary file used & Samples & Units & "
+          "Reference times & Paired times & $m$ & Features",
+          rows, colsep="2.6pt")
+
+
+def estimates():
+    e = read("estimates.csv")
+    e = e[(e.statistic == "position") & (e.units == "donor")]
+
+    def cell(k, ref, rule, genes):
+        r = e[(e.dataset == k) & (e.reference == ref) & (e.timepoints == rule)
+              & (e.n_genes == genes)]
+        if not len(r):
+            return "--"
+        r = r.iloc[0]
+        nd = 2
+        return interval(r, nd)
+
+    rows = []
+    for k in ORDER:
+        if k not in set(e.dataset):
+            continue
+        unit = e[e.dataset == k].time_unit.iloc[0]
+        rows.append(" & ".join([
+            NAMES[k] + (" (h)" if unit == "hours" else " (d)"),
+            cell(k, "pooled", "all paired timepoints", 2000),
+            cell(k, "pooled", "after baseline", 2000),
+            cell(k, "pooled", "late timepoints", 2000),
+            cell(k, "control", "all paired timepoints", 2000),
+            cell(k, "pooled", "all paired timepoints", 200),
+            cell(k, "pooled", "all paired timepoints", 500),
+            cell(k, "pooled", "all paired timepoints", 5000)]))
+    write("s3_sensitivity", "@{}llllllll@{}",
+          "Comparison & Primary & After baseline & Later timepoints & "
+          "Control-only reference & 200 genes & 500 genes & 5000 genes",
+          rows)
+
+    p = e[(e.reference == "pooled") & (e.timepoints == "all paired timepoints")
+          & (e.n_genes == 2000)].set_index("dataset")
+    rows = []
+    for k in ORDER:
+        if k not in p.index:
+            continue
+        r = p.loc[k]
+        rows.append(" & ".join([
+            NAMES[k], "h" if r.time_unit == "hours" else "d",
+            interval(r), num(100 * r["shift"] / r.span, 1, True),
+            f"{int(r.same_direction)}/{int(r.n_pairs)}", str(int(r.n_units)),
+            pval(r.p_value), pval(r.p_floor)]))
+    write("s2_primary", "@{}lllrrrrr@{}",
+          "Comparison & Unit & Shift [95\\% interval] & \\% of span & "
+          "Pairs & Units & Exact $P$ & Floor", rows)
+
+
+def per_timepoint():
+    d = read("per_timepoint.csv")
+    rows = []
+    for k in ORDER:
+        g = d[d.dataset == k]
+        if k.endswith("unlisted donor") or not len(g):
+            continue
+        for i, r in enumerate(g.itertuples()):
+            rows.append(" & ".join([
+                NAMES[k] if i == 0 else "",
+                f"{r.time:g} {'h' if r.time_unit == 'hours' else 'd'}",
+                num(r.control_position), num(r.treated_position),
+                num(r.mean_difference, 2, True), num(r.sd),
+                f"{int(r.same_direction_as_mean)}/{int(r.n_units)}",
+                num(r.at_an_end)]))
+        rows.append("\\addlinespace[2pt]")
+    write("s8_per_timepoint", "@{}llrrrrrr@{}",
+          "Comparison & Timepoint & Control & Perturbed & Difference & SD & "
+          "Same sign & At an end", rows[:-1])
+
+
+def read_depth():
+    d = read("read_depth.csv")
+    rows = []
+    for rule in ("all paired timepoints", "late timepoints"):
+        g = d[d.timepoints == rule]
+        for i, r in enumerate(g.itertuples()):
+            rows.append(" & ".join([
+                ("Every paired timepoint" if rule.startswith("all")
+                 else "72 and 168 h") if i == 0 else "",
+                f"{r.median_reads / 1e6:.2f}", str(r.draws),
+                f"{num(r.shift, 2, True)} [{num(r.ci_low, 2, True)}, "
+                f"{num(r.ci_high, 2, True)}]",
+                f"{int(r.intervals_excluding_zero)}/{int(r.draws)}"]))
+        rows.append("\\addlinespace[2pt]")
+    write("s9_read_depth", "@{}lrrlr@{}",
+          "Pairs & Median reads (millions) & Draws & "
+          "Mean shift [mean interval] (h) & Intervals excluding zero",
+          rows[:-1])
+
+
+def donor_correlation():
+    d = read("donor_correlation.csv")
+    rows = [" & ".join([NAMES[r.dataset], str(r.n_donors), str(r.n_pairs),
+                        num(r.intraclass_correlation, 2, True),
+                        pval(r.permutation_p), num(r.width_pairs_as_units),
+                        num(r.width_donor_as_unit)]) for r in d.itertuples()]
+    write("s5_donor_correlation", "@{}lrrrrrr@{}",
+          "Comparison & Donors & Pairs & ICC & Permutation $P$ & "
+          "Width, pairs as units & Width, donor as unit", rows)
+
+
+def coverage():
+    d = read("coverage_sweep.csv")
+    rows = []
+    for (shift, n), g in d.groupby(["true_shift", "n_donors"], sort=False):
+        for i, r in enumerate(g.itertuples()):
+            rows.append(" & ".join([
+                f"{num(shift, 0)} h, {n} donors" if i == 0 else "",
+                f"{r.donor_spread_h:g}", num(r.intraclass_correlation),
+                num(r.target, 2, True),
+                num(r.coverage_donor_as_unit, 3),
+                num(r.coverage_pairs_as_units, 3),
+                num(r.coverage_pairs_percentile, 3),
+                num(r.coverage_pairs_bca, 3),
+                num(r.coverage_pairs_permutation, 3),
+                num(r.width_donor_as_unit), num(r.width_pairs_as_units),
+                num(r.signflip_rejects_donor_as_unit, 3),
+                num(r.signflip_rejects_pairs_as_units, 3)]))
+        rows.append("\\addlinespace[2pt]")
+    write("s4_coverage", "@{}lrrrrrrrrrrrr@{}",
+          "Shift, donors & $\\tau$ (h) & ICC & Target (h) & "
+          "\\multicolumn{5}{c}{Coverage of the 95\\% interval} & "
+          "\\multicolumn{2}{c}{Mean width (h)} & "
+          "\\multicolumn{2}{c}{Sign-flip $P\\le0.05$}\\\\\n"
+          "\\cmidrule(lr){5-9}\\cmidrule(lr){10-11}\\cmidrule(l){12-13}\n"
+          " & & & & Donor, $t$ & Pair, $t$ & Pair, perc. & Pair, BCa & "
+          "Pair, inv. & Donor & Pair & Donor & Pair", rows[:-1])
+
+
+def recovery():
+    d = read("recovery.csv")
+    labels = ["24 h", "72 h", "168 h", "240 h", "after 0 h"]
+    rows = []
+    for ref, name in (("pooled", "Both arms pooled"), ("control", "Control arm only")):
+        for i, (shift, g) in enumerate(d[d.reference == ref].groupby(
+                "true_shift", sort=False)):
+            g = g.set_index("pairs_at")
+            cells = [name if i == 0 else "", num(shift, 0)]
+            for lab in labels:
+                cells.append(f"{num(g.loc[lab].estimated, 1, True)} "
+                             f"({100 * g.loc[lab].recovered:.0f}\\%)")
+            cells.append(f"{100 * g.loc['after 0 h'].on_a_timepoint:.0f}\\%")
+            rows.append(" & ".join(cells))
+        rows.append("\\addlinespace[2pt]")
+    write("s6_recovery", "@{}lrrrrrrr@{}",
+          "Reference & True shift (h) & At 24 h & At 72 h & At 168 h & "
+          "At 240 h & All four & On a timepoint", rows[:-1])
+
+    d = read("timepoint_spacing.csv")
+    rows = []
+    for name, g in d.groupby("reference_times", sort=False):
+        g = g.set_index("n_donors")
+        rows.append(" & ".join(
+            [name + " h", g.pairs_at.iloc[0] + " h"]
+            + [f"{num(g.loc[n].estimated, 1, True)} "
+               f"({100 * g.loc[n].recovered:.0f}\\%)" for n in (3, 6)]
+            + [f"{100 * g.loc[n].interval_excludes_zero:.0f}\\%" for n in (3, 6)]
+            + [f"{100 * g.loc[n].on_a_timepoint:.0f}\\%" for n in (3, 6)]))
+    write("s7_spacing", "@{}llrrrrrr@{}",
+          "Reference timepoints & Pairs at & "
+          "\\multicolumn{2}{c}{Estimate (h), share recovered} & "
+          "\\multicolumn{2}{c}{Interval excludes zero} & "
+          "\\multicolumn{2}{c}{Samples on a timepoint}\\\\\n"
+          "\\cmidrule(lr){3-4}\\cmidrule(lr){5-6}\\cmidrule(l){7-8}\n"
+          " & & 3 donors & 6 donors & 3 donors & 6 donors & 3 donors & 6 donors",
+          rows)
+
+
+def departure():
+    d = read("departure_benchmark.csv")
+    label = {"identical arms": "Identical arms",
+             "timing differs by donor": "Donors differ in timing, no shift on average",
+             "delay": "Delay of 12 h",
+             "delay, unsampled bend": "Delay of 12 h along an unsampled bend",
+             "departure 0.1": "Departure of 0.1",
+             "departure 0.2": "Departure of 0.2",
+             "delay and departure": "Delay of 12 h and departure of 0.2"}
+    rows = []
+    for case in label:
+        g = d[d.case == case].set_index("reference")
+        rows.append(" & ".join(
+            [label[case]]
+            + [num(g.loc[r].mean_residual_difference, 4, True)
+               for r in ("pooled", "control")]
+            + [num(g.loc[r].residual_test_rate, 3) for r in ("pooled", "control")]
+            + [num(g.loc[r].mean_alignment, 3, True)
+               for r in ("pooled", "control")]
+            + [num(g.loc[r].alignment_test_rate, 3)
+               for r in ("pooled", "control")]))
+    write("s10_departure_sim", "@{}lrrrrrrrr@{}",
+          "Simulated situation & \\multicolumn{2}{c}{Distance difference} & "
+          "\\multicolumn{2}{c}{Distance test rejects} & "
+          "\\multicolumn{2}{c}{Agreement $A$} & "
+          "\\multicolumn{2}{c}{Direction test rejects}\\\\\n"
+          "\\cmidrule(lr){2-3}\\cmidrule(lr){4-5}\\cmidrule(lr){6-7}"
+          "\\cmidrule(l){8-9}\n"
+          " & Pooled & Control & Pooled & Control & Pooled & Control & Pooled "
+          "& Control", rows)
+
+    d = read("departure.csv")
+    rows = []
+    for k in ORDER:
+        g = d[d.dataset == k].set_index("reference")
+        if not len(g):
+            continue
+        cells = [NAMES[k], str(int(g.loc["pooled"].n_units))]
+        for ref in ("pooled", "control"):
+            r = g.loc[ref]
+            cells += [f"{num(r.residual_difference, 3, True)} "
+                      f"[{num(r.residual_ci_low, 3, True)}, "
+                      f"{num(r.residual_ci_high, 3, True)}]", pval(r.residual_p)]
+        for ref in ("pooled", "control"):
+            r = g.loc[ref]
+            cells += [num(r.alignment, 3, True), pval(r.alignment_p)]
+        r = g.loc["pooled"]
+        cells += [num(r.along_path_fraction, 3), num(r.along_enrichment, 1)]
+        rows.append(" & ".join(cells))
+    write("s11_departure_real", "@{}lrlrlrrrrrrr@{}",
+          "Comparison & Units & \\multicolumn{2}{c}{Distance difference, pooled} "
+          "& \\multicolumn{2}{c}{Distance difference, control-only} & "
+          "\\multicolumn{2}{c}{$A$, pooled} & "
+          "\\multicolumn{2}{c}{$A$, control-only} & "
+          "\\multicolumn{2}{c}{Along the path}\\\\\n"
+          "\\cmidrule(lr){3-4}\\cmidrule(lr){5-6}\\cmidrule(lr){7-8}"
+          "\\cmidrule(lr){9-10}\\cmidrule(l){11-12}\n"
+          " & & Mean [95\\% interval] & $P$ & Mean [95\\% interval] & $P$ & "
+          "$A$ & $P$ & $A$ & $P$ & Share & Fold", rows)
+
+
+def alignment_methods():
+    c = read("cellalign_comparison.csv")
+    names = {"GSE266618 CD8 RHOG knockout": "RHOG knockout, CD8",
+             "GSE266618 CD4 RHOG knockout": "RHOG knockout, CD4",
+             "GSE272885 NR4A1 knockout": "NR4A1 knockout",
+             "GSE272885 SOCS3 knockout": "SOCS3 knockout",
+             "GSE272885 NR4A1+SOCS3 knockout": "NR4A1 + SOCS3 knockout",
+             "GSE165998 DMOG monocytes": "DMOG"}
+    e = read("estimates.csv")
+    e = e[(e.statistic == "position") & (e.units == "donor")
+          & (e.reference == "pooled") & (e.n_genes == 2000)
+          & (e.timepoints == "all paired timepoints")].set_index("dataset")
+    key = {"GSE165998 DMOG monocytes": "GSE165998 monocytes, DMOG"}
+    rows = []
+    for r in c.itertuples():
+        t = e.loc[key.get(r.dataset, r.dataset)]
+        rows.append(" & ".join([
+            names[r.dataset], num(r.implied_offset, 1, True),
+            num(r.implied_offset_median, 1, True),
+            f"{100 * r.frac_path_query_behind:.0f}\\%", interval(t, 1)]))
+    write("s12_cellalign", "@{}lrrrl@{}",
+          "Comparison & cellAlign offset, mean (h) & Median (h) & "
+          "Matched points behind & tclock shift [95\\% interval] (h)", rows)
+
+    study = {"GSE266618": "GSE266618, CD8", "GSE272885": "GSE272885",
+             "GSE165998": "GSE165998"}
+    nulls = read("cellalign_nulls.csv")
+    rows, last = [], None
+    for r in nulls.itertuples():
+        acc = r.dataset.split()[0]
+        who = r.dataset.split(" vs ")[0].replace(acc, "").strip()
+        who = who.replace("CD8 ", "").replace("CD4 ", "")
+        name = study.get(acc, acc)
+        if "CD4" in r.dataset:
+            name = "GSE266618, CD4"
+        if last is not None and name != last:
+            rows.append("\\addlinespace[2pt]")
+        rows.append(" & ".join([name if name != last else "",
+                                who[0].upper() + who[1:],
+                                num(r.implied_offset, 1, True),
+                                num(r.implied_offset_median, 1, True),
+                                f"{100 * r.frac_path_query_behind:.0f}\\%"]))
+        last = name
+    write("s12b_cellalign_nulls", "@{}llrrr@{}",
+          "Study & Query & Offset, mean (h) & Median (h) & Matched points behind",
+          rows)
+
+    g = read("genes2genes_comparison.csv")
+    rows = [" & ".join([names.get(r.dataset, r.dataset), str(int(r.matches)),
+                        str(int(r.insertions)), str(int(r.deletions)),
+                        num(r.implied_offset, 1), f"{r.pct_genes_perfect_match:.0f}\\%"])
+            for r in g.itertuples()]
+    write("s12c_genes2genes", "@{}lrrrrr@{}",
+          "Comparison & Matched bins & Insertions & Deletions & Offset (h) & "
+          "Genes matched at every bin", rows)
+
+
+def screen():
+    s = read("screen_scores.csv")
+    pub = read("screen_published_sets.csv").set_index("target")
+    s = s.set_index("target") if "target" in s.columns else s.set_index(s.columns[0])
+    s["absr"] = s.Z_residual.abs()
+    top = pd.concat([s.sort_values("Z_position").head(8),
+                     s.sort_values("Z_position").tail(4)])
+    rows = []
+    for t, r in top.iterrows():
+        rec = pub.recognised_24h.get(t, False) if t in pub.index else False
+        rows.append(" & ".join([
+            f"\\textit{{{t}}}", str(int(r.lanes)), f"{r.cells:.0f}",
+            num(r.raw_shift, 1, True), num(r.Z_position, 2, True),
+            pval(r.q_position), num(r.Z_residual, 1, True), pval(r.q_residual),
+            "yes" if bool(rec) else "no"]))
+    rows.insert(8, "\\addlinespace[2pt]")
+    write("s13_screen", "@{}lrrrrrrrl@{}",
+          "Knockout & Lanes & Mean cells & Raw shift (h) & Position $Z$ & "
+          "FDR & Residual $Z$ & FDR & Recognised at 24 h", rows)
+
+    v = read("screen_vs_published.csv")
+    rows = []
+    for r in v.itertuples():
+        rows.append(" & ".join([
+            r.score.capitalize(), r.comparison[0].upper() + r.comparison[1:],
+            str(r.n_in), str(r.n_out) if r.n_out else "--",
+            num(r.median_in, 2), num(r.median_out, 2),
+            ("Spearman $\\rho$ " + num(r.value, 2)) if "Spearman" in r.statistic
+            else "Mann--Whitney, one-sided", pval(r.p_value)]))
+    write("s14_screen_published", "@{}lp{58mm}rrrrlr@{}",
+          "Score & Comparison & $n$ in & $n$ out & Median in & Median out & "
+          "Statistic & $P$", rows)
+
+
+if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True)
+    import sys
+    todo = sys.argv[1:] or ["datasets", "estimates", "coverage",
+                            "donor_correlation", "recovery", "per_timepoint",
+                            "read_depth", "departure", "alignment_methods",
+                            "screen"]
+    for name in todo:
+        globals()[name]()

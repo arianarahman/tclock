@@ -1,4 +1,8 @@
-"""Paired estimation, exact permutation, and bootstrap intervals.
+"""The paired shift: its estimate, its exact sign-flip test and its interval.
+
+The differences between matched samples are averaged within each independent
+unit, usually the donor, and the test and the interval are computed on the
+units.
 
 Author: Ariana Rahman
 """
@@ -101,11 +105,9 @@ def bootstrap_ci(differences, level: float = 0.95, n_boot: int = 10_000,
                  seed: int = DEFAULT_SEED):
     """Percentile bootstrap interval for the mean paired difference.
 
-    Pairs are resampled with replacement, which is the right unit because the
-    pairing is what makes the differences exchangeable. With very few pairs the
-    interval is coarse and slightly narrow: at six pairs there are only 6**6
-    distinct resamples and about 1.5% of them repeat a single pair six times.
-    Quote it with the number of pairs beside it.
+    The differences are resampled with replacement. With very few of them the
+    interval is coarse and slightly narrow: at six there are only 6**6 distinct
+    resamples. Quote it with the number of differences beside it.
     """
     d = np.asarray(differences, dtype=float)
     n = len(d)
@@ -119,8 +121,7 @@ def bootstrap_ci(differences, level: float = 0.95, n_boot: int = 10_000,
 def t_ci(differences, level: float = 0.95):
     """Student t interval on the paired differences.
 
-    Exact when the differences are normal, and in the sweep it is the only
-    interval of the four that reaches its nominal coverage at six pairs.
+    Exact when the differences are independent and normal.
     """
     from scipy import stats
     d = np.asarray(differences, dtype=float)
@@ -222,31 +223,30 @@ CI_METHODS = {"percentile": bootstrap_ci, "bca": bca_ci, "t": t_ci,
 def estimate(treated, control, level: float = 0.95, n_boot: int = 10_000,
              seed: int = DEFAULT_SEED, ci_method: str = "t",
              cluster=None) -> PairedResult:
-    """Shift, permutation p value, and bootstrap interval for matched pairs.
+    """Shift, exact sign-flip p value and interval for matched pairs.
 
     ``treated`` and ``control`` are positions (or residuals) of samples matched
     one to one on everything but the perturbation.
 
     ``cluster`` gives the independent unit behind each pair, usually the donor
     or the biological replicate. **Pass it whenever one donor contributes
-    several pairs.** Pairs from one donor share that donor's response to the
-    perturbation, so treating them as independent understates the variance: in
-    simulation, fifteen pairs from three donors give an interval that covers
-    the truth 79 to 83 per cent of the time whatever interval method is used,
-    and clustering is what fixes it rather than a better interval. With
-    ``cluster`` the differences are averaged within each unit first, and the
-    test, the interval and the p floor all use the number of units.
+    several pairs.** Pairs from one donor can share that donor's response to
+    the perturbation, and treating them as independent then understates the
+    variance: in the simulations of the paper a sign-flip test on pairs
+    rejected a true null in 6 to 34 per cent of experiments as the correlation
+    within donors rose from zero to about 0.6, whatever interval method was
+    used, while the test on donors kept its level. With ``cluster`` the
+    differences are averaged within each unit first, and the test, the interval
+    and the p floor all use the number of units.
 
-    The honest consequence is uncomfortable and belongs in any write-up: three
-    donors are three units, the sign-flip floor at three units is 0.25, and no
-    permutation test on three donors can support a claim about donors in
-    general. Without ``cluster`` the p value is a statement about the sampled
-    donor-timepoint pairs only.
+    The consequence belongs in any report: three donors are three units, the
+    sign-flip floor at three units is 0.25, and no permutation test on three
+    donors can go below it. Without ``cluster`` the p value is a statement
+    about the sampled donor-timepoint pairs only.
 
     ``ci_method`` is one of ``t`` (the default), ``permutation`` (inverts the
     sign-flip test, exact but infinite below six units), ``bca``, or
-    ``percentile``. The percentile bootstrap is kept for comparison only; it is
-    the narrowest and the one that undercovers most.
+    ``percentile``. The bootstrap intervals are kept for comparison.
     """
     treated = np.asarray(treated, dtype=float)
     control = np.asarray(control, dtype=float)

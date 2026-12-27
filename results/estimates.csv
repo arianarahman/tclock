@@ -1,0 +1,481 @@
+dataset,accession,reference,timepoints,pair_times,statistic,units,n_genes,time_unit,span,shift,ci_low,ci_high,n_pairs,n_units,same_direction,p_value,p_floor
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,donor,2000,hours,240.0,-5.312,-9.8854,-0.7386,15,3,12,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,pair,2000,hours,240.0,-5.312,-9.5019,-1.1221,15,15,12,0.000488,6.1e-05
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,donor,2000,hours,240.0,-0.0056,-0.142,0.1308,15,3,7,1.0,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,pair,2000,hours,240.0,-0.0056,-0.0733,0.0621,15,15,7,0.954285,6.1e-05
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,donor,2000,hours,240.0,-6.62,-12.2962,-0.9438,12,3,10,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,pair,2000,hours,240.0,-6.62,-11.6839,-1.5561,12,12,10,0.001953,0.000488
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,donor,2000,hours,240.0,-0.0035,-0.1717,0.1647,12,3,4,1.0,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,pair,2000,hours,240.0,-0.0035,-0.091,0.084,12,12,4,0.978027,0.000488
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,donor,2000,hours,240.0,-12.3,-21.4139,-3.1861,6,3,6,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,pair,2000,hours,240.0,-12.3,-20.4776,-4.1224,6,6,6,0.03125,0.03125
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,donor,2000,hours,240.0,-0.0409,-0.3881,0.3063,6,3,2,0.75,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,pair,2000,hours,240.0,-0.0409,-0.2411,0.1594,6,6,2,0.875,0.03125
+GSE266618 CD8 RHOG knockout,GSE266618,control,all paired timepoints,"0, 24, 72, 168, 240",position,donor,2000,hours,240.0,-5.416,-7.1194,-3.7126,15,3,11,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,control,all paired timepoints,"0, 24, 72, 168, 240",position,pair,2000,hours,240.0,-5.416,-9.7598,-1.0722,15,15,11,0.000977,6.1e-05
+GSE266618 CD8 RHOG knockout,GSE266618,control,all paired timepoints,"0, 24, 72, 168, 240",residual,donor,2000,hours,240.0,0.0258,-0.0995,0.1511,15,3,13,0.5,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,control,all paired timepoints,"0, 24, 72, 168, 240",residual,pair,2000,hours,240.0,0.0258,-0.0322,0.0838,15,15,13,0.400574,6.1e-05
+GSE266618 CD8 RHOG knockout,GSE266618,control,after baseline,"24, 72, 168, 240",position,donor,2000,hours,240.0,-6.75,-8.8749,-4.6251,12,3,10,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,control,after baseline,"24, 72, 168, 240",position,pair,2000,hours,240.0,-6.75,-12.0123,-1.4877,12,12,10,0.001953,0.000488
+GSE266618 CD8 RHOG knockout,GSE266618,control,after baseline,"24, 72, 168, 240",residual,donor,2000,hours,240.0,0.0319,-0.1269,0.1907,12,3,11,0.5,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,control,after baseline,"24, 72, 168, 240",residual,pair,2000,hours,240.0,0.0319,-0.0426,0.1064,12,12,11,0.405762,0.000488
+GSE266618 CD8 RHOG knockout,GSE266618,control,late timepoints,"72, 168",position,donor,2000,hours,240.0,-12.54,-15.0027,-10.0773,6,3,6,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,control,late timepoints,"72, 168",position,pair,2000,hours,240.0,-12.54,-21.2749,-3.8051,6,6,6,0.03125,0.03125
+GSE266618 CD8 RHOG knockout,GSE266618,control,late timepoints,"72, 168",residual,donor,2000,hours,240.0,0.0189,-0.2863,0.3241,6,3,5,1.0,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,control,late timepoints,"72, 168",residual,pair,2000,hours,240.0,0.0189,-0.1575,0.1953,6,6,5,0.84375,0.03125
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,donor,200,hours,240.0,-4.008,-7.0544,-0.9616,15,3,8,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,pair,200,hours,240.0,-4.008,-7.434,-0.582,15,15,8,0.012695,6.1e-05
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,donor,200,hours,240.0,-0.0078,-0.1649,0.1493,15,3,7,1.0,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,pair,200,hours,240.0,-0.0078,-0.0832,0.0676,15,15,7,0.957703,6.1e-05
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,donor,200,hours,240.0,-5.03,-8.8811,-1.1789,12,3,8,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,pair,200,hours,240.0,-5.03,-9.1969,-0.8631,12,12,8,0.011719,0.000488
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,donor,200,hours,240.0,-0.0025,-0.1954,0.1905,12,3,4,1.0,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,pair,200,hours,240.0,-0.0025,-0.0997,0.0948,12,12,4,0.993652,0.000488
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,donor,200,hours,240.0,-9.86,-16.4356,-3.2844,6,3,6,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,pair,200,hours,240.0,-9.86,-16.318,-3.402,6,6,6,0.03125,0.03125
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,donor,200,hours,240.0,-0.0386,-0.4154,0.3382,6,3,2,0.75,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,pair,200,hours,240.0,-0.0386,-0.2661,0.1889,6,6,2,0.9375,0.03125
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,donor,500,hours,240.0,-5.184,-9.9345,-0.4335,15,3,9,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,pair,500,hours,240.0,-5.184,-9.3404,-1.0276,15,15,9,0.003906,6.1e-05
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,donor,500,hours,240.0,-0.007,-0.149,0.1349,15,3,7,1.0,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,pair,500,hours,240.0,-0.007,-0.0787,0.0647,15,15,7,0.953125,6.1e-05
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,donor,500,hours,240.0,-6.48,-12.4181,-0.5419,12,3,9,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,pair,500,hours,240.0,-6.48,-11.5044,-1.4556,12,12,9,0.003906,0.000488
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,donor,500,hours,240.0,-0.0031,-0.1782,0.172,12,3,4,1.0,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,pair,500,hours,240.0,-0.0031,-0.0957,0.0894,12,12,4,0.987793,0.000488
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,donor,500,hours,240.0,-12.04,-21.3771,-2.7029,6,3,6,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,pair,500,hours,240.0,-12.04,-20.1993,-3.8807,6,6,6,0.03125,0.03125
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,donor,500,hours,240.0,-0.0387,-0.3998,0.3223,6,3,2,0.75,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,pair,500,hours,240.0,-0.0387,-0.2531,0.1757,6,6,2,0.9375,0.03125
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,donor,5000,hours,240.0,-4.864,-8.3313,-1.3967,15,3,11,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,pair,5000,hours,240.0,-4.864,-8.8547,-0.8733,15,15,11,0.003418,6.1e-05
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,donor,5000,hours,240.0,-0.0051,-0.1293,0.1192,15,3,5,1.0,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,pair,5000,hours,240.0,-0.0051,-0.0673,0.0572,15,15,5,0.946289,6.1e-05
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,donor,5000,hours,240.0,-6.05,-10.3111,-1.7889,12,3,9,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,pair,5000,hours,240.0,-6.05,-10.9062,-1.1938,12,12,9,0.005859,0.000488
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,donor,5000,hours,240.0,-0.0027,-0.156,0.1507,12,3,3,1.0,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,pair,5000,hours,240.0,-0.0027,-0.083,0.0777,12,12,3,0.983887,0.000488
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,donor,5000,hours,240.0,-11.56,-18.0232,-5.0968,6,3,6,0.25,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,pair,5000,hours,240.0,-11.56,-19.3224,-3.7976,6,6,6,0.03125,0.03125
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,donor,5000,hours,240.0,-0.0393,-0.3607,0.2821,6,3,2,0.75,0.25
+GSE266618 CD8 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,pair,5000,hours,240.0,-0.0393,-0.2209,0.1422,6,6,2,0.875,0.03125
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,donor,2000,hours,240.0,-4.736,-8.2964,-1.1756,15,3,10,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,pair,2000,hours,240.0,-4.736,-8.3838,-1.0882,15,15,10,0.003906,6.1e-05
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,donor,2000,hours,240.0,0.0162,-0.096,0.1285,15,3,9,1.0,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,pair,2000,hours,240.0,0.0162,-0.0194,0.0519,15,15,9,0.351868,6.1e-05
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,donor,2000,hours,240.0,-5.86,-10.4117,-1.3083,12,3,8,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,pair,2000,hours,240.0,-5.86,-10.2768,-1.4432,12,12,8,0.007812,0.000488
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,donor,2000,hours,240.0,0.0292,-0.0885,0.1469,12,3,8,0.5,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,pair,2000,hours,240.0,0.0292,-0.008,0.0665,12,12,8,0.116699,0.000488
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,donor,2000,hours,240.0,-10.82,-21.4791,-0.1609,6,3,6,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,pair,2000,hours,240.0,-10.82,-17.8363,-3.8037,6,6,6,0.03125,0.03125
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,donor,2000,hours,240.0,0.0379,-0.161,0.2368,6,3,4,0.75,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,pair,2000,hours,240.0,0.0379,-0.0411,0.1169,6,6,4,0.34375,0.03125
+GSE266618 CD4 RHOG knockout,GSE266618,control,all paired timepoints,"0, 24, 72, 168, 240",position,donor,2000,hours,240.0,-4.168,-6.151,-2.185,15,3,10,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,control,all paired timepoints,"0, 24, 72, 168, 240",position,pair,2000,hours,240.0,-4.168,-7.0892,-1.2468,15,15,10,0.004883,6.1e-05
+GSE266618 CD4 RHOG knockout,GSE266618,control,all paired timepoints,"0, 24, 72, 168, 240",residual,donor,2000,hours,240.0,0.0395,-0.0467,0.1256,15,3,13,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,control,all paired timepoints,"0, 24, 72, 168, 240",residual,pair,2000,hours,240.0,0.0395,0.0093,0.0697,15,15,13,0.011108,6.1e-05
+GSE266618 CD4 RHOG knockout,GSE266618,control,after baseline,"24, 72, 168, 240",position,donor,2000,hours,240.0,-5.13,-7.6693,-2.5907,12,3,8,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,control,after baseline,"24, 72, 168, 240",position,pair,2000,hours,240.0,-5.13,-8.6305,-1.6295,12,12,8,0.007812,0.000488
+GSE266618 CD4 RHOG knockout,GSE266618,control,after baseline,"24, 72, 168, 240",residual,donor,2000,hours,240.0,0.0505,-0.0541,0.1551,12,3,11,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,control,after baseline,"24, 72, 168, 240",residual,pair,2000,hours,240.0,0.0505,0.0183,0.0827,12,12,11,0.003418,0.000488
+GSE266618 CD4 RHOG knockout,GSE266618,control,late timepoints,"72, 168",position,donor,2000,hours,240.0,-9.32,-15.9879,-2.6521,6,3,6,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,control,late timepoints,"72, 168",position,pair,2000,hours,240.0,-9.32,-14.1474,-4.4926,6,6,6,0.03125,0.03125
+GSE266618 CD4 RHOG knockout,GSE266618,control,late timepoints,"72, 168",residual,donor,2000,hours,240.0,0.0625,-0.1047,0.2297,6,3,5,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,control,late timepoints,"72, 168",residual,pair,2000,hours,240.0,0.0625,-0.0076,0.1327,6,6,5,0.0625,0.03125
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,donor,200,hours,240.0,-4.848,-9.2919,-0.4041,15,3,12,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,pair,200,hours,240.0,-4.848,-8.2937,-1.4023,15,15,12,0.000488,6.1e-05
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,donor,200,hours,240.0,0.0164,-0.0909,0.1238,15,3,9,1.0,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,pair,200,hours,240.0,0.0164,-0.0211,0.054,15,15,9,0.362427,6.1e-05
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,donor,200,hours,240.0,-6.05,-11.582,-0.518,12,3,11,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,pair,200,hours,240.0,-6.05,-10.1378,-1.9622,12,12,11,0.000977,0.000488
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,donor,200,hours,240.0,0.0305,-0.0883,0.1494,12,3,9,0.5,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,pair,200,hours,240.0,0.0305,-0.0094,0.0705,12,12,9,0.119629,0.000488
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,donor,200,hours,240.0,-10.08,-21.4517,1.2917,6,3,6,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,pair,200,hours,240.0,-10.08,-17.3697,-2.7903,6,6,6,0.03125,0.03125
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,donor,200,hours,240.0,0.0361,-0.1596,0.2317,6,3,5,0.75,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,pair,200,hours,240.0,0.0361,-0.0506,0.1227,6,6,5,0.28125,0.03125
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,donor,500,hours,240.0,-4.8,-7.9225,-1.6775,15,3,11,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,pair,500,hours,240.0,-4.8,-8.328,-1.272,15,15,11,0.004395,6.1e-05
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,donor,500,hours,240.0,0.0165,-0.08,0.1129,15,3,10,1.0,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,pair,500,hours,240.0,0.0165,-0.0181,0.051,15,15,10,0.325012,6.1e-05
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,donor,500,hours,240.0,-5.98,-9.9124,-2.0476,12,3,9,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,pair,500,hours,240.0,-5.98,-10.1975,-1.7625,12,12,9,0.005859,0.000488
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,donor,500,hours,240.0,0.029,-0.0765,0.1344,12,3,9,0.5,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,pair,500,hours,240.0,0.029,-0.0079,0.0658,12,12,9,0.113281,0.000488
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,donor,500,hours,240.0,-10.8,-20.3948,-1.2052,6,3,6,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,pair,500,hours,240.0,-10.8,-17.2075,-4.3925,6,6,6,0.03125,0.03125
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,donor,500,hours,240.0,0.0351,-0.1544,0.2246,6,3,5,0.75,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,pair,500,hours,240.0,0.0351,-0.0443,0.1145,6,6,5,0.28125,0.03125
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,donor,5000,hours,240.0,-4.472,-8.0518,-0.8922,15,3,10,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",position,pair,5000,hours,240.0,-4.472,-8.0929,-0.8511,15,15,10,0.00293,6.1e-05
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,donor,5000,hours,240.0,0.0154,-0.0978,0.1287,15,3,9,1.0,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,all paired timepoints,"0, 24, 72, 168, 240",residual,pair,5000,hours,240.0,0.0154,-0.0206,0.0515,15,15,9,0.390076,6.1e-05
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,donor,5000,hours,240.0,-5.5,-10.0833,-0.9167,12,3,8,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",position,pair,5000,hours,240.0,-5.5,-9.9305,-1.0695,12,12,8,0.007812,0.000488
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,donor,5000,hours,240.0,0.0285,-0.0876,0.1445,12,3,8,0.5,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,after baseline,"24, 72, 168, 240",residual,pair,5000,hours,240.0,0.0285,-0.0094,0.0663,12,12,8,0.131836,0.000488
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,donor,5000,hours,240.0,-10.28,-20.8197,0.2597,6,3,6,0.25,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",position,pair,5000,hours,240.0,-10.28,-17.7399,-2.8201,6,6,6,0.03125,0.03125
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,donor,5000,hours,240.0,0.038,-0.1591,0.2352,6,3,4,1.0,0.25
+GSE266618 CD4 RHOG knockout,GSE266618,pooled,late timepoints,"72, 168",residual,pair,5000,hours,240.0,0.038,-0.0411,0.1171,6,6,4,0.40625,0.03125
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,2000,hours,72.0,-2.2744,-3.7381,-0.8107,12,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,2000,hours,72.0,-2.2744,-4.7867,0.238,12,12,6,0.070312,0.000488
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,2000,hours,72.0,-0.0117,-0.0724,0.049,12,3,8,0.5,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,2000,hours,72.0,-0.0117,-0.0519,0.0285,12,12,8,0.540527,0.000488
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,2000,hours,72.0,-3.1225,-5.1262,-1.1188,9,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,2000,hours,72.0,-3.1225,-6.406,0.161,9,9,6,0.066406,0.003906
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,2000,hours,72.0,-0.0356,-0.1322,0.061,9,3,8,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,2000,hours,72.0,-0.0356,-0.0737,0.0024,9,9,8,0.035156,0.003906
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,2000,hours,72.0,-5.5013,-8.1849,-2.8176,6,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,2000,hours,72.0,-5.5013,-8.614,-2.3885,6,6,6,0.03125,0.03125
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,2000,hours,72.0,-0.0309,-0.1265,0.0647,6,3,5,0.5,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,2000,hours,72.0,-0.0309,-0.0884,0.0267,6,6,5,0.15625,0.03125
+GSE272885 NR4A1 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",position,donor,2000,hours,72.0,-2.0162,-4.1901,0.1576,12,3,7,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",position,pair,2000,hours,72.0,-2.0162,-4.4621,0.4296,12,12,7,0.03125,0.000488
+GSE272885 NR4A1 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",residual,donor,2000,hours,72.0,0.1424,0.1027,0.1822,12,3,10,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",residual,pair,2000,hours,72.0,0.1424,0.0672,0.2176,12,12,10,0.001953,0.000488
+GSE272885 NR4A1 knockout,GSE272885,control,after baseline,"6, 24, 72",position,donor,2000,hours,72.0,-2.6883,-5.5868,0.2102,9,3,7,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,control,after baseline,"6, 24, 72",position,pair,2000,hours,72.0,-2.6883,-5.9804,0.6037,9,9,7,0.03125,0.003906
+GSE272885 NR4A1 knockout,GSE272885,control,after baseline,"6, 24, 72",residual,donor,2000,hours,72.0,0.1038,0.0283,0.1794,9,3,7,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,control,after baseline,"6, 24, 72",residual,pair,2000,hours,72.0,0.1038,0.0183,0.1893,9,9,7,0.015625,0.003906
+GSE272885 NR4A1 knockout,GSE272885,control,late timepoints,"24, 72",position,donor,2000,hours,72.0,-4.0012,-8.7246,0.7221,6,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,control,late timepoints,"24, 72",position,pair,2000,hours,72.0,-4.0012,-9.0454,1.0429,6,6,6,0.03125,0.03125
+GSE272885 NR4A1 knockout,GSE272885,control,late timepoints,"24, 72",residual,donor,2000,hours,72.0,0.1353,0.0697,0.2008,6,3,5,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,control,late timepoints,"24, 72",residual,pair,2000,hours,72.0,0.1353,0.0046,0.2659,6,6,5,0.0625,0.03125
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,200,hours,72.0,-3.6306,-5.208,-2.0533,12,3,7,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,200,hours,72.0,-3.6306,-6.7505,-0.5107,12,12,7,0.030762,0.000488
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,200,hours,72.0,-0.0236,-0.1002,0.053,12,3,8,0.5,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,200,hours,72.0,-0.0236,-0.0741,0.0269,12,12,8,0.333984,0.000488
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,200,hours,72.0,-4.9858,-7.0543,-2.9174,9,3,7,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,200,hours,72.0,-4.9858,-8.8197,-1.152,9,9,7,0.027344,0.003906
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,200,hours,72.0,-0.0263,-0.1423,0.0897,9,3,6,0.5,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,200,hours,72.0,-0.0263,-0.0858,0.0332,9,9,6,0.375,0.003906
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,200,hours,72.0,-7.755,-10.6084,-4.9016,6,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,200,hours,72.0,-7.755,-11.3972,-4.1128,6,6,6,0.03125,0.03125
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,200,hours,72.0,-0.0213,-0.1773,0.1348,6,3,3,0.75,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,200,hours,72.0,-0.0213,-0.1221,0.0796,6,6,3,0.71875,0.03125
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,500,hours,72.0,-3.3763,-5.428,-1.3245,12,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,500,hours,72.0,-3.3763,-6.4431,-0.3094,12,12,6,0.03125,0.000488
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,500,hours,72.0,-0.0273,-0.1318,0.0772,12,3,9,0.5,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,500,hours,72.0,-0.0273,-0.0774,0.0229,12,12,9,0.273926,0.000488
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,500,hours,72.0,-4.5842,-7.3712,-1.7972,9,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,500,hours,72.0,-4.5842,-8.4622,-0.7061,9,9,6,0.03125,0.003906
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,500,hours,72.0,-0.051,-0.2108,0.1089,9,3,8,0.5,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,500,hours,72.0,-0.051,-0.1081,0.0062,9,9,8,0.0625,0.003906
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,500,hours,72.0,-7.3575,-10.967,-3.748,6,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,500,hours,72.0,-7.3575,-11.1148,-3.6002,6,6,6,0.03125,0.03125
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,500,hours,72.0,-0.0455,-0.2128,0.1219,6,3,5,0.5,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,500,hours,72.0,-0.0455,-0.1337,0.0428,6,6,5,0.25,0.03125
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,5000,hours,72.0,-1.6381,-2.8995,-0.3768,12,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,5000,hours,72.0,-1.6381,-3.6049,0.3286,12,12,6,0.101562,0.000488
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,5000,hours,72.0,-0.0022,-0.0474,0.043,12,3,7,0.75,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,5000,hours,72.0,-0.0022,-0.0426,0.0381,12,12,7,0.900391,0.000488
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,5000,hours,72.0,-2.2717,-3.9847,-0.5587,9,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,5000,hours,72.0,-2.2717,-4.862,0.3187,9,9,6,0.09375,0.003906
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,5000,hours,72.0,-0.0299,-0.1143,0.0545,9,3,7,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,5000,hours,72.0,-0.0299,-0.0616,0.0018,9,9,7,0.039062,0.003906
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,5000,hours,72.0,-3.9975,-5.7064,-2.2886,6,3,6,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,5000,hours,72.0,-3.9975,-6.8149,-1.1801,6,6,6,0.03125,0.03125
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,5000,hours,72.0,-0.031,-0.1031,0.0411,6,3,5,0.25,0.25
+GSE272885 NR4A1 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,5000,hours,72.0,-0.031,-0.0751,0.0131,6,6,5,0.09375,0.03125
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,2000,hours,72.0,-3.7481,-5.0449,-2.4514,12,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,2000,hours,72.0,-3.7481,-6.9335,-0.5627,12,12,6,0.03125,0.000488
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,2000,hours,72.0,-0.0234,-0.0405,-0.0063,12,3,8,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,2000,hours,72.0,-0.0234,-0.058,0.0113,12,12,8,0.168457,0.000488
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,2000,hours,72.0,-4.9975,-6.7265,-3.2685,9,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,2000,hours,72.0,-4.9975,-9.0311,-0.9639,9,9,6,0.03125,0.003906
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,2000,hours,72.0,-0.0411,-0.0747,-0.0075,9,3,8,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,2000,hours,72.0,-0.0411,-0.0802,-0.002,9,9,8,0.035156,0.003906
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,2000,hours,72.0,-8.3587,-10.7521,-5.9654,6,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,2000,hours,72.0,-8.3587,-10.2326,-6.4849,6,6,6,0.03125,0.03125
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,2000,hours,72.0,-0.0242,-0.0813,0.033,6,3,5,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,2000,hours,72.0,-0.0242,-0.068,0.0197,6,6,5,0.25,0.03125
+GSE272885 SOCS3 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",position,donor,2000,hours,72.0,-3.5969,-4.1943,-2.9995,12,3,7,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",position,pair,2000,hours,72.0,-3.5969,-7.4972,0.3034,12,12,7,0.015625,0.000488
+GSE272885 SOCS3 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",residual,donor,2000,hours,72.0,0.0781,0.0565,0.0998,12,3,11,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",residual,pair,2000,hours,72.0,0.0781,0.0352,0.1211,12,12,11,0.00293,0.000488
+GSE272885 SOCS3 knockout,GSE272885,control,after baseline,"6, 24, 72",position,donor,2000,hours,72.0,-4.7958,-5.5923,-3.9993,9,3,7,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,control,after baseline,"6, 24, 72",position,pair,2000,hours,72.0,-4.7958,-9.972,0.3803,9,9,7,0.015625,0.003906
+GSE272885 SOCS3 knockout,GSE272885,control,after baseline,"6, 24, 72",residual,donor,2000,hours,72.0,0.0744,0.0372,0.1115,9,3,8,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,control,after baseline,"6, 24, 72",residual,pair,2000,hours,72.0,0.0744,0.0138,0.1349,9,9,8,0.023438,0.003906
+GSE272885 SOCS3 knockout,GSE272885,control,late timepoints,"24, 72",position,donor,2000,hours,72.0,-7.0875,-8.4314,-5.7436,6,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,control,late timepoints,"24, 72",position,pair,2000,hours,72.0,-7.0875,-14.7693,0.5943,6,6,6,0.03125,0.03125
+GSE272885 SOCS3 knockout,GSE272885,control,late timepoints,"24, 72",residual,donor,2000,hours,72.0,0.1077,0.0901,0.1254,6,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,control,late timepoints,"24, 72",residual,pair,2000,hours,72.0,0.1077,0.0342,0.1813,6,6,6,0.03125,0.03125
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,200,hours,72.0,-4.4862,-5.8525,-3.12,12,3,7,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,200,hours,72.0,-4.4862,-7.9244,-1.0481,12,12,7,0.030273,0.000488
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,200,hours,72.0,-0.0333,-0.0953,0.0288,12,3,8,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,200,hours,72.0,-0.0333,-0.0718,0.0053,12,12,8,0.085449,0.000488
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,200,hours,72.0,-6.0242,-7.7692,-4.2791,9,3,7,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,200,hours,72.0,-6.0242,-10.2073,-1.8411,9,9,7,0.027344,0.003906
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,200,hours,72.0,-0.0438,-0.1166,0.029,9,3,7,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,200,hours,72.0,-0.0438,-0.0867,-0.001,9,9,7,0.054688,0.003906
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,200,hours,72.0,-9.345,-11.7005,-6.9895,6,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,200,hours,72.0,-9.345,-12.2002,-6.4898,6,6,6,0.03125,0.03125
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,200,hours,72.0,-0.0398,-0.1596,0.08,6,3,4,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,200,hours,72.0,-0.0398,-0.1084,0.0288,6,6,4,0.25,0.03125
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,500,hours,72.0,-4.3631,-4.9545,-3.7718,12,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,500,hours,72.0,-4.3631,-7.9408,-0.7855,12,12,6,0.03125,0.000488
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,500,hours,72.0,-0.0329,-0.0397,-0.026,12,3,8,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,500,hours,72.0,-0.0329,-0.0735,0.0078,12,12,8,0.103516,0.000488
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,500,hours,72.0,-5.825,-6.6433,-5.0067,9,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,500,hours,72.0,-5.825,-10.3056,-1.3444,9,9,6,0.03125,0.003906
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,500,hours,72.0,-0.0583,-0.0851,-0.0315,9,3,8,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,500,hours,72.0,-0.0583,-0.0964,-0.0202,9,9,8,0.011719,0.003906
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,500,hours,72.0,-9.4575,-11.2268,-7.6882,6,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,500,hours,72.0,-9.4575,-12.1814,-6.7336,6,6,6,0.03125,0.03125
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,500,hours,72.0,-0.0424,-0.073,-0.0117,6,3,5,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,500,hours,72.0,-0.0424,-0.086,0.0013,6,6,5,0.09375,0.03125
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,5000,hours,72.0,-3.2025,-3.9549,-2.4501,12,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,5000,hours,72.0,-3.2025,-5.9849,-0.4201,12,12,6,0.03125,0.000488
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,5000,hours,72.0,-0.0215,-0.032,-0.0109,12,3,8,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,5000,hours,72.0,-0.0215,-0.0558,0.0128,12,12,8,0.196777,0.000488
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,5000,hours,72.0,-4.27,-5.2731,-3.2669,9,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,5000,hours,72.0,-4.27,-7.8126,-0.7274,9,9,6,0.03125,0.003906
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,5000,hours,72.0,-0.0418,-0.067,-0.0167,9,3,8,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,5000,hours,72.0,-0.0418,-0.0761,-0.0076,9,9,8,0.019531,0.003906
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,5000,hours,72.0,-7.2938,-8.7218,-5.8657,6,3,6,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,5000,hours,72.0,-7.2938,-8.3217,-6.2658,6,6,6,0.03125,0.03125
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,5000,hours,72.0,-0.0275,-0.0707,0.0158,6,3,5,0.25,0.25
+GSE272885 SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,5000,hours,72.0,-0.0275,-0.0677,0.0128,6,6,5,0.15625,0.03125
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,2000,hours,72.0,-3.7669,-3.9225,-3.6113,12,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,2000,hours,72.0,-3.7669,-7.0744,-0.4593,12,12,6,0.03125,0.000488
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,2000,hours,72.0,-0.0356,-0.0822,0.0109,12,3,7,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,2000,hours,72.0,-0.0356,-0.0814,0.0101,12,12,7,0.120117,0.000488
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,2000,hours,72.0,-5.0225,-5.23,-4.815,9,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,2000,hours,72.0,-5.0225,-9.2444,-0.8006,9,9,6,0.03125,0.003906
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,2000,hours,72.0,-0.0618,-0.1169,-0.0068,9,3,7,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,2000,hours,72.0,-0.0618,-0.1096,-0.0141,9,9,7,0.027344,0.003906
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,2000,hours,72.0,-8.4263,-8.9937,-7.8588,6,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,2000,hours,72.0,-8.4263,-11.087,-5.7655,6,6,6,0.03125,0.03125
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,2000,hours,72.0,-0.0435,-0.1032,0.0162,6,3,4,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,2000,hours,72.0,-0.0435,-0.1116,0.0246,6,6,4,0.21875,0.03125
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",position,donor,2000,hours,72.0,-3.97,-4.6375,-3.3025,12,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",position,pair,2000,hours,72.0,-3.97,-8.5262,0.5862,12,12,6,0.117188,0.000488
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",residual,donor,2000,hours,72.0,0.1171,0.0771,0.157,12,3,10,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,all paired timepoints,"0, 6, 24, 72",residual,pair,2000,hours,72.0,0.1171,0.0377,0.1964,12,12,10,0.013672,0.000488
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,after baseline,"6, 24, 72",position,donor,2000,hours,72.0,-5.2933,-6.1833,-4.4033,9,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,after baseline,"6, 24, 72",position,pair,2000,hours,72.0,-5.2933,-11.3859,0.7993,9,9,6,0.117188,0.003906
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,after baseline,"6, 24, 72",residual,donor,2000,hours,72.0,0.0885,0.0253,0.1518,9,3,7,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,after baseline,"6, 24, 72",residual,pair,2000,hours,72.0,0.0885,-0.0139,0.1909,9,9,7,0.109375,0.003906
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,late timepoints,"24, 72",position,donor,2000,hours,72.0,-8.0812,-9.2643,-6.8982,6,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,late timepoints,"24, 72",position,pair,2000,hours,72.0,-8.0812,-17.0183,0.8558,6,6,6,0.03125,0.03125
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,late timepoints,"24, 72",residual,donor,2000,hours,72.0,0.1392,0.0899,0.1885,6,3,5,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,control,late timepoints,"24, 72",residual,pair,2000,hours,72.0,0.1392,-0.003,0.2814,6,6,5,0.0625,0.03125
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,200,hours,72.0,-5.4119,-6.4033,-4.4204,12,3,7,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,200,hours,72.0,-5.4119,-9.6778,-1.1459,12,12,7,0.029297,0.000488
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,200,hours,72.0,-0.0485,-0.1314,0.0344,12,3,9,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,200,hours,72.0,-0.0485,-0.1064,0.0094,12,12,9,0.093262,0.000488
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,200,hours,72.0,-7.2058,-8.5707,-5.8409,9,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,200,hours,72.0,-7.2058,-12.5036,-1.9081,9,9,6,0.03125,0.003906
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,200,hours,72.0,-0.0465,-0.0948,0.0018,9,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,200,hours,72.0,-0.0465,-0.1232,0.0303,9,9,6,0.191406,0.003906
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,200,hours,72.0,-11.4188,-14.5124,-8.3251,6,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,200,hours,72.0,-11.4188,-15.0244,-7.8131,6,6,6,0.03125,0.03125
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,200,hours,72.0,-0.0252,-0.1139,0.0635,6,3,3,0.5,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,200,hours,72.0,-0.0252,-0.15,0.0996,6,6,3,0.65625,0.03125
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,500,hours,72.0,-5.0531,-5.7997,-4.3066,12,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,500,hours,72.0,-5.0531,-9.1631,-0.9432,12,12,6,0.03125,0.000488
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,500,hours,72.0,-0.0421,-0.0978,0.0135,12,3,7,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,500,hours,72.0,-0.0421,-0.0959,0.0116,12,12,7,0.11377,0.000488
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,500,hours,72.0,-6.7375,-7.7329,-5.7421,9,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,500,hours,72.0,-6.7375,-11.8805,-1.5945,9,9,6,0.03125,0.003906
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,500,hours,72.0,-0.0636,-0.0844,-0.0428,9,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,500,hours,72.0,-0.0636,-0.1263,-0.0009,9,9,6,0.0625,0.003906
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,500,hours,72.0,-10.7813,-12.3188,-9.2437,6,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,500,hours,72.0,-10.7813,-14.5266,-7.0359,6,6,6,0.03125,0.03125
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,500,hours,72.0,-0.0383,-0.1152,0.0386,6,3,3,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,500,hours,72.0,-0.0383,-0.1305,0.0538,6,6,3,0.4375,0.03125
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,donor,5000,hours,72.0,-3.3294,-3.5157,-3.143,12,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",position,pair,5000,hours,72.0,-3.3294,-6.3022,-0.3566,12,12,6,0.035156,0.000488
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,donor,5000,hours,72.0,-0.0284,-0.0674,0.0106,12,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,all paired timepoints,"0, 6, 24, 72",residual,pair,5000,hours,72.0,-0.0284,-0.0753,0.0185,12,12,6,0.209961,0.000488
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,donor,5000,hours,72.0,-4.4392,-4.6876,-4.1907,9,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",position,pair,5000,hours,72.0,-4.4392,-8.2484,-0.6299,9,9,6,0.035156,0.003906
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,donor,5000,hours,72.0,-0.0582,-0.111,-0.0053,9,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,after baseline,"6, 24, 72",residual,pair,5000,hours,72.0,-0.0582,-0.1036,-0.0127,9,9,6,0.03125,0.003906
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,donor,5000,hours,72.0,-7.5375,-8.1111,-6.9639,6,3,6,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",position,pair,5000,hours,72.0,-7.5375,-9.765,-5.31,6,6,6,0.03125,0.03125
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,donor,5000,hours,72.0,-0.04,-0.0801,0.0002,6,3,3,0.25,0.25
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,pooled,late timepoints,"24, 72",residual,pair,5000,hours,72.0,-0.04,-0.1025,0.0226,6,6,3,0.25,0.03125
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",position,donor,2000,hours,48.0,-2.1522,-4.0981,-0.2064,9,3,8,0.25,0.25
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",position,pair,2000,hours,48.0,-2.1522,-3.4666,-0.8379,9,9,8,0.007812,0.003906
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",residual,donor,2000,hours,48.0,0.0557,-0.1894,0.3008,9,3,6,0.5,0.25
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",residual,pair,2000,hours,48.0,0.0557,-0.0316,0.143,9,9,6,0.21875,0.003906
+"GSE305767 motor neurons, GSK-J4",GSE305767,control,all paired timepoints,"104, 120, 144",position,donor,2000,hours,48.0,-2.9667,-5.01,-0.9234,9,3,6,0.25,0.25
+"GSE305767 motor neurons, GSK-J4",GSE305767,control,all paired timepoints,"104, 120, 144",position,pair,2000,hours,48.0,-2.9667,-5.3906,-0.5427,9,9,6,0.03125,0.003906
+"GSE305767 motor neurons, GSK-J4",GSE305767,control,all paired timepoints,"104, 120, 144",residual,donor,2000,hours,48.0,0.1853,0.0231,0.3475,9,3,9,0.25,0.25
+"GSE305767 motor neurons, GSK-J4",GSE305767,control,all paired timepoints,"104, 120, 144",residual,pair,2000,hours,48.0,0.1853,0.0718,0.2988,9,9,9,0.003906,0.003906
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",position,donor,200,hours,48.0,-2.1289,-5.7953,1.5376,9,3,6,0.25,0.25
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",position,pair,200,hours,48.0,-2.1289,-3.5009,-0.7569,9,9,6,0.03125,0.003906
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",residual,donor,200,hours,48.0,0.0593,-0.2045,0.323,9,3,5,0.5,0.25
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",residual,pair,200,hours,48.0,0.0593,-0.0391,0.1576,9,9,5,0.210938,0.003906
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",position,donor,500,hours,48.0,-2.3111,-5.1161,0.4938,9,3,8,0.25,0.25
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",position,pair,500,hours,48.0,-2.3111,-3.5332,-1.089,9,9,8,0.007812,0.003906
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",residual,donor,500,hours,48.0,0.0614,-0.1918,0.3146,9,3,6,0.5,0.25
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",residual,pair,500,hours,48.0,0.0614,-0.0318,0.1546,9,9,6,0.191406,0.003906
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",position,donor,5000,hours,48.0,-1.9122,-3.5667,-0.2577,9,3,7,0.25,0.25
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",position,pair,5000,hours,48.0,-1.9122,-3.4953,-0.3291,9,9,7,0.039062,0.003906
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",residual,donor,5000,hours,48.0,0.0563,-0.1797,0.2922,9,3,6,0.5,0.25
+"GSE305767 motor neurons, GSK-J4",GSE305767,pooled,all paired timepoints,"104, 120, 144",residual,pair,5000,hours,48.0,0.0563,-0.0291,0.1416,9,9,6,0.191406,0.003906
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,2000,days,4.0,0.079,-0.0072,0.1652,15,3,8,0.25,0.25
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,2000,days,4.0,0.079,0.0025,0.1555,15,15,8,0.047363,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,2000,days,4.0,-0.0625,-0.1974,0.0723,15,3,12,0.25,0.25
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,2000,days,4.0,-0.0625,-0.1115,-0.0135,15,15,12,0.016296,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",position,donor,2000,days,4.0,0.0767,-0.113,0.2663,15,3,7,0.5,0.25
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",position,pair,2000,days,4.0,0.0767,-0.0235,0.1769,15,15,7,0.125732,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,2000,days,4.0,0.2506,0.182,0.3192,15,3,15,0.25,0.25
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,2000,days,4.0,0.2506,0.1979,0.3033,15,15,15,6.1e-05,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,200,days,4.0,0.1193,-0.0089,0.2476,15,3,10,0.25,0.25
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,200,days,4.0,0.1193,0.036,0.2027,15,15,10,0.009766,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,200,days,4.0,-0.0482,-0.1715,0.0752,15,3,11,0.5,0.25
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,200,days,4.0,-0.0482,-0.0922,-0.0041,15,15,11,0.035522,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,500,days,4.0,0.106,0.0128,0.1992,15,3,10,0.25,0.25
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,500,days,4.0,0.106,0.0312,0.1808,15,15,10,0.010742,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,500,days,4.0,-0.0514,-0.1648,0.062,15,3,11,0.5,0.25
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,500,days,4.0,-0.0514,-0.093,-0.0098,15,15,11,0.020386,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,5000,days,4.0,0.061,-0.0049,0.1269,15,3,8,0.25,0.25
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,5000,days,4.0,0.061,-0.0176,0.1396,15,15,8,0.122803,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,5000,days,4.0,-0.066,-0.2095,0.0775,15,3,12,0.25,0.25
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,5000,days,4.0,-0.066,-0.1178,-0.0141,15,15,12,0.015991,6.1e-05
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,2000,days,4.0,-0.112,-0.2002,-0.0238,15,3,11,0.25,0.25
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,2000,days,4.0,-0.112,-0.206,-0.018,15,15,11,0.024414,6.1e-05
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,2000,days,4.0,0.0836,-0.0646,0.2317,15,3,13,0.25,0.25
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,2000,days,4.0,0.0836,0.0218,0.1453,15,15,13,0.012634,6.1e-05
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",position,donor,2000,days,4.0,-0.0667,-0.1446,0.0113,15,3,10,0.25,0.25
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",position,pair,2000,days,4.0,-0.0667,-0.1427,0.0094,15,15,10,0.084473,6.1e-05
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,2000,days,4.0,0.3211,0.1897,0.4526,15,3,15,0.25,0.25
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,2000,days,4.0,0.3211,0.2161,0.4262,15,15,15,6.1e-05,6.1e-05
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,200,days,4.0,-0.2323,-0.3049,-0.1598,15,3,12,0.25,0.25
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,200,days,4.0,-0.2323,-0.3526,-0.112,15,15,12,0.000977,6.1e-05
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,200,days,4.0,0.0684,-0.0544,0.1913,15,3,13,0.25,0.25
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,200,days,4.0,0.0684,0.016,0.1209,15,15,13,0.014954,6.1e-05
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,500,days,4.0,-0.1603,-0.2196,-0.1011,15,3,11,0.25,0.25
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,500,days,4.0,-0.1603,-0.26,-0.0607,15,15,11,0.005127,6.1e-05
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,500,days,4.0,0.0691,-0.0624,0.2007,15,3,12,0.25,0.25
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,500,days,4.0,0.0691,0.0135,0.1248,15,15,12,0.019775,6.1e-05
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,5000,days,4.0,-0.0903,-0.1258,-0.0548,15,3,10,0.25,0.25
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,5000,days,4.0,-0.0903,-0.179,-0.0017,15,15,10,0.047607,6.1e-05
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,5000,days,4.0,0.0847,-0.0655,0.2349,15,3,11,0.25,0.25
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,5000,days,4.0,0.0847,0.0228,0.1466,15,15,11,0.010437,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,2000,days,4.0,-0.0237,-0.1951,0.1478,15,3,8,0.5,0.25
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,2000,days,4.0,-0.0237,-0.0777,0.0304,15,15,8,0.378174,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,2000,days,4.0,0.0143,-0.0256,0.0541,15,3,10,0.5,0.25
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,2000,days,4.0,0.0143,-0.0092,0.0377,15,15,10,0.215576,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",position,donor,2000,days,4.0,-0.0173,-0.2362,0.2015,15,3,9,0.75,0.25
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",position,pair,2000,days,4.0,-0.0173,-0.0825,0.0478,15,15,9,0.586914,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,2000,days,4.0,0.2502,0.1876,0.3127,15,3,15,0.25,0.25
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,control,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,2000,days,4.0,0.2502,0.197,0.3033,15,15,15,6.1e-05,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,200,days,4.0,-0.0953,-0.2577,0.067,15,3,12,0.25,0.25
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,200,days,4.0,-0.0953,-0.1529,-0.0378,15,15,12,0.00415,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,200,days,4.0,0.0146,-0.0525,0.0817,15,3,10,0.5,0.25
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,200,days,4.0,0.0146,-0.0143,0.0435,15,15,10,0.303223,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,500,days,4.0,-0.049,-0.2049,0.1069,15,3,9,0.5,0.25
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,500,days,4.0,-0.049,-0.0986,0.0006,15,15,9,0.053711,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,500,days,4.0,0.0127,-0.0541,0.0795,15,3,9,0.5,0.25
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,500,days,4.0,0.0127,-0.0147,0.0401,15,15,9,0.347717,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,donor,5000,days,4.0,-0.04,-0.2143,0.1343,15,3,8,0.5,0.25
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",position,pair,5000,days,4.0,-0.04,-0.093,0.013,15,15,8,0.131348,6.1e-05
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,donor,5000,days,4.0,0.0127,-0.0177,0.0432,15,3,10,0.5,0.25
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,pooled,all paired timepoints,"1, 2, 3, 4, 5",residual,pair,5000,days,4.0,0.0127,-0.0105,0.036,15,15,10,0.263489,6.1e-05
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",position,donor,2000,hours,24.0,-2.825,-3.5738,-2.0762,21,7,21,0.015625,0.015625
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",position,pair,2000,hours,24.0,-2.825,-3.779,-1.871,21,21,21,1e-06,1e-06
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",residual,donor,2000,hours,24.0,-0.0235,-0.0579,0.0109,21,7,12,0.171875,0.015625
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",residual,pair,2000,hours,24.0,-0.0235,-0.0592,0.0123,21,21,12,0.187357,1e-06
+"GSE165998 monocytes, DMOG",GSE165998,control,all paired timepoints,"2, 10, 24",position,donor,2000,hours,24.0,-1.5882,-2.403,-0.7735,21,7,18,0.015625,0.015625
+"GSE165998 monocytes, DMOG",GSE165998,control,all paired timepoints,"2, 10, 24",position,pair,2000,hours,24.0,-1.5882,-2.5573,-0.6191,21,21,18,8.7e-05,1e-06
+"GSE165998 monocytes, DMOG",GSE165998,control,all paired timepoints,"2, 10, 24",residual,donor,2000,hours,24.0,0.3213,0.2836,0.3589,21,7,21,0.015625,0.015625
+"GSE165998 monocytes, DMOG",GSE165998,control,all paired timepoints,"2, 10, 24",residual,pair,2000,hours,24.0,0.3213,0.2312,0.4114,21,21,21,1e-06,1e-06
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",position,donor,200,hours,24.0,-2.4511,-3.1831,-1.7191,21,7,21,0.015625,0.015625
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",position,pair,200,hours,24.0,-2.4511,-3.3033,-1.5989,21,21,21,1e-06,1e-06
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",residual,donor,200,hours,24.0,-0.0224,-0.056,0.0113,21,7,9,0.171875,0.015625
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",residual,pair,200,hours,24.0,-0.0224,-0.0547,0.0099,21,21,9,0.164599,1e-06
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",position,donor,500,hours,24.0,-2.7607,-3.3728,-2.1486,21,7,21,0.015625,0.015625
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",position,pair,500,hours,24.0,-2.7607,-3.6521,-1.8693,21,21,21,1e-06,1e-06
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",residual,donor,500,hours,24.0,-0.0247,-0.0545,0.0051,21,7,8,0.109375,0.015625
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",residual,pair,500,hours,24.0,-0.0247,-0.0587,0.0093,21,21,8,0.146421,1e-06
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",position,donor,5000,hours,24.0,-2.9214,-3.7888,-2.0541,21,7,21,0.015625,0.015625
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",position,pair,5000,hours,24.0,-2.9214,-3.954,-1.8889,21,21,21,1e-06,1e-06
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",residual,donor,5000,hours,24.0,-0.0249,-0.0608,0.011,21,7,12,0.171875,0.015625
+"GSE165998 monocytes, DMOG",GSE165998,pooled,all paired timepoints,"2, 10, 24",residual,pair,5000,hours,24.0,-0.0249,-0.0635,0.0137,21,21,12,0.19326,1e-06
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,donor,2000,hours,71.5,0.8283,-0.3323,1.9889,45,9,23,0.148438,0.003906
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,pair,2000,hours,71.5,0.8283,-0.0509,1.7075,45,45,23,0.061209,0.0
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,donor,2000,hours,71.5,0.0074,-0.0067,0.0214,45,9,23,0.253906,0.003906
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,pair,2000,hours,71.5,0.0074,-0.0068,0.0216,45,45,23,0.305587,0.0
+"GSE231458 CD4 T cells, oleic acid",GSE231458,control,all paired timepoints,"0.5, 3, 24, 48, 72",position,donor,2000,hours,71.5,0.7888,-0.4215,1.999,45,9,26,0.144531,0.003906
+"GSE231458 CD4 T cells, oleic acid",GSE231458,control,all paired timepoints,"0.5, 3, 24, 48, 72",position,pair,2000,hours,71.5,0.7888,-0.2525,1.8301,45,45,26,0.136909,0.0
+"GSE231458 CD4 T cells, oleic acid",GSE231458,control,all paired timepoints,"0.5, 3, 24, 48, 72",residual,donor,2000,hours,71.5,0.0578,0.0463,0.0693,45,9,38,0.003906,0.003906
+"GSE231458 CD4 T cells, oleic acid",GSE231458,control,all paired timepoints,"0.5, 3, 24, 48, 72",residual,pair,2000,hours,71.5,0.0578,0.0412,0.0743,45,45,38,1e-05,0.0
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,donor,200,hours,71.5,0.6481,-0.6326,1.9287,45,9,19,0.308594,0.003906
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,pair,200,hours,71.5,0.6481,-0.3635,1.6596,45,45,19,0.209408,0.0
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,donor,200,hours,71.5,0.0091,-0.0041,0.0224,45,9,26,0.136719,0.003906
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,pair,200,hours,71.5,0.0091,-0.0028,0.0211,45,45,26,0.131629,0.0
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,donor,500,hours,71.5,0.6323,-0.7207,1.9853,45,9,21,0.339844,0.003906
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,pair,500,hours,71.5,0.6323,-0.3702,1.6349,45,45,21,0.220158,0.0
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,donor,500,hours,71.5,0.0085,-0.0059,0.0229,45,9,25,0.203125,0.003906
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,pair,500,hours,71.5,0.0085,-0.0042,0.0212,45,45,25,0.185028,0.0
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,donor,5000,hours,71.5,0.9488,-0.1126,2.0103,45,9,22,0.078125,0.003906
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,pair,5000,hours,71.5,0.9488,0.081,1.8167,45,45,22,0.02758,0.0
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,donor,5000,hours,71.5,0.0041,-0.0095,0.0177,45,9,23,0.511719,0.003906
+"GSE231458 CD4 T cells, oleic acid",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,pair,5000,hours,71.5,0.0041,-0.0113,0.0196,45,45,23,0.603944,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",position,donor,2000,days,7.0,0.208,-0.0492,0.4653,24,6,14,0.125,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",position,pair,2000,days,7.0,0.208,-0.0508,0.4668,24,24,14,0.111789,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",residual,donor,2000,days,7.0,-0.0594,-0.0949,-0.0239,24,6,19,0.03125,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",residual,pair,2000,days,7.0,-0.0594,-0.0885,-0.0303,24,24,19,0.00027,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",position,donor,2000,days,7.0,0.2742,-0.0829,0.6314,18,6,12,0.09375,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",position,pair,2000,days,7.0,0.2742,-0.0671,0.6156,18,18,12,0.109512,8e-06
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",residual,donor,2000,days,7.0,-0.0569,-0.0887,-0.025,18,6,14,0.0625,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",residual,pair,2000,days,7.0,-0.0569,-0.09,-0.0237,18,18,14,0.002258,8e-06
+"GSE168126 airway epithelium, NICD3",GSE168126,control,all paired timepoints,"0, 3, 5, 7",position,donor,2000,days,7.0,0.2635,0.0232,0.5039,24,6,14,0.03125,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,control,all paired timepoints,"0, 3, 5, 7",position,pair,2000,days,7.0,0.2635,-0.0416,0.5686,24,24,14,0.088339,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,control,all paired timepoints,"0, 3, 5, 7",residual,donor,2000,days,7.0,0.0731,0.0177,0.1285,24,6,18,0.0625,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,control,all paired timepoints,"0, 3, 5, 7",residual,pair,2000,days,7.0,0.0731,0.0287,0.1175,24,24,18,0.00305,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,control,after baseline,"3, 5, 7",position,donor,2000,days,7.0,0.3864,0.0448,0.728,18,6,13,0.03125,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,control,after baseline,"3, 5, 7",position,pair,2000,days,7.0,0.3864,-0.0097,0.7825,18,18,13,0.055412,8e-06
+"GSE168126 airway epithelium, NICD3",GSE168126,control,after baseline,"3, 5, 7",residual,donor,2000,days,7.0,0.1169,0.0569,0.1768,18,6,17,0.03125,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,control,after baseline,"3, 5, 7",residual,pair,2000,days,7.0,0.1169,0.0805,0.1532,18,18,17,5.3e-05,8e-06
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",position,donor,200,days,7.0,0.4047,0.2181,0.5913,24,6,16,0.03125,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",position,pair,200,days,7.0,0.4047,0.1449,0.6645,24,24,16,0.00325,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",residual,donor,200,days,7.0,-0.0446,-0.0802,-0.0091,24,6,17,0.0625,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",residual,pair,200,days,7.0,-0.0446,-0.0824,-0.0069,24,24,17,0.019,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",position,donor,200,days,7.0,0.5758,0.2964,0.8552,18,6,16,0.03125,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",position,pair,200,days,7.0,0.5758,0.2683,0.8833,18,18,16,0.000862,8e-06
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",residual,donor,200,days,7.0,-0.048,-0.0908,-0.0053,18,6,13,0.0625,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",residual,pair,200,days,7.0,-0.048,-0.0969,0.0009,18,18,13,0.051155,8e-06
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",position,donor,500,days,7.0,0.3133,0.0726,0.5541,24,6,15,0.0625,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",position,pair,500,days,7.0,0.3133,0.0604,0.5662,24,24,15,0.01563,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",residual,donor,500,days,7.0,-0.054,-0.0831,-0.025,24,6,17,0.03125,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",residual,pair,500,days,7.0,-0.054,-0.0862,-0.0218,24,24,17,0.00181,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",position,donor,500,days,7.0,0.4015,0.0718,0.7313,18,6,13,0.0625,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",position,pair,500,days,7.0,0.4015,0.0712,0.7319,18,18,13,0.019386,8e-06
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",residual,donor,500,days,7.0,-0.0556,-0.0852,-0.026,18,6,13,0.03125,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",residual,pair,500,days,7.0,-0.0556,-0.0955,-0.0157,18,18,13,0.007561,8e-06
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",position,donor,5000,days,7.0,0.165,-0.1324,0.4624,24,6,11,0.21875,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",position,pair,5000,days,7.0,0.165,-0.1309,0.4609,24,24,11,0.266167,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",residual,donor,5000,days,7.0,-0.0524,-0.0884,-0.0165,24,6,21,0.03125,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,all paired timepoints,"0, 3, 5, 7",residual,pair,5000,days,7.0,-0.0524,-0.078,-0.0269,24,24,21,0.00017,0.0
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",position,donor,5000,days,7.0,0.2356,-0.2197,0.6909,18,6,9,0.25,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",position,pair,5000,days,7.0,0.2356,-0.1483,0.6195,18,18,9,0.214691,8e-06
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",residual,donor,5000,days,7.0,-0.0447,-0.0747,-0.0146,18,6,15,0.0625,0.03125
+"GSE168126 airway epithelium, NICD3",GSE168126,pooled,after baseline,"3, 5, 7",residual,pair,5000,days,7.0,-0.0447,-0.0722,-0.0171,18,18,15,0.003616,8e-06
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,donor,2000,hours,71.5,0.4237,-0.7894,1.6367,49,10,24,0.460938,0.001953
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,pair,2000,hours,71.5,0.4861,-0.3897,1.3618,49,49,24,0.281057,0.0
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,donor,2000,hours,71.5,0.0093,-0.0046,0.0233,49,10,28,0.166016,0.001953
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,pair,2000,hours,71.5,0.0089,-0.0056,0.0233,49,49,28,0.228568,0.0
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,control,all paired timepoints,"0.5, 3, 24, 48, 72",position,donor,2000,hours,71.5,0.4015,-0.916,1.719,49,10,26,0.509766,0.001953
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,control,all paired timepoints,"0.5, 3, 24, 48, 72",position,pair,2000,hours,71.5,0.4666,-0.5663,1.4996,49,49,26,0.375786,0.0
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,control,all paired timepoints,"0.5, 3, 24, 48, 72",residual,donor,2000,hours,71.5,0.0603,0.0481,0.0725,49,10,42,0.001953,0.001953
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,control,all paired timepoints,"0.5, 3, 24, 48, 72",residual,pair,2000,hours,71.5,0.0598,0.0438,0.0758,49,49,42,1e-05,0.0
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,donor,200,hours,71.5,0.1556,-1.4772,1.7884,49,10,19,0.832031,0.001953
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,pair,200,hours,71.5,0.2344,-0.9066,1.3754,49,49,19,0.688943,0.0
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,donor,200,hours,71.5,0.0092,-0.0023,0.0207,49,10,28,0.101562,0.001953
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,pair,200,hours,71.5,0.0092,-0.0023,0.0207,49,49,28,0.114059,0.0
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,donor,500,hours,71.5,0.2841,-1.1718,1.74,49,10,22,0.664062,0.001953
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,pair,500,hours,71.5,0.3536,-0.6604,1.3676,49,49,22,0.500085,0.0
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,donor,500,hours,71.5,0.0102,-0.002,0.0223,49,10,29,0.089844,0.001953
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,pair,500,hours,71.5,0.01,-0.0021,0.0221,49,49,29,0.103809,0.0
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,donor,5000,hours,71.5,0.5943,-0.6226,1.8112,49,10,26,0.291016,0.001953
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",position,pair,5000,hours,71.5,0.6549,-0.2184,1.5283,49,49,26,0.141749,0.0
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,donor,5000,hours,71.5,0.007,-0.0087,0.0227,49,10,28,0.335938,0.001953
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,pooled,all paired timepoints,"0.5, 3, 24, 48, 72",residual,pair,5000,hours,71.5,0.0063,-0.0096,0.0222,49,49,28,0.440566,0.0

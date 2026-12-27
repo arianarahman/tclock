@@ -1,0 +1,42 @@
+quantity,value,p_value,n
+"control groups of 10 cells, mean position (h)",9.661125,,
+"control groups of 10 cells, mean residual",0.9895768179717506,,
+"control groups of 15 cells, mean position (h)",9.346708333333334,,
+"control groups of 15 cells, mean residual",0.9906612942841786,,
+"control groups of 20 cells, mean position (h)",8.6195,,
+"control groups of 20 cells, mean residual",0.9909943143623406,,
+"control groups of 30 cells, mean position (h)",8.867708333333333,,
+"control groups of 30 cells, mean residual",0.9905535807134191,,
+"control groups of 50 cells, mean position (h)",9.829958333333334,,
+"control groups of 50 cells, mean residual",0.9910784091988089,,
+"control groups of 75 cells, mean position (h)",10.356333333333334,,
+"control groups of 75 cells, mean residual",0.9915546577086707,,
+"control groups of 100 cells, mean position (h)",11.16,,
+"control groups of 100 cells, mean residual",0.9907751733605742,,
+"control groups of 150 cells, mean position (h)",12.67232142857143,,
+"control groups of 150 cells, mean residual",0.9912162132890058,,
+"control groups of 250 cells, mean position (h)",15.118031250000001,,
+"control groups of 250 cells, mean residual",0.9916824531140712,,
+"control groups, position against cells, Spearman",0.09259008319327877,4.507779822574095e-07,2960.0
+"control groups, residual against cells, Spearman",0.028298620490179505,0.1237385520529567,2960.0
+"control pools, median cells",355.0,,
+"knockout profiles, median cells",27.0,,
+knockouts scored,134.0,,
+"raw shift against the control pool, mean (h)",-7.953751332622602,,
+"raw shift against the control pool, fraction negative",0.9701492537313433,,
+"raw shift against the control pool, Wilcoxon signed-rank",27.0,1.7977873453859316e-23,134.0
+"calibrated position score, mean",0.17615491165545247,,
+"calibrated position score, median",0.1791660676970926,,
+"calibrated position score, fraction negative",0.44029850746268656,,
+"raw shift against cells per knockout, Spearman",-0.11935213975488485,0.16957449974402342,134.0
+"calibrated position score against cells per knockout, Spearman",-0.1604088967607077,0.06410065277480878,134.0
+"raw residual difference against cells per knockout, Spearman",0.030816883090624598,0.7237337891862218,134.0
+"calibrated residual score against cells per knockout, Spearman",0.04833888847985568,0.5791374064185075,134.0
+"control groups scored against their own calibration, sd of position z",0.9977619642027995,,
+"control groups scored against their own calibration, sd of residual z",1.0258526051444792,,
+control groups placed at either end of the path,0.3233108108108108,,
+"empirical null of the position score, sd",0.9967029489453371,,
+"empirical null of the residual score, sd",1.0255173597430398,,
+knockouts at FDR < 0.1 on position,14.0,,
+knockouts at FDR < 0.1 on residual,22.0,,
+knockout profiles placed at either end of the path,0.33218588640275387,,

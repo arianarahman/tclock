@@ -1,0 +1,13 @@
+dataset,accession,samples,units,perturbed_samples,control_samples,reference_timepoints,paired_timepoints,time_unit,span,genes_kept
+GSE266618 CD8 RHOG knockout,GSE266618,30,3,15,15,"0, 24, 72, 168, 240","0, 24, 72, 168, 240",hours,240.0,15792
+GSE266618 CD4 RHOG knockout,GSE266618,30,3,15,15,"0, 24, 72, 168, 240","0, 24, 72, 168, 240",hours,240.0,15861
+GSE272885 NR4A1 knockout,GSE272885,24,3,12,12,"0, 6, 24, 72","0, 6, 24, 72",hours,72.0,46739
+GSE272885 SOCS3 knockout,GSE272885,24,3,12,12,"0, 6, 24, 72","0, 6, 24, 72",hours,72.0,47105
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,24,3,12,12,"0, 6, 24, 72","0, 6, 24, 72",hours,72.0,46045
+"GSE305767 motor neurons, GSK-J4",GSE305767,21,3,9,12,"96, 104, 120, 144","104, 120, 144",hours,48.0,15953
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,30,3,15,15,"1, 2, 3, 4, 5","1, 2, 3, 4, 5",days,4.0,12793
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,30,3,15,15,"1, 2, 3, 4, 5","1, 2, 3, 4, 5",days,4.0,12712
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,30,3,15,15,"1, 2, 3, 4, 5","1, 2, 3, 4, 5",days,4.0,12769
+"GSE165998 monocytes, DMOG",GSE165998,49,7,21,28,"0, 2, 10, 24","2, 10, 24",hours,24.0,14803
+"GSE231458 CD4 T cells, oleic acid",GSE231458,90,9,45,45,"0.5, 3, 24, 48, 72","0.5, 3, 24, 48, 72",hours,71.5,14722
+"GSE168126 airway epithelium, NICD3",GSE168126,48,6,24,24,"0, 3, 5, 7","0, 3, 5, 7",days,7.0,14307

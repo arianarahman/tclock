@@ -1,0 +1,96 @@
+dataset,accession,timepoints,unit,shift,fraction_of_span
+GSE266618 CD8 RHOG knockout,GSE266618,all paired timepoints,D1,-5.688,-0.0237
+GSE266618 CD8 RHOG knockout,GSE266618,all paired timepoints,D2,-6.936,-0.0289
+GSE266618 CD8 RHOG knockout,GSE266618,all paired timepoints,D3,-3.312,-0.0138
+GSE266618 CD8 RHOG knockout,GSE266618,after baseline,D1,-7.08,-0.0295
+GSE266618 CD8 RHOG knockout,GSE266618,after baseline,D2,-8.64,-0.036
+GSE266618 CD8 RHOG knockout,GSE266618,after baseline,D3,-4.14,-0.01725
+GSE266618 CD8 RHOG knockout,GSE266618,late timepoints,D1,-13.92,-0.058
+GSE266618 CD8 RHOG knockout,GSE266618,late timepoints,D2,-14.88,-0.062
+GSE266618 CD8 RHOG knockout,GSE266618,late timepoints,D3,-8.1,-0.03375
+GSE266618 CD4 RHOG knockout,GSE266618,all paired timepoints,D1,-3.192,-0.0133
+GSE266618 CD4 RHOG knockout,GSE266618,all paired timepoints,D2,-4.992,-0.0208
+GSE266618 CD4 RHOG knockout,GSE266618,all paired timepoints,D3,-6.024,-0.0251
+GSE266618 CD4 RHOG knockout,GSE266618,after baseline,D1,-3.9,-0.01625
+GSE266618 CD4 RHOG knockout,GSE266618,after baseline,D2,-6.15,-0.02562
+GSE266618 CD4 RHOG knockout,GSE266618,after baseline,D3,-7.53,-0.03138
+GSE266618 CD4 RHOG knockout,GSE266618,late timepoints,D1,-6.48,-0.027
+GSE266618 CD4 RHOG knockout,GSE266618,late timepoints,D2,-10.92,-0.0455
+GSE266618 CD4 RHOG knockout,GSE266618,late timepoints,D3,-15.06,-0.06275
+GSE272885 NR4A1 knockout,GSE272885,all paired timepoints,1,-2.3212,-0.03224
+GSE272885 NR4A1 knockout,GSE272885,all paired timepoints,2,-1.6631,-0.0231
+GSE272885 NR4A1 knockout,GSE272885,all paired timepoints,3,-2.8388,-0.03943
+GSE272885 NR4A1 knockout,GSE272885,after baseline,1,-3.095,-0.04299
+GSE272885 NR4A1 knockout,GSE272885,after baseline,2,-2.33,-0.03236
+GSE272885 NR4A1 knockout,GSE272885,after baseline,3,-3.9425,-0.05476
+GSE272885 NR4A1 knockout,GSE272885,late timepoints,1,-5.4713,-0.07599
+GSE272885 NR4A1 knockout,GSE272885,late timepoints,2,-4.4363,-0.06161
+GSE272885 NR4A1 knockout,GSE272885,late timepoints,3,-6.5963,-0.09161
+GSE272885 SOCS3 knockout,GSE272885,all paired timepoints,1,-3.5138,-0.0488
+GSE272885 SOCS3 knockout,GSE272885,all paired timepoints,2,-3.3844,-0.04701
+GSE272885 SOCS3 knockout,GSE272885,all paired timepoints,3,-4.3462,-0.06036
+GSE272885 SOCS3 knockout,GSE272885,after baseline,1,-4.685,-0.06507
+GSE272885 SOCS3 knockout,GSE272885,after baseline,2,-4.5125,-0.06267
+GSE272885 SOCS3 knockout,GSE272885,after baseline,3,-5.795,-0.08049
+GSE272885 SOCS3 knockout,GSE272885,late timepoints,1,-8.295,-0.11521
+GSE272885 SOCS3 knockout,GSE272885,late timepoints,2,-7.4287,-0.10318
+GSE272885 SOCS3 knockout,GSE272885,late timepoints,3,-9.3525,-0.1299
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,all paired timepoints,1,-3.7106,-0.05154
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,all paired timepoints,2,-3.7556,-0.05216
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,all paired timepoints,3,-3.8344,-0.05326
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,after baseline,1,-4.9475,-0.06872
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,after baseline,2,-5.0075,-0.06955
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,after baseline,3,-5.1125,-0.07101
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,late timepoints,1,-8.3175,-0.11552
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,late timepoints,2,-8.6888,-0.12068
+GSE272885 NR4A1+SOCS3 knockout,GSE272885,late timepoints,3,-8.2725,-0.1149
+"GSE305767 motor neurons, GSK-J4",GSE305767,all paired timepoints,rep1,-1.29,-0.02688
+"GSE305767 motor neurons, GSK-J4",GSE305767,all paired timepoints,rep2,-2.82,-0.05875
+"GSE305767 motor neurons, GSK-J4",GSE305767,all paired timepoints,rep3,-2.3467,-0.04889
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,all paired timepoints,TC1,0.049,0.01225
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,all paired timepoints,TC3,0.071,0.01775
+"GSE209876 hepatocytes, Rab35 vs scrambled",GSE209876,all paired timepoints,TC5,0.117,0.02925
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,all paired timepoints,TC1,-0.111,-0.02775
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,all paired timepoints,TC3,-0.148,-0.037
+"GSE209876 hepatocytes, scrambled vs mock",GSE209876,all paired timepoints,TC5,-0.077,-0.01925
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,all paired timepoints,TC1,-0.065,-0.01625
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,all paired timepoints,TC3,-0.062,-0.0155
+"GSE209876 hepatocytes, Rab35 vs mock",GSE209876,all paired timepoints,TC5,0.056,0.014
+"GSE165998 monocytes, DMOG",GSE165998,all paired timepoints,B,-2.445,-0.10188
+"GSE165998 monocytes, DMOG",GSE165998,all paired timepoints,C,-1.77,-0.07375
+"GSE165998 monocytes, DMOG",GSE165998,all paired timepoints,D,-3.1475,-0.13115
+"GSE165998 monocytes, DMOG",GSE165998,all paired timepoints,E,-2.095,-0.08729
+"GSE165998 monocytes, DMOG",GSE165998,all paired timepoints,F,-3.615,-0.15063
+"GSE165998 monocytes, DMOG",GSE165998,all paired timepoints,G,-2.695,-0.11229
+"GSE165998 monocytes, DMOG",GSE165998,all paired timepoints,H,-4.0075,-0.16698
+"GSE231458 CD4 T cells, oleic acid",GSE231458,all paired timepoints,D10,1.462,0.02045
+"GSE231458 CD4 T cells, oleic acid",GSE231458,all paired timepoints,D11,1.073,0.01501
+"GSE231458 CD4 T cells, oleic acid",GSE231458,all paired timepoints,D12,-0.24,-0.00336
+"GSE231458 CD4 T cells, oleic acid",GSE231458,all paired timepoints,D13,3.6385,0.05089
+"GSE231458 CD4 T cells, oleic acid",GSE231458,all paired timepoints,D14,-0.6675,-0.00934
+"GSE231458 CD4 T cells, oleic acid",GSE231458,all paired timepoints,D15,2.3925,0.03346
+"GSE231458 CD4 T cells, oleic acid",GSE231458,all paired timepoints,D16,0.549,0.00768
+"GSE231458 CD4 T cells, oleic acid",GSE231458,all paired timepoints,D17,0.356,0.00498
+"GSE231458 CD4 T cells, oleic acid",GSE231458,all paired timepoints,D19,-1.109,-0.01551
+"GSE168126 airway epithelium, NICD3",GSE168126,all paired timepoints,NS10,0.2678,0.03826
+"GSE168126 airway epithelium, NICD3",GSE168126,all paired timepoints,NS11,-0.1509,-0.02156
+"GSE168126 airway epithelium, NICD3",GSE168126,all paired timepoints,NS12,0.3319,0.04741
+"GSE168126 airway epithelium, NICD3",GSE168126,all paired timepoints,NS6,0.2841,0.04058
+"GSE168126 airway epithelium, NICD3",GSE168126,all paired timepoints,NS8,0.5241,0.07487
+"GSE168126 airway epithelium, NICD3",GSE168126,all paired timepoints,NS9,-0.0088,-0.00125
+"GSE168126 airway epithelium, NICD3",GSE168126,after baseline,NS10,0.4096,0.05851
+"GSE168126 airway epithelium, NICD3",GSE168126,after baseline,NS11,-0.2013,-0.02875
+"GSE168126 airway epithelium, NICD3",GSE168126,after baseline,NS12,0.3525,0.05036
+"GSE168126 airway epithelium, NICD3",GSE168126,after baseline,NS6,0.2625,0.0375
+"GSE168126 airway epithelium, NICD3",GSE168126,after baseline,NS8,0.7925,0.11321
+"GSE168126 airway epithelium, NICD3",GSE168126,after baseline,NS9,0.0296,0.00423
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,all paired timepoints,D10,1.5555,0.02176
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,all paired timepoints,D11,1.155,0.01615
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,all paired timepoints,D12,-0.048,-0.00067
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,all paired timepoints,D13,3.7285,0.05215
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,all paired timepoints,D14,-0.6855,-0.00959
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,all paired timepoints,D15,1.222,0.01709
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,all paired timepoints,D16,0.423,0.00592
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,all paired timepoints,D17,0.4015,0.00562
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,all paired timepoints,D18,-2.6337,-0.03684
+"GSE231458 CD4 T cells, oleic acid, with the unlisted donor",GSE231458,all paired timepoints,D19,-0.8815,-0.01233
