@@ -1,0 +1,16 @@
+grouping,group,n_placements,mean_abs_error,mean_abs_error_joint
+gap between neighbouring reference timepoints,4 h,672,0.966,0.963
+gap between neighbouring reference timepoints,6 h,560,1.288,1.286
+gap between neighbouring reference timepoints,8 h,448,1.875,1.865
+gap between neighbouring reference timepoints,10 h,280,2.542,2.54
+gap between neighbouring reference timepoints,12 h,378,2.532,2.534
+gap between neighbouring reference timepoints,14 h,280,3.03,3.03
+gap between neighbouring reference timepoints,16 h,203,2.507,2.497
+gap between neighbouring reference timepoints,18 h,154,4.884,4.879
+gap between neighbouring reference timepoints,20 h,70,4.633,4.657
+gap between neighbouring reference timepoints,22 h,42,5.647,5.705
+design,one timepoint left out,49,1.053,1.054
+design,every other timepoint,28,0.808,0.806
+design,"0, 6, 12, 24 h",35,1.624,1.62
+design,"0, 2, 10, 24 h",35,3.167,3.127
+design,"0, 12, 24 h",42,3.719,3.728

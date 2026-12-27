@@ -28,6 +28,9 @@
 #
 #   jobs       jobs.csv names, for each job, the samples that form the
 #              reference and the samples to stage (columns job, sample, role).
+#              With a fourth argument n, the genes of a job are those above
+#              one count per million in at least n of its reference samples,
+#              so that the samples to stage take no part in choosing them.
 #              Writes ages_jobs.csv. Used by calibration.py.
 #
 #   grid       the two procedures differ in four things, and each sample is
@@ -110,10 +113,10 @@ best_time <- function(query, ref, method) {
   ref$time[apply(stats::cor(expr, query), 2, which.max)]
 }
 
-stage <- function(in_ref, in_query) {
-  ref <- spline_reference(as_raptor_input(cpm[, in_ref, drop = FALSE]),
+stage <- function(in_ref, in_query, rows = rep(TRUE, nrow(cpm))) {
+  ref <- spline_reference(as_raptor_input(cpm[rows, in_ref, drop = FALSE]),
                           meta$time[in_ref])
-  query <- as_raptor_input(cpm[, in_query, drop = FALSE])
+  query <- as_raptor_input(cpm[rows, in_query, drop = FALSE])
   staged <- suppressMessages(suppressWarnings(
     ae(samp = query, refdata = ref$expr, ref.time_series = ref$time,
        nb.cores = 1, verbose = FALSE)))
@@ -158,10 +161,13 @@ grid <- function(in_ref, in_query, centred) {
 out <- NULL
 if (mode == "jobs") {
   jobs <- read.csv(file.path(work, "jobs.csv"), stringsAsFactors = FALSE)
+  min_reference <- if (length(args) >= 4) as.integer(args[4]) else 0
   for (j in unique(jobs$job)) {
     mine <- jobs[jobs$job == j, ]
-    staged <- stage(meta$sample %in% mine$sample[mine$role == "reference"],
-                    meta$sample %in% mine$sample[mine$role == "query"])
+    in_ref <- meta$sample %in% mine$sample[mine$role == "reference"]
+    rows <- rowSums(cpm[, in_ref, drop = FALSE] > 1) >= min_reference
+    staged <- stage(in_ref,
+                    meta$sample %in% mine$sample[mine$role == "query"], rows)
     out <- rbind(out, cbind(job = j, staged))
   }
   write.csv(out, file.path(work, "ages_jobs.csv"), row.names = FALSE)

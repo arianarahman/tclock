@@ -10,11 +10,12 @@ fibroblasts of seven patients given TNF and collected at 0, 2, 4, 6, 8, 10,
 A design is a subset of the nine timepoints that keeps 0 and 24 h and at least
 one timepoint between them. For every design, every donor and every interior
 timepoint the design leaves out, that donor's sample is placed on a path
-through the design's timepoints built from the other six donors. Nothing about
-a timepoint that is left out is used: genes are filtered and centred, and
-samples centred within donor, on the retained samples alone, which are the
-other donors at the design's timepoints and the donor in question at those
-timepoints and at the one being placed.
+through the design's timepoints built from the other six donors. The sample
+that is placed takes no part in the preprocessing: genes are filtered and
+centred on the reference samples, which are the other donors at the design's
+timepoints, and the donor in question is centred on its own samples at the
+design's timepoints, the sample being placed left out of that mean. Nothing
+else about a timepoint that is left out is used.
 
 Each placement gives an error in time. It also gives two offsets that are
 known by design, because the donor's samples at the two neighbouring reference
@@ -28,8 +29,14 @@ between the two reference timepoints on either side of the sample and, for
 named designs, by the time window.
 
 With the argument raptor (needs R with RAPToR, see README) the named designs
-are staged with RAPToR as well, on the same donors and timepoints, and its
-ages are added to both tables.
+are staged with RAPToR as well, on the same donors and timepoints and with
+its genes chosen on the reference samples of each placement, and its ages are
+added to both tables.
+
+With the argument joint the placements are repeated with the sample placed
+taking part in the filter and in the centring, as a perturbed sample does in
+an analysis, and results/calibration_preprocessing.csv sets the errors of the
+two side by side.
 
 Author: Ariana Rahman
 """
@@ -75,25 +82,34 @@ def designs(times):
             yield (times[0],) + kept + (times[-1],)
 
 
-def retained(counts, meta, design, donor, time):
-    """The samples a placement may use, normalised on themselves alone.
+def retained(counts, meta, design, donor, time, joint=False):
+    """The samples of one placement, normalised without the sample placed.
 
     The steps are those of `datasets.normalise`, written with arrays because
-    they are repeated for every placement.
+    they are repeated for every placement. Genes are kept and centred on the
+    reference samples alone, and the donor is centred on its samples at the
+    design's timepoints. With `joint` the sample placed takes part in all
+    three, as a perturbed sample does in an analysis; the two are compared in
+    results/calibration_preprocessing.csv.
     """
-    keep = meta.index[meta.time.isin(design)
-                      | ((meta.unit == donor) & (meta.time == time))]
+    of_donor = meta.unit == donor
+    others = meta.index[~of_donor & meta.time.isin(design)]
+    own = meta.index[of_donor & meta.time.isin(design)]
+    keep = others.append(own).append(meta.index[of_donor & (meta.time == time)])
     c = counts[keep].values
-    c = c[(c / c.sum(axis=0) * 1e6 > 1).sum(axis=1) >= MIN_SAMPLES]
+    fit = np.arange(len(keep)) < (len(keep) if joint else len(others))
+    c = c[(c[:, fit] / c[:, fit].sum(axis=0) * 1e6 > 1).sum(axis=1) >= MIN_SAMPLES]
     L = np.log2(c / c.sum(axis=0) * 1e6 + 1)
-    L = L - L.mean(axis=1, keepdims=True)
+    L = L - L[:, fit].mean(axis=1, keepdims=True)
     unit = meta.unit[keep].values
     for u in np.unique(unit):
-        L[:, unit == u] -= L[:, unit == u].mean(axis=1, keepdims=True)
+        cols = np.flatnonzero(unit == u)
+        centre = cols if joint or u != donor else cols[:len(own)]
+        L[:, cols] -= L[:, centre].mean(axis=1, keepdims=True)
     return pd.DataFrame(L, columns=keep)
 
 
-def placements(counts, meta):
+def placements(counts, meta, joint=False):
     times = tuple(sorted(meta.time.unique()))
     sample = {(u, t): s for s, u, t in zip(meta.index, meta.unit, meta.time)}
     names = {v: k for k, v in NAMED.items()}
@@ -103,7 +119,7 @@ def placements(counts, meta):
         for donor in sorted(meta.unit.unique()):
             others = meta.index[(meta.unit != donor) & meta.time.isin(design)]
             for t in left_out:
-                L = retained(counts, meta, design, donor, t)
+                L = retained(counts, meta, design, donor, t, joint)
                 ref = np.stack([L[others[meta.loc[others, "time"] == v]]
                                 .mean(axis=1).values for v in design], axis=1)
                 path = make_path(ref, design, n_genes=N_GENES)
@@ -129,8 +145,7 @@ def stage_with_raptor(counts, meta, d):
     work = os.path.join(os.path.dirname(HERE), "work", "raptor", "calibration")
     os.makedirs(work, exist_ok=True)
     cpm = counts / counts.sum() * 1e6
-    cpm = cpm.loc[(cpm > 1).sum(axis=1) >= MIN_SAMPLES]
-    (cpm / cpm.sum() * 1e6).to_csv(os.path.join(work, "cpm.csv"))
+    cpm.loc[(cpm > 1).any(axis=1)].to_csv(os.path.join(work, "cpm.csv"))
     pd.DataFrame(dict(sample=meta.index, unit=meta.unit.values,
                       time=meta.time.values, role="control")
                  ).to_csv(os.path.join(work, "meta.csv"), index=False)
@@ -146,7 +161,8 @@ def stage_with_raptor(counts, meta, d):
             jobs.append(dict(job=job, sample=sample[donor, t], role="query"))
     pd.DataFrame(jobs).to_csv(os.path.join(work, "jobs.csv"), index=False)
     r = subprocess.run([os.environ.get("TCLOCK_RSCRIPT", "Rscript"),
-                        os.path.join(HERE, "raptor.R"), work, "control", "jobs"],
+                        os.path.join(HERE, "raptor.R"), work, "control", "jobs",
+                        str(MIN_SAMPLES)],
                        capture_output=True, text=True)
     if r.returncode != 0:
         print(r.stdout[-2000:]); print(r.stderr[-2000:])
@@ -205,9 +221,33 @@ def summarise(d):
     return pd.DataFrame(rows)
 
 
+def preprocessing(d, j):
+    """Errors with the sample placed kept out of, and taking part in, the
+    preprocessing."""
+    d = d.assign(error=(d.position - d.time).abs())
+    d["error_joint"] = (j.position - j.time).abs().values
+    rows = []
+    groups = [("gap between neighbouring reference timepoints", f"{k:g} h", g)
+              for k, g in d.groupby("gap")]
+    groups += [("design", name, d[d.named == name])
+               for name in ["one timepoint left out"] + list(NAMED)]
+    for kind, label, g in groups:
+        rows.append(dict(grouping=kind, group=label, n_placements=len(g),
+                         mean_abs_error=round(float(g.error.mean()), 3),
+                         mean_abs_error_joint=round(float(g.error_joint.mean()), 3)))
+    return pd.DataFrame(rows)
+
+
 if __name__ == "__main__":
     counts, meta = control_arm()
     target = os.path.join(OUT, "calibration_positions.csv")
+    pd.set_option("display.width", 250)
+    if sys.argv[1:] == ["joint"]:
+        s = preprocessing(pd.read_csv(target, keep_default_na=False),
+                          placements(counts, meta, joint=True))
+        s.to_csv(os.path.join(OUT, "calibration_preprocessing.csv"), index=False)
+        print(s.to_string(index=False))
+        sys.exit()
     if sys.argv[1:] == ["raptor"]:
         d = stage_with_raptor(counts, meta, pd.read_csv(target, keep_default_na=False))
     else:
@@ -215,5 +255,4 @@ if __name__ == "__main__":
     d.round(4).to_csv(target, index=False)
     s = summarise(d)
     s.to_csv(os.path.join(OUT, "calibration_summary.csv"), index=False)
-    pd.set_option("display.width", 250)
     print(s.to_string(index=False))

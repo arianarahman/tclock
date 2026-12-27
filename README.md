@@ -177,8 +177,12 @@ z = cal.z(position_of_knockout, cells_in_knockout)
 - **A shift is more secure in sign than in size.** Shifts of 2 to 6 h built
   into real samples by design were returned with the right sign every time and
   at 62 to 75% of their size on the pooled path (43 to 115% on the control-only
-  path). RAPToR, on the same samples, gave shifts of the same sign and, with its
-  spline reference, of different size.
+  path). None of the 95% intervals contained the shift that had been built in:
+  the interval describes how the difference in reference position varies
+  between donors, and the error of reading time off a straight line between
+  timepoints, which all donors share, is not in it. Treat reported hours as
+  approximate. RAPToR, on the same samples, gave shifts of the same sign and,
+  with its spline reference, of different size.
 - **Read a shift only where the control arm moves along the time course and
   both references agree.** Where a stimulus was compared with unstimulated
   cells, the two references disagreed and the estimate was not a time.
@@ -191,8 +195,8 @@ z = cal.z(position_of_knockout, cells_in_knockout)
   tell a departure from a shift along a bend of the trajectory that falls
   between two sampled timepoints: shifts in time alone gave a small agreement
   (0.05 to 0.07 in the series above) that was significant in three of five.
-  Read the agreement by its size, beside that of a shift in time alone where
-  one can be built, and do not compare its size between series.
+  Do not compare the size of the agreement between series, and do not use the
+  values of one series as a threshold for another.
 - **Vectors from different paths must be compared gene by gene.** Each held-out
   path keeps its own genes; pass `all_genes=True` to `deviation_vectors`, or use
   `in_all_genes`, before bringing donors together.
@@ -249,7 +253,7 @@ python scripts/run_estimates.py
 | `second_trajectory.py` | `second_trajectory.csv`, `second_trajectory_recovery.csv` | Table S16 |
 | `compare_raptor.py`, `raptor.R` | `raptor_comparison.csv`, `raptor_positions.csv`; with `held_out`, `raptor_held_out.csv`; with `grid`, `raptor_components.csv` | Tables S17, S18 |
 | `held_out_timepoint.py` | `held_out_timepoint.csv`, `held_out_timepoint_summary.csv` | Table S18 |
-| `calibration.py` | `calibration_positions.csv`, `calibration_summary.csv`; with `raptor`, RAPToR on the same designs | Fig. 4a,b, Table S20 |
+| `calibration.py` | `calibration_positions.csv`, `calibration_summary.csv`; with `raptor`, RAPToR on the same designs; with `joint`, `calibration_preprocessing.csv`, the same placements when the sample placed takes part in the gene filter and the centring | Fig. 4a,b, Table S20 |
 | `known_shift.py` | `known_shift.csv`; with `raptor`, RAPToR on the same samples | Fig. 4c, Fig. 5c, Table S21 |
 | `added_series.py` | `added_estimates.csv` and the other `added_*.csv`; with `raptor`, `added_raptor_*.csv` | Table S19, Supplementary Section S7 |
 | `run_screen.py` | `screen_positions.csv`, `screen_scores.csv`, `screen_summary.csv` | Fig. S3, Table S13 |

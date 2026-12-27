@@ -7,8 +7,9 @@
     its 95% interval, against a control-only and against a pooled reference.
 (c) The agreement in direction between the donors of each real comparison on
     the pooled reference, with its exact p value printed beside each row. The
-    band is the range of the agreement when the arms differ by a shift in time
-    and nothing else (results/known_shift.csv).
+    band is the range of the agreement for the shifts in time built into the
+    fibroblast series (results/known_shift.csv). It belongs to that series
+    and is not a threshold for the others.
 
 Author: Ariana Rahman
 """
@@ -107,7 +108,7 @@ def panels_bc(fig, axb, axc):
     known = pd.read_csv(os.path.join(RESULTS, "known_shift.csv"))
     known = known[known.reference == "pooled"].alignment
     axc.axvspan(known.min(), known.max(), color=FAINT, lw=0, zorder=0)
-    axc.annotate("a shift in\ntime alone", xy=(known.max(), heads[0][0]),
+    axc.annotate("built-in shifts,\nfibroblast series", xy=(known.max(), heads[0][0]),
                  xytext=(0.17, heads[0][0]), fontsize=6.3, color=MUTED,
                  va="center", ha="left", linespacing=0.95,
                  arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.6,
