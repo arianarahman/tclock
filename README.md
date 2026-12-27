@@ -255,6 +255,7 @@ python scripts/run_estimates.py
 | `held_out_timepoint.py` | `held_out_timepoint.csv`, `held_out_timepoint_summary.csv` | Table S18 |
 | `calibration.py` | `calibration_positions.csv`, `calibration_summary.csv`; with `raptor`, RAPToR on the same designs; with `joint`, `calibration_preprocessing.csv`, the same placements when the sample placed takes part in the gene filter and the centring | Fig. 4a,b, Table S20 |
 | `known_shift.py` | `known_shift.csv`; with `raptor`, RAPToR on the same samples | Fig. 4c, Fig. 5c, Table S21 |
+| `ablation.py` | `ablation.csv`: the estimates when the donor is left in its own path, and when expression is not centred within donor | Table S22 |
 | `added_series.py` | `added_estimates.csv` and the other `added_*.csv`; with `raptor`, `added_raptor_*.csv` | Table S19, Supplementary Section S7 |
 | `run_screen.py` | `screen_positions.csv`, `screen_scores.csv`, `screen_summary.csv` | Fig. S3, Table S13 |
 | `screen_published.py` | `screen_vs_published.csv`, `screen_published_sets.csv` | Fig. S3c, Table S14 |

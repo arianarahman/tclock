@@ -744,6 +744,36 @@ def known_shift():
           "Control-only reference & & $A$ & $P$", rows, colsep="3pt")
 
 
+def ablation():
+    d = read("ablation.csv")
+    variants = ["as in the primary analysis", "path not held out",
+                "no centring within donor"]
+    rows = []
+    for group, title in (("primary", "The twelve comparisons"),
+                         ("shift known by design", "Shifts known by design")):
+        g = d[d.set == group]
+        rows.append("\\multicolumn{5}{@{}l}{\\textbf{%s}}" % title)
+        for name in g.dataset.drop_duplicates():
+            r = {v: g[(g.dataset == name) & (g.variant == v)].iloc[0]
+                 for v in variants}
+            a = r[variants[0]]
+            nd = 2
+            if group == "primary":
+                label = f"{NAMES[name]} ({'h' if a.time_unit == 'hours' else 'd'})"
+                cells = [interval(r[v], nd) for v in variants]
+            else:
+                label = name.split("TNF arm, ")[1]
+                label = label[0].upper() + label[1:] + " (h)"
+                cells = [f"{interval(r[v], nd)}, {100 * r[v]['shift'] / a.true_shift:.0f}\\%"
+                         for v in variants]
+            rows.append(" & ".join([label, str(int(a.n_units))] + cells))
+        if group == "primary":
+            rows.append("\\addlinespace[3pt]")
+    write("s22_ablation", "@{}lrlll@{}",
+          "Comparison & Units & As in the primary analysis & "
+          "Path not held out & No centring within donor", rows)
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     import sys
@@ -752,6 +782,6 @@ if __name__ == "__main__":
                             "read_depth", "departure", "alignment_methods",
                             "screen", "mixed_models", "second_trajectory",
                             "raptor", "known_time", "added_series",
-                            "calibration", "known_shift"]
+                            "calibration", "known_shift", "ablation"]
     for name in todo:
         globals()[name]()

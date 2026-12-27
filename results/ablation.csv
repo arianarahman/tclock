@@ -1,0 +1,52 @@
+set,dataset,time_unit,true_shift,variant,n_units,n_pairs,shift,ci_low,ci_high,same_direction,p_value,p_floor,recovered
+primary,GSE266618 CD8 RHOG knockout,hours,,as in the primary analysis,3,15,-5.312,-9.8854,-0.7386,12,0.25,0.25,
+primary,GSE266618 CD8 RHOG knockout,hours,,path not held out,3,15,-5.144,-10.1269,-0.1611,12,0.25,0.25,
+primary,GSE266618 CD8 RHOG knockout,hours,,no centring within donor,3,15,-4.92,-10.0337,0.1937,8,0.25,0.25,
+primary,GSE266618 CD4 RHOG knockout,hours,,as in the primary analysis,3,15,-4.736,-8.2964,-1.1756,10,0.25,0.25,
+primary,GSE266618 CD4 RHOG knockout,hours,,path not held out,3,15,-4.48,-7.6708,-1.2892,11,0.25,0.25,
+primary,GSE266618 CD4 RHOG knockout,hours,,no centring within donor,3,15,-4.216,-6.7708,-1.6612,11,0.25,0.25,
+primary,GSE272885 NR4A1 knockout,hours,,as in the primary analysis,3,12,-2.2744,-3.7381,-0.8107,6,0.25,0.25,
+primary,GSE272885 NR4A1 knockout,hours,,path not held out,3,12,-2.2219,-2.8827,-1.5611,6,0.25,0.25,
+primary,GSE272885 NR4A1 knockout,hours,,no centring within donor,3,12,-2.0938,-2.7514,-1.4361,6,0.25,0.25,
+primary,GSE272885 SOCS3 knockout,hours,,as in the primary analysis,3,12,-3.7481,-5.0449,-2.4514,6,0.25,0.25,
+primary,GSE272885 SOCS3 knockout,hours,,path not held out,3,12,-3.1031,-3.5062,-2.7001,6,0.25,0.25,
+primary,GSE272885 SOCS3 knockout,hours,,no centring within donor,3,12,-3.3112,-3.7552,-2.8673,6,0.25,0.25,
+primary,GSE272885 NR4A1+SOCS3 knockout,hours,,as in the primary analysis,3,12,-3.7669,-3.9225,-3.6113,6,0.25,0.25,
+primary,GSE272885 NR4A1+SOCS3 knockout,hours,,path not held out,3,12,-3.69,-3.8636,-3.5164,8,0.25,0.25,
+primary,GSE272885 NR4A1+SOCS3 knockout,hours,,no centring within donor,3,12,-3.5781,-4.2383,-2.9179,6,0.25,0.25,
+primary,"GSE305767 motor neurons, GSK-J4",hours,,as in the primary analysis,3,9,-2.1522,-4.0981,-0.2064,8,0.25,0.25,
+primary,"GSE305767 motor neurons, GSK-J4",hours,,path not held out,3,9,-2.2989,-4.6002,0.0024,7,0.25,0.25,
+primary,"GSE305767 motor neurons, GSK-J4",hours,,no centring within donor,3,9,-2.1244,-3.1978,-1.0511,8,0.25,0.25,
+primary,"GSE209876 hepatocytes, Rab35 vs scrambled",days,,as in the primary analysis,3,15,0.079,-0.0072,0.1652,8,0.25,0.25,
+primary,"GSE209876 hepatocytes, Rab35 vs scrambled",days,,path not held out,3,15,0.0723,-0.0699,0.2146,9,0.25,0.25,
+primary,"GSE209876 hepatocytes, Rab35 vs scrambled",days,,no centring within donor,3,15,0.0913,-0.0276,0.2103,9,0.25,0.25,
+primary,"GSE209876 hepatocytes, scrambled vs mock",days,,as in the primary analysis,3,15,-0.112,-0.2002,-0.0238,11,0.25,0.25,
+primary,"GSE209876 hepatocytes, scrambled vs mock",days,,path not held out,3,15,-0.1047,-0.1725,-0.0368,11,0.25,0.25,
+primary,"GSE209876 hepatocytes, scrambled vs mock",days,,no centring within donor,3,15,-0.1007,-0.1561,-0.0453,10,0.25,0.25,
+primary,"GSE209876 hepatocytes, Rab35 vs mock",days,,as in the primary analysis,3,15,-0.0237,-0.1951,0.1478,8,0.5,0.25,
+primary,"GSE209876 hepatocytes, Rab35 vs mock",days,,path not held out,3,15,-0.0267,-0.2176,0.1642,8,0.5,0.25,
+primary,"GSE209876 hepatocytes, Rab35 vs mock",days,,no centring within donor,3,15,-0.0183,-0.2023,0.1657,7,1.0,0.25,
+primary,"GSE165998 monocytes, DMOG",hours,,as in the primary analysis,7,21,-2.825,-3.5738,-2.0762,21,0.015625,0.015625,
+primary,"GSE165998 monocytes, DMOG",hours,,path not held out,7,21,-2.7054,-3.5049,-1.9058,21,0.015625,0.015625,
+primary,"GSE165998 monocytes, DMOG",hours,,no centring within donor,7,21,-2.5057,-3.2328,-1.7786,20,0.015625,0.015625,
+primary,"GSE231458 CD4 T cells, oleic acid",hours,,as in the primary analysis,9,45,0.8283,-0.3323,1.9889,23,0.148438,0.003906,
+primary,"GSE231458 CD4 T cells, oleic acid",hours,,path not held out,9,45,0.6606,-0.363,1.6843,23,0.195312,0.003906,
+primary,"GSE231458 CD4 T cells, oleic acid",hours,,no centring within donor,9,45,0.6688,-0.6716,2.0092,19,0.320312,0.003906,
+primary,"GSE168126 airway epithelium, NICD3",days,,as in the primary analysis,6,24,0.208,-0.0492,0.4653,14,0.125,0.03125,
+primary,"GSE168126 airway epithelium, NICD3",days,,path not held out,6,24,0.0921,-0.0923,0.2765,11,0.28125,0.03125,
+primary,"GSE168126 airway epithelium, NICD3",days,,no centring within donor,6,24,0.0813,-0.1481,0.3106,9,0.46875,0.03125,
+shift known by design,"GSE129486 fibroblasts, TNF arm, 2 h behind, at 4, 8 and 12 h",hours,-2.0,as in the primary analysis,7,21,-1.5036,-1.6558,-1.3514,19,0.015625,0.015625,0.752
+shift known by design,"GSE129486 fibroblasts, TNF arm, 2 h behind, at 4, 8 and 12 h",hours,-2.0,path not held out,7,21,-1.2443,-1.4177,-1.0709,18,0.015625,0.015625,0.622
+shift known by design,"GSE129486 fibroblasts, TNF arm, 2 h behind, at 4, 8 and 12 h",hours,-2.0,no centring within donor,7,21,-1.3936,-1.9781,-0.8091,17,0.015625,0.015625,0.697
+shift known by design,"GSE129486 fibroblasts, TNF arm, 2 h ahead, at 2, 6 and 10 h",hours,2.0,as in the primary analysis,7,21,1.44,1.2694,1.6106,19,0.015625,0.015625,0.72
+shift known by design,"GSE129486 fibroblasts, TNF arm, 2 h ahead, at 2, 6 and 10 h",hours,2.0,path not held out,7,21,1.1907,1.0249,1.3565,18,0.015625,0.015625,0.595
+shift known by design,"GSE129486 fibroblasts, TNF arm, 2 h ahead, at 2, 6 and 10 h",hours,2.0,no centring within donor,7,21,1.3255,0.7275,1.9234,17,0.015625,0.015625,0.663
+shift known by design,"GSE129486 fibroblasts, TNF arm, 4 h behind, at 6 and 12 h",hours,-4.0,as in the primary analysis,7,14,-2.6218,-3.3494,-1.8941,13,0.015625,0.015625,0.655
+shift known by design,"GSE129486 fibroblasts, TNF arm, 4 h behind, at 6 and 12 h",hours,-4.0,path not held out,7,14,-2.1675,-2.7673,-1.5677,12,0.015625,0.015625,0.542
+shift known by design,"GSE129486 fibroblasts, TNF arm, 4 h behind, at 6 and 12 h",hours,-4.0,no centring within donor,7,14,-2.5607,-3.7297,-1.3917,8,0.015625,0.015625,0.64
+shift known by design,"GSE129486 fibroblasts, TNF arm, 6 h behind, at 12 and 24 h",hours,-6.0,as in the primary analysis,7,14,-3.9986,-4.5002,-3.4969,14,0.015625,0.015625,0.666
+shift known by design,"GSE129486 fibroblasts, TNF arm, 6 h behind, at 12 and 24 h",hours,-6.0,path not held out,7,14,-3.2293,-3.8063,-2.6523,14,0.015625,0.015625,0.538
+shift known by design,"GSE129486 fibroblasts, TNF arm, 6 h behind, at 12 and 24 h",hours,-6.0,no centring within donor,7,14,-2.3957,-3.7572,-1.0342,10,0.015625,0.015625,0.399
+shift known by design,"GSE129486 fibroblasts, TNF arm, 6 h ahead, at 6 and 18 h",hours,6.0,as in the primary analysis,7,14,3.7232,3.2254,4.221,14,0.015625,0.015625,0.621
+shift known by design,"GSE129486 fibroblasts, TNF arm, 6 h ahead, at 6 and 18 h",hours,6.0,path not held out,7,14,2.9057,2.3613,3.4501,14,0.015625,0.015625,0.484
+shift known by design,"GSE129486 fibroblasts, TNF arm, 6 h ahead, at 6 and 18 h",hours,6.0,no centring within donor,7,14,2.325,0.9036,3.7464,10,0.015625,0.015625,0.388
