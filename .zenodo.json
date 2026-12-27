@@ -1,0 +1,13 @@
+{
+  "title": "tclock: donor-level inference for transcriptional timing shifts",
+  "description": "Python package that places bulk RNA-seq samples on a reference time course built from the other donors, estimates the paired shift in reference position with the donor as the unit, and gives its interval, an exact sign-flip test and the smallest P value the design can attain. The archive holds the package, its tests, and the scripts and result tables of the paper. Author: Ariana Rahman.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Rahman, Ariana",
+      "affiliation": "College of Health Solutions, Arizona State University"
+    }
+  ],
+  "keywords": ["RNA-seq", "time course", "gene expression", "CRISPR screen", "sign-flip test"]
+}

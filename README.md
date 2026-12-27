@@ -360,8 +360,11 @@ and are not kept in the repository.
 
 ## Archive
 
-Releases are archived on Zenodo. The paper was written from version 0.2.0,
-https://doi.org/10.5281/zenodo.25699394. Version 0.1.0
+Releases are archived on Zenodo. https://doi.org/10.5281/zenodo.25673252
+always leads to the latest version, and each version has its own DOI on that
+page. The paper was written from version 0.2.1. Version 0.2.0
+(https://doi.org/10.5281/zenodo.25699394) holds the same estimator and results
+without the check of how replicates are matched. Version 0.1.0
 (https://doi.org/10.5281/zenodo.25673253) compared the direction vectors of
 different donors by row position; this is corrected from version 0.2.0, and
 agreement values from 0.1.0 should not be used.
