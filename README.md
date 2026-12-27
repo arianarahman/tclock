@@ -359,11 +359,11 @@ and are not kept in the repository.
 
 ## Archive
 
-Releases are archived on Zenodo. Version 0.1.0 is at
-https://doi.org/10.5281/zenodo.25673253, and that record links to later
-versions. Version 0.1.0 compared the direction vectors of different donors by
-row position; this is corrected from version 0.2.0, and agreement values from
-0.1.0 should not be used. The paper names the version it was written from.
+Releases are archived on Zenodo. The paper was written from version 0.2.0,
+https://doi.org/10.5281/zenodo.25699394. Version 0.1.0
+(https://doi.org/10.5281/zenodo.25673253) compared the direction vectors of
+different donors by row position; this is corrected from version 0.2.0, and
+agreement values from 0.1.0 should not be used.
 
 ## Licence
 
