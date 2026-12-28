@@ -23,6 +23,14 @@ Author: Ariana Rahman
 ## Install
 
 ```bash
+pip install git+https://github.com/arianarahman/tclock
+```
+
+The package is installed from this repository. The program called `tclock` on
+PyPI is an unrelated terminal clock. To run the scripts of the paper or the
+tests, clone the repository and install from its top folder:
+
+```bash
 pip install -e .            # numpy, scipy, pandas
 pip install -e '.[dev]'     # and pytest
 pytest -q                   # 44 tests
